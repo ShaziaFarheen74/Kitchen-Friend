@@ -7,8 +7,12 @@ import type { LibraryCard, LibraryImage, LibraryRecipe } from "./types";
 export function toImage(img: LibraryImage | null): RecipeImage | null {
   if (!img) return null;
   const who = img.creator ? `Photo: ${img.creator}` : `Photo: ${img.source}`;
+  // Wikimedia now hands out thumbnails on thumb.wikimedia.org; the same file is also at the
+  // long-standing upload.wikimedia.org address, which the screens try if the first will not load.
+  const alt = img.url.replace(/^https:\/\/thumb\.wikimedia\.org\//, "https://upload.wikimedia.org/");
   return {
     src: img.url,
+    ...(alt !== img.url ? { thumb: alt } : {}),
     credit: `${who.slice(0, 44)}${img.license ? ` · ${img.license}` : ""}`,
     href: img.sourceUrl || img.url,
     creator: img.creator,
@@ -70,7 +74,7 @@ export function toCard(r: LibraryRecipe): LibraryCard {
     difficulty: r.difficulty,
     // Only the recipe's own licensed photograph; otherwise the plain placeholder, never a picture of another dish.
     photoKey: "",
-    image: image ? { src: image.src, credit: image.credit, href: image.href } : null,
+    image: image ? { src: image.src, thumb: image.thumb, credit: image.credit, href: image.href } : null,
     origin: r.origin,
     status: r.status,
   };

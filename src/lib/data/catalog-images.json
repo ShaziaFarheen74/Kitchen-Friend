@@ -1,6 +1,7 @@
 {
  "curdRice": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Curd_rice_in_ICH_Bhopal.jpg/1280px-Curd_rice_in_ICH_Bhopal.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Curd_rice_in_ICH_Bhopal.jpg/1280px-Curd_rice_in_ICH_Bhopal.jpg",
   "credit": "Photo: Suyash Dwivedi · CC BY-SA 4.0",
   "href": "https://commons.wikimedia.org/wiki/File:Curd_rice_in_ICH_Bhopal.jpg",
   "creator": "Suyash Dwivedi",
@@ -11,6 +12,7 @@
  },
  "palak": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Aloo_Palak_potato.jpg/1280px-Aloo_Palak_potato.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Aloo_Palak_potato.jpg/1280px-Aloo_Palak_potato.jpg",
   "credit": "Photo: CNEcija12345 · CC BY-SA 4.0",
   "href": "https://commons.wikimedia.org/wiki/File:Aloo_Palak_potato.jpg",
   "creator": "CNEcija12345",
@@ -21,6 +23,7 @@
  },
  "cutlets": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Vegetable_Cutlet_From_India.jpg/1280px-Vegetable_Cutlet_From_India.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Vegetable_Cutlet_From_India.jpg/1280px-Vegetable_Cutlet_From_India.jpg",
   "credit": "Photo: Ntarch · CC0",
   "href": "https://commons.wikimedia.org/wiki/File:Vegetable_Cutlet_From_India.jpg",
   "creator": "Ntarch",
@@ -31,6 +34,7 @@
  },
  "lemonRice": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lemon_Rice_in_Kerala.jpg/1280px-Lemon_Rice_in_Kerala.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Lemon_Rice_in_Kerala.jpg/1280px-Lemon_Rice_in_Kerala.jpg",
   "credit": "Photo: Ganesh Gore · CC BY-SA 4.0",
   "href": "https://commons.wikimedia.org/wiki/File:Lemon_Rice_in_Kerala.jpg",
   "creator": "Ganesh Gore",
@@ -41,6 +45,7 @@
  },
  "friedRice": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Vegetable_fried_rice_from_Kerala.jpg/1280px-Vegetable_fried_rice_from_Kerala.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Vegetable_fried_rice_from_Kerala.jpg/1280px-Vegetable_fried_rice_from_Kerala.jpg",
   "credit": "Photo: Ganesh Mohan T · CC BY-SA 4.0",
   "href": "https://commons.wikimedia.org/wiki/File:Vegetable_fried_rice_from_Kerala.jpg",
   "creator": "Ganesh Mohan T",
@@ -51,6 +56,7 @@
  },
  "karahi": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Karahi_Chicken.jpg/1280px-Karahi_Chicken.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Karahi_Chicken.jpg/1280px-Karahi_Chicken.jpg",
   "credit": "Photo: Pankajrawat3 · CC BY-SA 4.0",
   "href": "https://commons.wikimedia.org/wiki/File:Karahi_Chicken.jpg",
   "creator": "Pankajrawat3",
@@ -61,6 +67,7 @@
  },
  "pbm": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Paneer_butter_masala_2.jpg/1280px-Paneer_butter_masala_2.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Paneer_butter_masala_2.jpg/1280px-Paneer_butter_masala_2.jpg",
   "credit": "Photo: Gannu03 · CC BY-SA 4.0",
   "href": "https://commons.wikimedia.org/wiki/File:Paneer_butter_masala_2.jpg",
   "creator": "Gannu03",
@@ -71,6 +78,7 @@
  },
  "bhurji": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg/1280px-Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg/1280px-Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg",
   "credit": "Photo: Status 401 · CC BY-SA 4.0",
   "href": "https://commons.wikimedia.org/wiki/File:Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg",
   "creator": "Status 401",
@@ -81,6 +89,7 @@
  },
  "kadaiPaneer": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Kadai_paneer_with_garlic_naan.jpg/1280px-Kadai_paneer_with_garlic_naan.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Kadai_paneer_with_garlic_naan.jpg/1280px-Kadai_paneer_with_garlic_naan.jpg",
   "credit": "Photo: YKanchan07 · CC BY-SA 4.0",
   "href": "https://commons.wikimedia.org/wiki/File:Kadai_paneer_with_garlic_naan.jpg",
   "creator": "YKanchan07",
@@ -101,6 +110,7 @@
  },
  "alooTikki": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg/1280px-Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg/1280px-Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg",
   "credit": "Photo: Gitika Gayan · CC BY-SA 4.0",
   "href": "https://commons.wikimedia.org/wiki/File:Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg",
   "creator": "Gitika Gayan",
@@ -111,6 +121,7 @@
  },
  "alooChaat": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Aloo_Chaat.jpg/1280px-Aloo_Chaat.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Aloo_Chaat.jpg/1280px-Aloo_Chaat.jpg",
   "credit": "Photo: Obaid Raza · CC BY-SA 4.0",
   "href": "https://commons.wikimedia.org/wiki/File:Aloo_Chaat.jpg",
   "creator": "Obaid Raza",
@@ -121,6 +132,7 @@
  },
  "dosa": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Masala_dosa_01.jpg/1280px-Masala_dosa_01.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Masala_dosa_01.jpg/1280px-Masala_dosa_01.jpg",
   "credit": "Photo: Marajozkee · CC BY-SA 4.0",
   "href": "https://commons.wikimedia.org/wiki/File:Masala_dosa_01.jpg",
   "creator": "Marajozkee",
@@ -131,6 +143,7 @@
  },
  "thali": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kerala_spicy_Fish_Curry.jpg/1280px-Kerala_spicy_Fish_Curry.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Kerala_spicy_Fish_Curry.jpg/1280px-Kerala_spicy_Fish_Curry.jpg",
   "credit": "Photo: Ramesh NG · CC BY-SA 2.0",
   "href": "https://commons.wikimedia.org/wiki/File:Kerala_spicy_Fish_Curry.jpg",
   "creator": "Ramesh NG",
@@ -141,6 +154,7 @@
  },
  "biryani": {
   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/A_home_made_plate_of_mutton_biryani_served_with_chicken_kassa_cooked_in_the_bengali_style.jpg/1280px-A_home_made_plate_of_mutton_biryani_served_with_chicken_kassa_cooked_in_the_bengali_style.jpg",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/A_home_made_plate_of_mutton_biryani_served_with_chicken_kassa_cooked_in_the_bengali_style.jpg/1280px-A_home_made_plate_of_mutton_biryani_served_with_chicken_kassa_cooked_in_the_bengali_style.jpg",
   "credit": "Photo: Subhrajyoti07 · CC BY-SA 4.0",
   "href": "https://commons.wikimedia.org/wiki/File:A_home_made_plate_of_mutton_biryani_served_with_chicken_kassa_cooked_in_the_bengali_style.jpg",
   "creator": "Subhrajyoti07",
