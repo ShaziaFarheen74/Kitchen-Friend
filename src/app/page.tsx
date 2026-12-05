@@ -170,7 +170,7 @@ function MealTabs({ diet }: { diet: string }) {
   const label = MEALS.find(([m]) => m === meal)![1];
   return (
     <div className="stack gap12" style={{ paddingTop: 18 }}>
-      <div className="hscroll" role="tablist" aria-label="Meal" style={{ gap: 8, padding: "0 20px" }}>
+      <div className="row wrap" role="tablist" aria-label="Meal" style={{ gap: 8, padding: "0 20px" }}>
         {MEALS.map(([m, text, icon]) => (
           <button key={m} role="tab" aria-selected={meal === m} className="tabpill" aria-pressed={meal === m} onClick={() => setMeal(m)} style={{ height: 40, display: "flex", alignItems: "center", gap: 6 }}>
             <Ms n={icon} size={18} />{text}
