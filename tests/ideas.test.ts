@@ -37,3 +37,27 @@ test("library ideas carry only their own photo, never a stock picture of another
   const { ideas } = await ask(["Potatoes", "Tomatoes", "Onion"]);
   for (const idea of ideas) assert.equal(idea.recipe.photoKey, "", idea.recipe.name);
 });
+
+test("carrots, milk, ghee and cream → gajar ka halwa, with no time limit asked", async () => {
+  const { ideas } = await ask(["Carrots", "Milk", "Ghee", "Cream"], { timeMin: null });
+  assert.equal(ideas[0].recipe.name, "Gajar ka Halwa", ideas.map((i) => i.recipe.name).join(", "));
+});
+
+test("milk is not coconut milk: a fish curry is never offered for milk and carrots", async () => {
+  const { ideas } = await ask(["Carrots", "Milk"], { timeMin: null });
+  assert.ok(!ideas.some((i) => i.recipe.diet === "nonveg"), ideas.map((i) => i.recipe.name).join(", "));
+});
+
+test("sweets do not crowd out meals when the kitchen is for a meal", async () => {
+  const { ideas } = await ask(["Chicken", "Onion", "Tomatoes"], { timeMin: null });
+  assert.ok(ideas.every((i) => /chicken/i.test(i.recipe.name)), ideas.map((i) => i.recipe.name).join(", "));
+});
+
+test("meal tabs show only that meal's dishes", async () => {
+  const { mealDishes } = await import("../src/lib/library/service");
+  const desserts = await mealDishes("desserts", { limit: 40 });
+  assert.ok(desserts.items.every((c) => c.courses.includes("dessert")));
+  assert.ok(desserts.items.some((c) => c.name === "Gajar ka Halwa"));
+  const dinner = await mealDishes("dinner", { vegOnly: true });
+  assert.ok(dinner.items.length >= 10 && dinner.items.every((c) => c.courses.includes("dinner") && c.diet === "veg"));
+});

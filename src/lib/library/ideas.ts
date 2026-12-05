@@ -1,6 +1,6 @@
 import "server-only";
 import { LEFTOVERS } from "@/lib/data/content";
-import { DEFAULT_PREFS, dietAllows, ingKey, isStaple, pantryHas, newPantryItem } from "@/lib/kitchen";
+import { BASICS, DEFAULT_PREFS, dietAllows, ingKey, isStaple, pantryHas, newPantryItem } from "@/lib/kitchen";
 import type { BadgeKey, Idea, IdeasMode, PantryItem, Prefs, Recipe } from "@/lib/types";
 import { toRecipe } from "./convert";
 import { findSameDish, publishedRecipes } from "./service";
@@ -23,8 +23,6 @@ export interface IdeasInput {
   leftover: string | null;
 }
 
-/** Spices and basics an Indian kitchen keeps; not counted against a recipe when ranking. */
-const BASICS = /\b(turmeric|haldi|cumin|jeera|mustard seeds?|rai|chilli powder|red chill(i|y|ies)|coriander powder|garam masala|hing|asafoetida|bay lea(f|ves)|cloves?|cardamom|cinnamon|peppercorns?|fenugreek|methi seeds|fennel|saunf|ajwain|carom|curry leaves|kasuri methi|amchur|chaat masala|ginger|garlic|green chill(i|y|ies)|ghee|coriander leaves|ginger-garlic paste|sesame seeds|nutmeg|mace|star anise|saffron|baking soda|vinegar|jaggery|tamarind|lemon juice)\b/i;
 
 const toPantry = (list: PantryLike): Record<string, PantryItem> =>
   Object.fromEntries(list.map((i) => [i.name, { ...newPantryItem(i.name), ...i, qty: i.qty ?? null, unit: i.unit ?? "", soon: !!i.soon, cat: i.cat ?? "veg" }]));
@@ -70,6 +68,10 @@ function score(r: LibraryRecipe, pantry: Record<string, PantryItem>, heroes: Pan
   if (input.mode === "quick" || faster) s -= minutes * 0.8;
   if (input.mode === "expiring" && usesSoon) s += 50;
   if (r.tags.includes("everyday")) s += 6;
+  // Sweets and drinks only when they are really made from what is in the kitchen
+  // (carrots and milk → gajar ka halwa), not as an answer to "what's for dinner".
+  const meal = r.courses.some((c) => c === "breakfast" || c === "lunch" || c === "dinner" || c === "snack");
+  if (!meal && (uses < 2 || starMissing)) s -= 90;
   if (input.refine.includes("Healthier") && r.tags.includes("healthy")) s += 25;
   return { r, missing, have, mains: mains.length, uses, usesSoon, minutes, score: s };
 }
@@ -97,8 +99,7 @@ export async function libraryIdeas(input: IdeasInput): Promise<{ ideas: Idea[]; 
     if (prefs.diet === "Vegan" && !r.tags.includes("vegan")) return false;
     if (avoid.some((a) => r.ingredients.some((i) => i.name.toLowerCase().includes(a.replace(/s$/, ""))))) return false;
     if (leftover) return leftover.recipes.includes(r.id);
-    // Meal ideas, not drinks or sweets, unless that is all the recipe is tagged as.
-    return r.courses.some((c) => c === "breakfast" || c === "lunch" || c === "dinner" || c === "snack");
+    return true;
   });
 
   // The person's main items: everything except onion, tomato, spices and staples.

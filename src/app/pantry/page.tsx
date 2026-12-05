@@ -3,24 +3,21 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useMemo, useState } from "react";
 import { VoiceSheet } from "@/components/VoiceSheet";
-import { Chip, Ms, Overline, Seg, Stepper, TopBar } from "@/components/ui";
+import { Chip, Ms, Overline, TopBar } from "@/components/ui";
 import { PANTRY_CATALOG, PANTRY_CATS, RECENT_ITEMS } from "@/lib/data/content";
-import { catalogItem, fmtQ, pantryTag, titleCase } from "@/lib/kitchen";
+import { pantryTag, titleCase } from "@/lib/kitchen";
 import { useApp } from "@/lib/store";
-
-type T = "15" | "30" | "45" | "any";
 
 function Pantry() {
   const params = useSearchParams();
   const router = useRouter();
   const d = useApp((s) => s.data);
-  const { togglePantry, setPantryQty, toggleSoon, removePantry, clearPantry, addPantry, runIdeas } = useApp.getState();
+  const { togglePantry, toggleSoon, removePantry, clearPantry, addPantry, runIdeas } = useApp.getState();
   useApp((s) => s.data.pantry); // re-render on pantry changes
 
   const [q, setQ] = useState("");
   const [cat, setCat] = useState("recent");
   const [voice, setVoice] = useState(params.get("voice") === "1");
-  const [t, setT] = useState<T>(() => (["15", "30", "45"].includes(parseInt(d.prefs.ptime, 10) + "") ? (parseInt(d.prefs.ptime, 10) + "") as T : "any"));
 
   useEffect(() => {
     if (params.get("focus") === "1") document.getElementById("pantry-search")?.focus();
@@ -39,11 +36,10 @@ function Pantry() {
     [query, cat],
   );
   const exact = query && list.some((c) => c.name.toLowerCase() === query);
-  const timeText = t === "any" ? "any time" : `${t} min`;
 
   const go = () => {
     if (!items.length) return;
-    runIdeas({ mode: "pantry", timeMin: t === "any" ? null : Number(t) }, { fresh: true });
+    runIdeas({ mode: "pantry", timeMin: null }, { fresh: true });
     router.push("/ideas");
   };
 
@@ -76,8 +72,7 @@ function Pantry() {
             <div className="list">
               {items.map((it) => {
                 const tag = pantryTag(it);
-                const step = catalogItem(it.name)?.step ?? 1;
-                return (
+                      return (
                   <div key={it.name} className="row gap8" style={{ padding: "8px 6px 8px 14px" }}>
                     <div className="grow stack" style={{ gap: 3, alignItems: "flex-start" }}>
                       <span style={{ fontSize: 15, fontWeight: 600 }}>{it.name}</span>
@@ -86,9 +81,6 @@ function Pantry() {
                         {tag.label}
                       </button>
                     </div>
-                    {it.qty != null ? (
-                      <Stepper label={it.name} value={fmtQ(it.qty, it.unit) || it.qty} onDec={() => setPantryQty(it.name, Math.max(step, +(it.qty! - step).toFixed(2)))} onInc={() => setPantryQty(it.name, +(it.qty! + step).toFixed(2))} />
-                    ) : null}
                     <button onClick={() => removePantry(it.name)} aria-label={`Remove ${it.name}`} style={{ width: 38, height: 40, border: "none", background: "none", color: "var(--ink3)", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center" }}>
                       <Ms n="close" size={20} />
                     </button>
@@ -119,18 +111,14 @@ function Pantry() {
           </div>
         </div>
 
-        <div className="stack gap10">
-          <Overline>How much time? · Prep + cook</Overline>
-          <Seg<T> label="How much time" value={t} onChange={setT} options={[["15", "15 min"], ["30", "30 min"], ["45", "45 min"], ["any", "Any"]]} />
-        </div>
       </div>
       <div className="footer">
         <span style={{ fontSize: 12, fontWeight: 600, color: "var(--ink2)", textAlign: "center" }}>
-          {items.length ? `${items.length} ingredients · ${timeText}${soonCount ? ` · ${soonCount} to use soon` : ""}` : "Add at least 3 ingredients to get ideas"}
+          {items.length ? `${items.length} item${items.length > 1 ? "s" : ""}${soonCount ? ` · ${soonCount} to use soon` : ""}` : "Add what you have. Two or three things is enough."}
         </span>
         <button className="btn btn-primary" onClick={go} disabled={!items.length}>
           <Ms n="auto_awesome" fill />
-          Show Me 3 Ideas
+          Show Me Dishes
         </button>
       </div>
       {voice ? <VoiceSheet onClose={() => setVoice(false)} /> : null}

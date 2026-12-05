@@ -75,12 +75,19 @@ export function isStaple(name: string): boolean {
   return STAPLES.some((s) => n === s || n.startsWith(s + " ") || n.endsWith(" " + s));
 }
 
+/** Words that turn one ingredient into a different one: coconut milk is not milk. */
+const OTHER_THING = /\b(coconut|almond|soy|soya|oat|peanut|cashew|ice|flour|atta|vinegar|essence|sauce|powder)\b/;
+
 export function pantryHas(pantry: Record<string, PantryItem>, ingredientName: string): boolean {
   if (isStaple(ingredientName)) return true;
   const k = ingKey(ingredientName);
   return Object.keys(pantry).some((p) => {
     const pk = ingKey(p);
-    return pk === k || (pk.length > 3 && k.includes(pk)) || (k.length > 3 && pk.includes(k));
+    if (pk === k) return true;
+    // "Milk" covers "full-fat milk" but not "coconut milk"; "rice" is not "rice flour".
+    if (pk.length > 3 && k.includes(pk)) return !OTHER_THING.test(k.replace(pk, ""));
+    if (k.length > 3 && pk.includes(k)) return !OTHER_THING.test(pk.replace(k, ""));
+    return false;
   });
 }
 
@@ -104,11 +111,18 @@ export function ingredientView(recipe: Recipe, pantry: Record<string, PantryItem
   });
 }
 
+/** Spices, nuts for garnish and other basics an Indian kitchen keeps; not counted when matching. */
+export const BASICS = /\b(turmeric|haldi|cumin|jeera|mustard seeds?|rai|chilli powder|red chill(i|y|ies)|coriander powder|garam masala|hing|asafoetida|bay lea(f|ves)|cloves?|cardamom|cinnamon|peppercorns?|fenugreek|methi seeds|fennel|saunf|ajwain|carom|curry leaves|kasuri methi|amchur|chaat masala|ginger|garlic|green chill(i|y|ies)|ghee|coriander leaves|ginger-garlic paste|sesame seeds|nutmeg|mace|star anise|saffron|baking soda|vinegar|jaggery|tamarind|lemon juice|cashews?|cashew nuts|almonds?|raisins|kishmish|pistachios?|chironji)\b/i;
+
+/**
+ * How much of a dish's main ingredients the person has. Salt, oil, spices and garnish are not
+ * counted, so "you have 2 of 3 main ingredients" means what it says.
+ */
 export function matchStats(recipe: Recipe, pantry: Record<string, PantryItem>, swap?: AppliedSwap | null) {
-  const view = ingredientView(recipe, pantry, swap);
+  const view = ingredientView(recipe, pantry, swap).filter((i) => !isStaple(i.name) && !BASICS.test(i.name));
   const have = view.filter((i) => i.have).length;
   const missing = view.filter((i) => !i.have).map((i) => i.name.toLowerCase());
-  return { have, total: view.length, missing, pct: view.length ? Math.round((have / view.length) * 100) : 0 };
+  return { have, total: view.length, missing, pct: view.length ? Math.round((have / view.length) * 100) : 100 };
 }
 
 /* ---------------- pantry ---------------- */

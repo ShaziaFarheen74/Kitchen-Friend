@@ -154,7 +154,7 @@ function IdeaCard({ idea }: { idea: Idea }) {
           <div className="grow" style={{ height: 6, borderRadius: 3, background: "var(--surface3)", overflow: "hidden" }}>
             <div style={{ width: `${m.pct}%`, height: 6, borderRadius: 3, background: "var(--fresh)" }} />
           </div>
-          <span style={{ fontSize: 12, fontWeight: 800, color: "var(--fresh)", whiteSpace: "nowrap" }}>{m.have} of {m.total} ingredients</span>
+          <span style={{ fontSize: 12, fontWeight: 800, color: "var(--fresh)", whiteSpace: "nowrap" }}>{m.total ? `${m.have} of ${m.total} main ingredients` : "Pantry basics only"}</span>
         </div>
         <span className="row gap6" style={{ fontSize: 13, fontWeight: 600, color: m.missing.length ? "var(--heat)" : "var(--fresh)" }}>
           <Ms n={m.missing.length ? "shopping_basket" : "check_circle"} fill size={17} />

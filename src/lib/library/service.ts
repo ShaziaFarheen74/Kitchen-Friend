@@ -124,6 +124,24 @@ export async function facets(): Promise<Facets> {
 }
 
 /** Public browse list: published recipes, or AI discoveries awaiting review when asked for. */
+/** Meals the home screen offers as tabs, and the library courses each one shows. */
+export const MEALS = { breakfast: ["breakfast"], lunch: ["lunch"], dinner: ["dinner"], snacks: ["snack", "starter"], desserts: ["dessert"] } as const;
+export type Meal = keyof typeof MEALS;
+
+/**
+ * Dishes for one meal (breakfast, lunch, dinner, snacks or desserts): everyday home dishes with a
+ * photograph first, then quicker ones. Only that meal's dishes.
+ */
+export async function mealDishes(meal: Meal, opts: { vegOnly?: boolean; noMeat?: boolean; limit?: number } = {}): Promise<{ items: LibraryCard[]; total: number }> {
+  const courses: readonly string[] = MEALS[meal];
+  const all = (await publishedRecipes()).filter(
+    (r) => r.status === "published" && r.courses.some((c) => courses.includes(c)) && (!opts.vegOnly || r.diet === "veg") && (!opts.noMeat || r.diet !== "nonveg"),
+  );
+  const rank = (r: LibraryRecipe) => (r.image ? 0 : 100) + (r.tags.includes("everyday") ? 0 : 30) + Math.max(0, r.courses.indexOf(courses[0])) * 45 + Math.min(r.prepMin + r.cookMin, 240) / 8;
+  const sorted = all.sort((a, b) => rank(a) - rank(b) || a.name.localeCompare(b.name));
+  return { items: sorted.slice(0, opts.limit ?? 12).map(toCard), total: all.length };
+}
+
 export async function listPublic(filter: LibraryFilter): Promise<{ items: LibraryCard[]; total: number }> {
   const { items, total } = await library().list({ ...filter, text: undefined, publicOnly: true, status: filter.status === "pending_review" ? "pending_review" : undefined });
   return { items: items.map(toCard), total };

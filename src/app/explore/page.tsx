@@ -41,6 +41,10 @@ export default function Explore() {
   const router = useRouter();
   const [q, setQ] = useState(remembered.q);
   const [browse, setBrowse] = useState<Browse>(remembered.browse);
+  useEffect(() => {
+    const course = new URLSearchParams(window.location.search).get("course");
+    if (course && /^[a-z]{3,12}$/.test(course)) setBrowse({ ...browse0, course });
+  }, []);
   const [found, setFound] = useState<SearchResponse | null>(null);
   const [searching, setSearching] = useState(false);
   const [searchErr, setSearchErr] = useState<string | null>(null);
