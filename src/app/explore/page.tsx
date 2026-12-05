@@ -291,7 +291,7 @@ export default function Explore() {
           <div className="hscroll bleed" style={{ gap: 12 }}>
             {PICKS.map((id) => CATALOG_RECIPES[id]).filter(Boolean).map((r) => (
               <Link key={r.id} href={`/recipe/${r.id}`} className="stack gap8" style={{ width: 150, flexShrink: 0, color: "var(--ink)" }}>
-                <div style={{ height: 150 }}><Photo k={r.photoKey} w={400} radius={20} alt={r.name} credit="text" /></div>
+                <div style={{ height: 150 }}><Photo k={r.photoKey} img={r.image} w={400} radius={20} alt={r.name} credit="text" /></div>
                 <span className="serif" style={{ fontSize: 16, lineHeight: 1.15 }}>{r.name}</span>
                 <span style={{ fontSize: 12, fontWeight: 600, color: "var(--ink3)" }}>{totalMin(r)} min · {r.difficulty}</span>
               </Link>

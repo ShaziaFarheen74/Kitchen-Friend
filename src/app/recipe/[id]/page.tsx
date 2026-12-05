@@ -270,8 +270,8 @@ export default function RecipePage() {
         ) : null}
       </div>
       <div className="footer row" style={{ gap: 10 }}>
-        <button className="btn btn-secondary" style={{ flex: 1, height: 54, fontSize: 13, padding: "0 10px", whiteSpace: "nowrap" }} onClick={toList}>
-          <Ms n="add_shopping_cart" />{missing.length ? `Add ${missing.length} to List` : "All in Stock"}
+        <button className="btn btn-secondary" style={{ flex: 1, height: 54, fontSize: 13, padding: "0 10px", whiteSpace: "nowrap" }} onClick={toList} title={missing.length ? `Put the ${missing.length} ingredient(s) you don't have on your shopping list` : undefined}>
+          <Ms n="add_shopping_cart" />{missing.length ? `Buy ${missing.length} Missing` : "All in Stock"}
         </button>
         <button className="btn btn-primary" style={{ flex: 1.4 }} onClick={cook} disabled={!ready}>
           {ready ? <Ms n="skillet" /> : <span className="spinner" style={{ width: 18, height: 18 }} />}

@@ -103,7 +103,7 @@ export default function Leftover() {
             <span className="serif" style={{ fontSize: 22 }}>{LO.name} <span style={{ color: "var(--plumInk)" }}>→</span> new meals</span>
             {LO.recipes.map((id) => CATALOG_RECIPES[id]).filter(Boolean).map((o) => (
               <button key={o.id} onClick={() => router.push(`/recipe/${o.id}`)} className="card row gap12" style={{ padding: 10, color: "var(--ink)", textAlign: "left", cursor: "pointer" }}>
-                <div style={{ width: 86, height: 86, flexShrink: 0 }}><Photo k={o.photoKey} w={300} radius={16} credit={false} alt={o.name} /></div>
+                <div style={{ width: 86, height: 86, flexShrink: 0 }}><Photo k={o.photoKey} img={o.image} w={300} radius={16} credit={false} alt={o.name} /></div>
                 <span className="grow stack gap4">
                   <span className="serif" style={{ fontSize: 18, lineHeight: 1.15 }}>{o.name}</span>
                   <span style={{ fontSize: 12, fontWeight: 700, color: "var(--ink3)" }}>{totalMin(o)} min · {o.difficulty}</span>

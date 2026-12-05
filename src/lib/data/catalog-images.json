@@ -1,0 +1,152 @@
+{
+ "curdRice": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Curd_rice_in_ICH_Bhopal.jpg/1280px-Curd_rice_in_ICH_Bhopal.jpg",
+  "credit": "Photo: Suyash Dwivedi · CC BY-SA 4.0",
+  "href": "https://commons.wikimedia.org/wiki/File:Curd_rice_in_ICH_Bhopal.jpg",
+  "creator": "Suyash Dwivedi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "Wikimedia Commons",
+  "attribution": "“Curd rice in ICH Bhopal” by Suyash Dwivedi, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "palak": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Aloo_Palak_potato.jpg/1280px-Aloo_Palak_potato.jpg",
+  "credit": "Photo: CNEcija12345 · CC BY-SA 4.0",
+  "href": "https://commons.wikimedia.org/wiki/File:Aloo_Palak_potato.jpg",
+  "creator": "CNEcija12345",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "Wikimedia Commons",
+  "attribution": "“Aloo Palak potato” by CNEcija12345, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "cutlets": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Vegetable_Cutlet_From_India.jpg/1280px-Vegetable_Cutlet_From_India.jpg",
+  "credit": "Photo: Ntarch · CC0",
+  "href": "https://commons.wikimedia.org/wiki/File:Vegetable_Cutlet_From_India.jpg",
+  "creator": "Ntarch",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "Wikimedia Commons",
+  "attribution": "“Vegetable Cutlet From India” by Ntarch, CC0, via Wikimedia Commons"
+ },
+ "lemonRice": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lemon_Rice_in_Kerala.jpg/1280px-Lemon_Rice_in_Kerala.jpg",
+  "credit": "Photo: Ganesh Gore · CC BY-SA 4.0",
+  "href": "https://commons.wikimedia.org/wiki/File:Lemon_Rice_in_Kerala.jpg",
+  "creator": "Ganesh Gore",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "Wikimedia Commons",
+  "attribution": "“Lemon Rice in Kerala” by Ganesh Gore, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "friedRice": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Vegetable_fried_rice_from_Kerala.jpg/1280px-Vegetable_fried_rice_from_Kerala.jpg",
+  "credit": "Photo: Ganesh Mohan T · CC BY-SA 4.0",
+  "href": "https://commons.wikimedia.org/wiki/File:Vegetable_fried_rice_from_Kerala.jpg",
+  "creator": "Ganesh Mohan T",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "Wikimedia Commons",
+  "attribution": "“Vegetable fried rice from Kerala” by Ganesh Mohan T, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "karahi": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Karahi_Chicken.jpg/1280px-Karahi_Chicken.jpg",
+  "credit": "Photo: Pankajrawat3 · CC BY-SA 4.0",
+  "href": "https://commons.wikimedia.org/wiki/File:Karahi_Chicken.jpg",
+  "creator": "Pankajrawat3",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "Wikimedia Commons",
+  "attribution": "“Karahi Chicken” by Pankajrawat3, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "pbm": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Paneer_butter_masala_2.jpg/1280px-Paneer_butter_masala_2.jpg",
+  "credit": "Photo: Gannu03 · CC BY-SA 4.0",
+  "href": "https://commons.wikimedia.org/wiki/File:Paneer_butter_masala_2.jpg",
+  "creator": "Gannu03",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "Wikimedia Commons",
+  "attribution": "“Paneer butter masala 2” by Gannu03, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "bhurji": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg/1280px-Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg",
+  "credit": "Photo: Status 401 · CC BY-SA 4.0",
+  "href": "https://commons.wikimedia.org/wiki/File:Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg",
+  "creator": "Status 401",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "Wikimedia Commons",
+  "attribution": "“Homemade Paneer Bhurji cooked in pan India” by Status 401, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "kadaiPaneer": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Kadai_paneer_with_garlic_naan.jpg/1280px-Kadai_paneer_with_garlic_naan.jpg",
+  "credit": "Photo: YKanchan07 · CC BY-SA 4.0",
+  "href": "https://commons.wikimedia.org/wiki/File:Kadai_paneer_with_garlic_naan.jpg",
+  "creator": "YKanchan07",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "Wikimedia Commons",
+  "attribution": "“Kadai paneer with garlic naan” by YKanchan07, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "khichdi": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Spicy_Khichdi.JPG",
+  "credit": "Photo: Seena.ge · CC BY-SA 4.0",
+  "href": "https://commons.wikimedia.org/wiki/File:Spicy_Khichdi.JPG",
+  "creator": "Seena.ge",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "Wikimedia Commons",
+  "attribution": "“Spicy Khichdi” by Seena.ge, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "alooTikki": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg/1280px-Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg",
+  "credit": "Photo: Gitika Gayan · CC BY-SA 4.0",
+  "href": "https://commons.wikimedia.org/wiki/File:Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg",
+  "creator": "Gitika Gayan",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "Wikimedia Commons",
+  "attribution": "“Aloo Tikki Homemade Assam DSC 002” by Gitika Gayan, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "alooChaat": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Aloo_Chaat.jpg/1280px-Aloo_Chaat.jpg",
+  "credit": "Photo: Obaid Raza · CC BY-SA 4.0",
+  "href": "https://commons.wikimedia.org/wiki/File:Aloo_Chaat.jpg",
+  "creator": "Obaid Raza",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "Wikimedia Commons",
+  "attribution": "“Aloo Chaat” by Obaid Raza, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "dosa": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Masala_dosa_01.jpg/1280px-Masala_dosa_01.jpg",
+  "credit": "Photo: Marajozkee · CC BY-SA 4.0",
+  "href": "https://commons.wikimedia.org/wiki/File:Masala_dosa_01.jpg",
+  "creator": "Marajozkee",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "Wikimedia Commons",
+  "attribution": "“Masala dosa 01” by Marajozkee, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "thali": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kerala_spicy_Fish_Curry.jpg/1280px-Kerala_spicy_Fish_Curry.jpg",
+  "credit": "Photo: Ramesh NG · CC BY-SA 2.0",
+  "href": "https://commons.wikimedia.org/wiki/File:Kerala_spicy_Fish_Curry.jpg",
+  "creator": "Ramesh NG",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "Wikimedia Commons",
+  "attribution": "“Kerala spicy Fish Curry” by Ramesh NG, CC BY-SA 2.0, via Wikimedia Commons"
+ },
+ "biryani": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/A_home_made_plate_of_mutton_biryani_served_with_chicken_kassa_cooked_in_the_bengali_style.jpg/1280px-A_home_made_plate_of_mutton_biryani_served_with_chicken_kassa_cooked_in_the_bengali_style.jpg",
+  "credit": "Photo: Subhrajyoti07 · CC BY-SA 4.0",
+  "href": "https://commons.wikimedia.org/wiki/File:A_home_made_plate_of_mutton_biryani_served_with_chicken_kassa_cooked_in_the_bengali_style.jpg",
+  "creator": "Subhrajyoti07",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "Wikimedia Commons",
+  "attribution": "“A home made plate of mutton biryani served with chicken kassa cooked in the bengali style” by Subhrajyoti07, CC BY-SA 4.0, via Wikimedia Commons"
+ }
+}

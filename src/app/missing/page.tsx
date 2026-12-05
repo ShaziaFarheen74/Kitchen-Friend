@@ -126,7 +126,7 @@ function Missing() {
                 <div className="grid2">
                   {res.alternatives.map((id) => CATALOG_RECIPES[id]).filter(Boolean).map((a) => (
                     <button key={a.id} onClick={() => router.push(`/recipe/${a.id}`)} className="stack gap6" style={{ padding: 0, border: "none", background: "none", textAlign: "left", color: "var(--ink)", cursor: "pointer" }}>
-                      <div style={{ height: 110, width: "100%" }}><Photo k={a.photoKey} w={500} radius={18} credit={false} alt={a.name} /></div>
+                      <div style={{ height: 110, width: "100%" }}><Photo k={a.photoKey} img={a.image} w={500} radius={18} credit={false} alt={a.name} /></div>
                       <span className="serif" style={{ fontSize: 16 }}>{a.name}</span>
                       <span style={{ fontSize: 12, fontWeight: 600, color: "var(--fresh)" }}>No {m || "extra"} needed</span>
                     </button>

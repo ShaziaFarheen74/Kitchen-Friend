@@ -1,0 +1,122 @@
+{
+ "sambar": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sambar_deer_skeleton_at_MAV-USP.jpg",
+  "why": "shows a sambar deer skeleton, not the dish"
+ },
+ "chapatiRoll": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken-kathi-roll-recipe.jpg",
+  "why": "chicken kathi roll; the recipe is vegetarian"
+ },
+ "tehri": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rice_Tehri_-_Chicken_Gravy_-_Onion_-_Salsa_Chicken_Shawarma_-_Kolkata_2013-03-14_5517.JPG",
+  "why": "shows chicken; the recipe is vegetarian"
+ },
+ "zan": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zan_and_Chicken_churpi.jpg",
+  "why": "shown with chicken; the recipe is vegetarian"
+ },
+ "kothu-parotta": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kothu_Parotta_(Chicken)_as_served_in_Tamil_Nadu,_India.jpg",
+  "why": "chicken kothu parotta; the recipe uses egg"
+ },
+ "kolkata-egg-roll": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egg_pork_roll_-_self_innovative_-_self_made_-_Kolkata-_west_bengal_-DSC0104.jpg",
+  "why": "egg and pork roll"
+ },
+ "sol-kadhi": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_pomfret_with_Solkadhi.jpg",
+  "why": "shown with fried fish; the drink is vegetarian"
+ },
+ "chapatiNoodles": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegetable_Chow_Mein_in_Shillong.jpg",
+  "why": "vegetable chow mein, not chapati noodles"
+ },
+ "chhattisgarhi-chila": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Escudo_prehisp%C3%A1nico_de_Chila_de_las_Flores.jpg",
+  "why": "a coat of arms, not food"
+ },
+ "dalParatha": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paratha_from_Narathiwas,_Thailand.jpg",
+  "why": "a paratha from Thailand, not dal paratha"
+ },
+ "dal-pitha": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podo_pitha.png",
+  "why": "podo pitha, a different dish"
+ },
+ "dalma": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalma,_UAE.jpg",
+  "why": "photo from the UAE, not Odia dalma"
+ },
+ "fara": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fara_(J%C3%A1my).JPG",
+  "why": "not the dish"
+ },
+ "filter-coffee": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Disassembled_South_Indian_coffee_filter.jpg",
+  "why": "the coffee filter, not the drink"
+ },
+ "galho": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galho_z.jpg",
+  "why": "unclear what it shows"
+ },
+ "gundruk-soup": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gundruk_1.jpg",
+  "why": "the dried leaves, not the soup"
+ },
+ "haah-kumura": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20260705_060414043.PORTRAIT~3.jpg",
+  "why": "untitled phone photo"
+ },
+ "haak-saag": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Collard_Plants.jpg",
+  "why": "collard plants growing, not the dish"
+ },
+ "kahwa": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Franz_Wilhelm_Junghuhn_-_Kahwah_Patua_-_Tafel.jpg",
+  "why": "a 19th-century illustration"
+ },
+ "khar": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Youngzin_Gemur_Khar_Lahaul_Jun24_A7CR_00176.jpg",
+  "why": "Khar from Lahaul, not the Assamese dish"
+ },
+ "kolhapuri-chicken": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kolhapuri_Chicken_Biriyani.jpg",
+  "why": "Kolhapuri chicken biryani, a different dish"
+ },
+ "kerala-vegetable-stew": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerala_Sambar.jpg",
+  "why": "Kerala sambar, a different dish"
+ },
+ "little-millet-curd-rice": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harka_Nuppu_(Cooked_Kodo_Millet_Rice).jpg",
+  "why": "plain millet rice, not curd rice"
+ },
+ "papad-ki-sabzi": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_kind_of_Assamese_veg_thali_with_moog_dal,_Red_dal,_Black_dal_with_elephant_apple,_alloo_sabji,_banana_blosom_sabji,,_couliflower_sabjipumpkin_sabji,_mixed_saag_sabji,_aloo_pitika_..raw_banana_fry_and_cucumbrer_slices.jpg",
+  "why": "an Assamese thali, not the dish"
+ },
+ "smoked-pork-with-bamboo-shoot": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naga_Thali_-_Student_Dhaba_-_Meghalaya_DSC_011.jpg",
+  "why": "a Naga thali, not the dish"
+ },
+ "shikanji": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fresh_Lime.JPG",
+  "why": "a lime, not the drink"
+ },
+ "alooRice": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dal_rice_with_dum_aloo_and_raw_salad.jpg",
+  "why": "dal rice with dum aloo, a different dish"
+ },
+ "bai": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mizo_food.jpg",
+  "why": "general Mizo food, not the dish"
+ },
+ "bajra-khichdi": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gujarati_Kathiyawadi_Dish.JPG",
+  "why": "a general Kathiyawadi dish"
+ },
+ "mathura-peda": {
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peda_Makers_of_Bokakhat.jpg",
+  "why": "people making peda in Assam"
+ }
+}

@@ -11,7 +11,7 @@ export const PHOTOS = {
     "id": "photo-1708782344490-9026aaa5eec7",
     "name": "Rimsha Noor",
     "user": "rimshaj123",
-    "desc": "paneer or vegetable gravy curry in a bowl"
+    "desc": "chicken curry in a bowl (shows meat: not for vegetarian dishes)"
   },
   "tray": {
     "id": "photo-1603496987351-f84a3ba5ec85",
@@ -146,8 +146,15 @@ export const PHOTO_KEYS = Object.keys(PHOTOS) as PhotoKey[];
 
 export interface PhotoRef { src: string; credit: string; href: string }
 
+/**
+ * Stock pictures that show no particular dish (a market, a stove, fresh greens). Only these are
+ * ever shown by key: a dish shows its own photograph or a plain placeholder, never a stock
+ * picture of some other dish.
+ */
+export const SCENE_PHOTOS = new Set(["market", "stove", "spinach", "greens"]);
+
 export function photo(key: string | null | undefined, w = 800): PhotoRef | null {
-  if (!key || !(key in PHOTOS)) return null;
+  if (!key || !(key in PHOTOS) || !SCENE_PHOTOS.has(key)) return null;
   const p = PHOTOS[key as PhotoKey];
   return {
     src: `https://images.unsplash.com/${p.id}?auto=format&fit=crop&w=${w}&q=70`,

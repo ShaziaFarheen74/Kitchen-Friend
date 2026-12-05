@@ -29,16 +29,6 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Akki Rotti” by Anand Narayan, CC BY-SA 4.0, via Wikimedia Commons"
  },
- "alooChaat": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Aloo_Chaat.jpg/1280px-Aloo_Chaat.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aloo_Chaat.jpg",
-  "creator": "Obaid Raza",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Aloo Chaat” by Obaid Raza, CC BY-SA 4.0, via Wikimedia Commons"
- },
  "aloo-gobi": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Aloo_gobi.jpg",
   "storagePath": null,
@@ -88,6 +78,16 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Aloo Posto” by SDBeast, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "alooChaat": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Aloo_Chaat.jpg/1280px-Aloo_Chaat.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aloo_Chaat.jpg",
+  "creator": "Obaid Raza",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Aloo Chaat” by Obaid Raza, CC BY-SA 4.0, via Wikimedia Commons"
  },
  "alooTikki": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg/1280px-Aloo_Tikki_-_Homemade_-_Assam_-_DSC_002.jpg",
@@ -179,16 +179,6 @@
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "attribution": "“Baghare Baingan” by Miansari66, CC0, via Wikimedia Commons"
  },
- "bai": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mizo_food.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mizo_food.jpg",
-  "creator": "Coolcolney",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Mizo food” by Coolcolney, CC BY-SA 4.0, via Wikimedia Commons"
- },
  "baingan-bharta": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Baingan_Ka_Bharta.JPG/1280px-Baingan_Ka_Bharta.JPG",
   "storagePath": null,
@@ -198,16 +188,6 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Baingan Ka Bharta” by Zeel Patel, CC BY-SA 4.0, via Wikimedia Commons"
- },
- "bajra-khichdi": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Gujarati_Kathiyawadi_Dish.JPG/1280px-Gujarati_Kathiyawadi_Dish.JPG",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gujarati_Kathiyawadi_Dish.JPG",
-  "creator": "Jalpaparakhiya",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Gujarati Kathiyawadi Dish” by Jalpaparakhiya, CC BY-SA 4.0, via Wikimedia Commons"
  },
  "bajre-ki-roti-with-lehsun-chutney": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bajra_Roti_and_Dal.JPG/1280px-Bajra_Roti_and_Dal.JPG",
@@ -309,6 +289,26 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Mutton Korma (Indian)” by Sharnab neogi, CC BY-SA 4.0, via Wikimedia Commons"
  },
+ "bhurji": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg/1280px-Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homemade_Paneer_Bhurji_cooked_in_pan_India.jpg",
+  "creator": "Status 401",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Homemade Paneer Bhurji cooked in pan India” by Status 401, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "biryani": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/A_home_made_plate_of_mutton_biryani_served_with_chicken_kassa_cooked_in_the_bengali_style.jpg/1280px-A_home_made_plate_of_mutton_biryani_served_with_chicken_kassa_cooked_in_the_bengali_style.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_home_made_plate_of_mutton_biryani_served_with_chicken_kassa_cooked_in_the_bengali_style.jpg",
+  "creator": "Subhrajyoti07",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“A home made plate of mutton biryani served with chicken kassa cooked in the bengali style” by Subhrajyoti07, CC BY-SA 4.0, via Wikimedia Commons"
+ },
  "bisi-bele-bath": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Bisi_Bele_Bath_%28Bisibelebath%29.JPG/1280px-Bisi_Bele_Bath_%28Bisibelebath%29.JPG",
   "storagePath": null,
@@ -359,26 +359,6 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“White Chana Madra” by Niyati Sharma 1505, CC BY-SA 4.0, via Wikimedia Commons"
  },
- "chapatiRoll": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Chicken-kathi-roll-recipe.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicken-kathi-roll-recipe.jpg",
-  "creator": "Vivekpat30",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Chicken kathi roll recipe” by Vivekpat30, CC BY-SA 4.0, via Wikimedia Commons"
- },
- "chapatiNoodles": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Vegetable_Chow_Mein_in_Shillong.jpg/1280px-Vegetable_Chow_Mein_in_Shillong.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegetable_Chow_Mein_in_Shillong.jpg",
-  "creator": "ANKAN",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Vegetable Chow Mein in Shillong” by ANKAN, CC BY-SA 4.0, via Wikimedia Commons"
- },
  "chettinad-chicken-curry": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/CHICKEN_CHETTINAD_-_Mini_Madras_2026-03-13.jpg/1280px-CHICKEN_CHETTINAD_-_Mini_Madras_2026-03-13.jpg",
   "storagePath": null,
@@ -388,16 +368,6 @@
   "license": "CC0",
   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "attribution": "“CHICKEN CHETTINAD Mini Madras 2026 03 13” by Andy Li, CC0, via Wikimedia Commons"
- },
- "chhattisgarhi-chila": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Escudo_prehisp%C3%A1nico_de_Chila_de_las_Flores.jpg/1280px-Escudo_prehisp%C3%A1nico_de_Chila_de_las_Flores.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Escudo_prehisp%C3%A1nico_de_Chila_de_las_Flores.jpg",
-  "creator": "Arsenio Aram",
-  "license": "CC BY 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-  "attribution": "“Escudo prehispánico de Chila de las Flores” by Arsenio Aram, CC BY 4.0, via Wikimedia Commons"
  },
  "chhena-poda": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Chhena_Poda-Puri-Odisha-IMG_1323.jpg/1280px-Chhena_Poda-Puri-Odisha-IMG_1323.jpg",
@@ -499,6 +469,16 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Coconut Laddu 2” by Gaurav Dhwaj Khadka, CC BY-SA 4.0, via Wikimedia Commons"
  },
+ "curdRice": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Curd_rice_in_ICH_Bhopal.jpg/1280px-Curd_rice_in_ICH_Bhopal.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Curd_rice_in_ICH_Bhopal.jpg",
+  "creator": "Suyash Dwivedi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Curd rice in ICH Bhopal” by Suyash Dwivedi, CC BY-SA 4.0, via Wikimedia Commons"
+ },
  "cutlets": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Vegetable_Cutlet_From_India.jpg/1280px-Vegetable_Cutlet_From_India.jpg",
   "storagePath": null,
@@ -538,16 +518,6 @@
   "license": "CC BY 2.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
   "attribution": "“Dahi Vada on Glass plate” by Ravi Talwar, CC BY 2.0, via Wikimedia Commons"
- },
- "palak": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Aloo_Palak_potato.jpg/1280px-Aloo_Palak_potato.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aloo_Palak_potato.jpg",
-  "creator": "CNEcija12345",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Aloo Palak potato” by CNEcija12345, CC BY-SA 4.0, via Wikimedia Commons"
  },
  "dal-baati-churma": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%22Delectable_Dal_Baati_Churma%22.jpg/1280px-%22Delectable_Dal_Baati_Churma%22.jpg",
@@ -589,26 +559,6 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
   "attribution": "“Dal Makhani” by Charles Haynes, CC BY-SA 2.0, via Wikimedia Commons"
  },
- "dalParatha": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Paratha_from_Narathiwas%2C_Thailand.jpg/1280px-Paratha_from_Narathiwas%2C_Thailand.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paratha_from_Narathiwas,_Thailand.jpg",
-  "creator": "Vee Satayamas",
-  "license": "CC BY 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-  "attribution": "“Paratha from Narathiwas, Thailand” by Vee Satayamas, CC BY 4.0, via Wikimedia Commons"
- },
- "dal-pitha": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Podo_pitha.png/1280px-Podo_pitha.png",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Podo_pitha.png",
-  "creator": "Meghana Mohanty",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Podo pitha” by Meghana Mohanty, CC BY-SA 4.0, via Wikimedia Commons"
- },
  "dal-tadka": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Dal_tadka_and_naan.jpg/1280px-Dal_tadka_and_naan.jpg",
   "storagePath": null,
@@ -619,26 +569,6 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Dal tadka and naan” by Wind Hashira, CC BY-SA 4.0, via Wikimedia Commons"
  },
- "dalma": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Dalma%2C_UAE.jpg/1280px-Dalma%2C_UAE.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dalma,_UAE.jpg",
-  "creator": "Axelspace Corporation",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Dalma, UAE” by Axelspace Corporation, CC BY-SA 4.0, via Wikimedia Commons"
- },
- "friedRice": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Vegetable_fried_rice_from_Kerala.jpg/1280px-Vegetable_fried_rice_from_Kerala.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegetable_fried_rice_from_Kerala.jpg",
-  "creator": "Ganesh Mohan T",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Vegetable fried rice from Kerala” by Ganesh Mohan T, CC BY-SA 4.0, via Wikimedia Commons"
- },
  "dhuska": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Dhuska.jpg/1280px-Dhuska.jpg",
   "storagePath": null,
@@ -648,6 +578,16 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Dhuska” by Parijatpathak30, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "dosa": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Masala_dosa_01.jpg/1280px-Masala_dosa_01.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masala_dosa_01.jpg",
+  "creator": "Marajozkee",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Masala dosa 01” by Marajozkee, CC BY-SA 4.0, via Wikimedia Commons"
  },
  "double-ka-meetha": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Double_Ka_Meetha.JPG/1280px-Double_Ka_Meetha.JPG",
@@ -709,25 +649,15 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Falooda icecream” by Wind Hashira, CC BY-SA 4.0, via Wikimedia Commons"
  },
- "fara": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Fara_%28J%C3%A1my%29.JPG/1280px-Fara_%28J%C3%A1my%29.JPG",
+ "friedRice": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Vegetable_fried_rice_from_Kerala.jpg/1280px-Vegetable_fried_rice_from_Kerala.jpg",
   "storagePath": null,
   "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fara_(J%C3%A1my).JPG",
-  "creator": "Maxx",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "attribution": "“Fara (Jámy)” by Maxx, CC BY-SA 3.0, via Wikimedia Commons"
- },
- "filter-coffee": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Disassembled_South_Indian_coffee_filter.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Disassembled_South_Indian_coffee_filter.jpg",
-  "creator": "en:User:Cheeni",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "attribution": "“Disassembled South Indian coffee filter” by en:User:Cheeni, CC BY-SA 3.0, via Wikimedia Commons"
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegetable_fried_rice_from_Kerala.jpg",
+  "creator": "Ganesh Mohan T",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Vegetable fried rice from Kerala” by Ganesh Mohan T, CC BY-SA 4.0, via Wikimedia Commons"
  },
  "gajar-ka-halwa": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Delicious_Gajar_Ka_Halwa.jpg/1280px-Delicious_Gajar_Ka_Halwa.jpg",
@@ -738,16 +668,6 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Delicious Gajar Ka Halwa” by Sharvarism, CC BY-SA 4.0, via Wikimedia Commons"
- },
- "galho": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Galho_z.jpg/1280px-Galho_z.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galho_z.jpg",
-  "creator": "Mateusbotanica2020",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Galho z” by Mateusbotanica2020, CC BY-SA 4.0, via Wikimedia Commons"
  },
  "galouti-kebab": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Galouti_Kebab.jpg/1280px-Galouti_Kebab.jpg",
@@ -839,16 +759,6 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Two Gulab Jamun in a plate 01” by Suyash.dwivedi, CC BY-SA 4.0, via Wikimedia Commons"
  },
- "gundruk-soup": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gundruk_1.jpg/1280px-Gundruk_1.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gundruk_1.jpg",
-  "creator": "Gaurav Dhwaj Khadka",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Gundruk 1” by Gaurav Dhwaj Khadka, CC BY-SA 4.0, via Wikimedia Commons"
- },
  "gutti-vankaya-kura": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Gutti-vankaya_kura.jpg",
   "storagePath": null,
@@ -858,26 +768,6 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Gutti vankaya kura” by Ashok Kumar P S, CC BY-SA 4.0, via Wikimedia Commons"
- },
- "haah-kumura": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/PXL_20260705_060414043.PORTRAIT~3.jpg/1280px-PXL_20260705_060414043.PORTRAIT~3.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:PXL_20260705_060414043.PORTRAIT~3.jpg",
-  "creator": "Meandmyflairs",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“PXL 20260705 060414043.PORTRAIT~3” by Meandmyflairs, CC BY-SA 4.0, via Wikimedia Commons"
- },
- "haak-saag": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Collard_Plants.jpg/1280px-Collard_Plants.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Collard_Plants.jpg",
-  "creator": "شارق کشمیری",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Collard Plants” by شارق کشمیری, CC BY-SA 4.0, via Wikimedia Commons"
  },
  "handvo": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Handvo_Gujarati_Food.jpg/1280px-Handvo_Gujarati_Food.jpg",
@@ -1029,16 +919,6 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "attribution": "“Samtal Kafli 2” by Girdi, CC BY 3.0, via Wikimedia Commons"
  },
- "kahwa": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Franz_Wilhelm_Junghuhn_-_Kahwah_Patua_-_Tafel.jpg/1280px-Franz_Wilhelm_Junghuhn_-_Kahwah_Patua_-_Tafel.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Franz_Wilhelm_Junghuhn_-_Kahwah_Patua_-_Tafel.jpg",
-  "creator": "Franz Junghuhn (1809-1864)",
-  "license": "Public domain",
-  "licenseUrl": "",
-  "attribution": "“Franz Wilhelm Junghuhn Kahwah Patua Tafel” by Franz Junghuhn (1809-1864), Public domain, via Wikimedia Commons"
- },
  "kaju-katli": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Kaju_katli_dessert_-_side_view.jpg/1280px-Kaju_katli_dessert_-_side_view.jpg",
   "storagePath": null,
@@ -1078,6 +958,16 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Hanggam Thongba (or Hangam Chamthong or Kangshoi or Kangsoi) mustard stew Traditional Meitei cuisine Gastronomic cultura” by User:Andrew Jabakumar, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "karahi": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Karahi_Chicken.jpg/1280px-Karahi_Chicken.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karahi_Chicken.jpg",
+  "creator": "Pankajrawat3",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Karahi Chicken” by Pankajrawat3, CC BY-SA 4.0, via Wikimedia Commons"
  },
  "kashmiri-dum-aloo": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Dum_Aloo_Kashmiri_India.jpg/1280px-Dum_Aloo_Kashmiri_India.jpg",
@@ -1119,26 +1009,6 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Chicken roast of Kerala 02” by Vis M, CC BY-SA 4.0, via Wikimedia Commons"
  },
- "thali": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kerala_spicy_Fish_Curry.jpg/1280px-Kerala_spicy_Fish_Curry.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerala_spicy_Fish_Curry.jpg",
-  "creator": "Ramesh NG",
-  "license": "CC BY-SA 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-  "attribution": "“Kerala spicy Fish Curry” by Ramesh NG, CC BY-SA 2.0, via Wikimedia Commons"
- },
- "kerala-vegetable-stew": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Kerala_Sambar.jpg/1280px-Kerala_Sambar.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerala_Sambar.jpg",
-  "creator": "Samphotography",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Kerala Sambar” by Samphotography, CC BY-SA 4.0, via Wikimedia Commons"
- },
  "kesari-bath": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Kesari_bhath.jpg/1280px-Kesari_bhath.jpg",
   "storagePath": null,
@@ -1169,25 +1039,15 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
   "attribution": "“Khandvi, Gujarati snack” by Kirti Poddar, CC BY 2.0, via Wikimedia Commons"
  },
- "khar": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Youngzin_Gemur_Khar_Lahaul_Jun24_A7CR_00176.jpg/1280px-Youngzin_Gemur_Khar_Lahaul_Jun24_A7CR_00176.jpg",
+ "khichdi": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Spicy_Khichdi.JPG",
   "storagePath": null,
   "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Youngzin_Gemur_Khar_Lahaul_Jun24_A7CR_00176.jpg",
-  "creator": "This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but p",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spicy_Khichdi.JPG",
+  "creator": "Seena.ge",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Youngzin Gemur Khar Lahaul Jun24 A7CR 00176” by This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but p, CC BY-SA 4.0, via Wikimedia Commons"
- },
- "kolhapuri-chicken": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Kolhapuri_Chicken_Biriyani.jpg/1280px-Kolhapuri_Chicken_Biriyani.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kolhapuri_Chicken_Biriyani.jpg",
-  "creator": "Yakshitha",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Kolhapuri Chicken Biriyani” by Yakshitha, CC BY-SA 4.0, via Wikimedia Commons"
+  "attribution": "“Spicy Khichdi” by Seena.ge, CC BY-SA 4.0, via Wikimedia Commons"
  },
  "kolkata-chicken-biryani": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Kolkata_mutton_biryani.jpg/1280px-Kolkata_mutton_biryani.jpg",
@@ -1198,16 +1058,6 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Kolkata mutton biryani” by DeepanjanGhosh, CC BY-SA 4.0, via Wikimedia Commons"
- },
- "kolkata-egg-roll": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Egg_pork_roll_-_self_innovative_-_self_made_-_Kolkata-_west_bengal_-DSC0104.jpg/1280px-Egg_pork_roll_-_self_innovative_-_self_made_-_Kolkata-_west_bengal_-DSC0104.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egg_pork_roll_-_self_innovative_-_self_made_-_Kolkata-_west_bengal_-DSC0104.jpg",
-  "creator": "Krishnendu84",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Egg pork roll self innovative self made Kolkata west bengal DSC0104” by Krishnendu84, CC BY-SA 4.0, via Wikimedia Commons"
  },
  "kosambari": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Kosambari.jpg/1280px-Kosambari.jpg",
@@ -1239,16 +1089,6 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Kothimbir vadi” by सदस्य:वि.नरसीकर, CC BY-SA 4.0, via Wikimedia Commons"
  },
- "kothu-parotta": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Kothu_Parotta_%28Chicken%29_as_served_in_Tamil_Nadu%2C_India.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kothu_Parotta_(Chicken)_as_served_in_Tamil_Nadu,_India.jpg",
-  "creator": "KARTY JazZ",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Kothu Parotta (Chicken) as served in Tamil Nadu, India” by KARTY JazZ, CC BY-SA 4.0, via Wikimedia Commons"
- },
  "kuzhi-paniyaram": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Kuzhi_Paniyaram.jpg/1280px-Kuzhi_Paniyaram.jpg",
   "storagePath": null,
@@ -1269,16 +1109,6 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
   "attribution": "“Laal Maas” by Veeds, CC BY 2.0, via Openverse (flickr)"
  },
- "karahi": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Karahi_Chicken.jpg/1280px-Karahi_Chicken.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karahi_Chicken.jpg",
-  "creator": "Pankajrawat3",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Karahi Chicken” by Pankajrawat3, CC BY-SA 4.0, via Wikimedia Commons"
- },
  "lemonRice": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Lemon_Rice_in_Kerala.jpg/1280px-Lemon_Rice_in_Kerala.jpg",
   "storagePath": null,
@@ -1298,16 +1128,6 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Litti Chokha 2” by Eddie Stann, CC BY-SA 4.0, via Wikimedia Commons"
- },
- "little-millet-curd-rice": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Harka_Nuppu_%28Cooked_Kodo_Millet_Rice%29.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harka_Nuppu_(Cooked_Kodo_Millet_Rice).jpg",
-  "creator": "Sannidhishetty",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Harka Nuppu (Cooked Kodo Millet Rice)” by Sannidhishetty, CC BY-SA 4.0, via Wikimedia Commons"
  },
  "luchi": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Alur_dom_%26_luchi.jpg/1280px-Alur_dom_%26_luchi.jpg",
@@ -1429,26 +1249,6 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Masala Chai” by Ganesh Mohan T, CC BY-SA 4.0, via Wikimedia Commons"
  },
- "khichdi": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Spicy_Khichdi.JPG",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spicy_Khichdi.JPG",
-  "creator": "Seena.ge",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Spicy Khichdi” by Seena.ge, CC BY-SA 4.0, via Wikimedia Commons"
- },
- "dosa": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Masala_dosa_01.jpg/1280px-Masala_dosa_01.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Masala_dosa_01.jpg",
-  "creator": "Marajozkee",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Masala dosa 01” by Marajozkee, CC BY-SA 4.0, via Wikimedia Commons"
- },
  "masala-omelette": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Masala_omelette_with_bread_toasties.jpg/1280px-Masala_omelette_with_bread_toasties.jpg",
   "storagePath": null,
@@ -1468,16 +1268,6 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Masor Tenga” by Rupak76, CC BY-SA 4.0, via Wikimedia Commons"
- },
- "mathura-peda": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Peda_Makers_of_Bokakhat.jpg/1280px-Peda_Makers_of_Bokakhat.jpg",
-  "storagePath": null,
-  "source": "Wikimedia Commons",
-  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peda_Makers_of_Bokakhat.jpg",
-  "creator": "Dr Vikramjit Kakati",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "attribution": "“Peda Makers of Bokakhat” by Dr Vikramjit Kakati, CC BY-SA 4.0, via Wikimedia Commons"
  },
  "medu-vada": {
   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Aesthetic_Medu_Vadai.jpg/1280px-Aesthetic_Medu_Vadai.jpg",
@@ -1598,5 +1388,775 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "attribution": "“Sprouts salad” by Keerthinellikkalaya, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "mysore-pak": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Ghee_Mysore_Pak.jpg/1280px-Ghee_Mysore_Pak.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ghee_Mysore_Pak.jpg",
+  "creator": "Vaidehi Pujary",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Ghee Mysore Pak” by Vaidehi Pujary, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "neer-dosa": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Neer_Dosa%28_Neer_Tellavu%29.jpg/1280px-Neer_Dosa%28_Neer_Tellavu%29.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neer_Dosa(_Neer_Tellavu).jpg",
+  "creator": "Yakshitha",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Neer Dosa( Neer Tellavu)” by Yakshitha, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "nihari": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Nihari.JPG/1280px-Nihari.JPG",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nihari.JPG",
+  "creator": "Miansari66",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "attribution": "“Nihari” by Miansari66, Public domain, via Wikimedia Commons"
+ },
+ "onion-pakora": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Onion_Pakora_01.jpg/1280px-Onion_Pakora_01.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Onion_Pakora_01.jpg",
+  "creator": "Marajozkee",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Onion Pakora 01” by Marajozkee, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "pakhala-bhata": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Pakhala_bhat.jpg/1280px-Pakhala_bhat.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pakhala_bhat.jpg",
+  "creator": "Subhransu",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Pakhala bhat” by Subhransu, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "palada-payasam": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Palada_Payasam.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palada_Payasam.jpg",
+  "creator": "Pooja Kabirdas",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Palada Payasam” by Pooja Kabirdas, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "palak": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Aloo_Palak_potato.jpg/1280px-Aloo_Palak_potato.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aloo_Palak_potato.jpg",
+  "creator": "CNEcija12345",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Aloo Palak potato” by CNEcija12345, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "palak-paneer": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Palakpaneer_Rayagada_Odisha_0009.jpg/1280px-Palakpaneer_Rayagada_Odisha_0009.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palakpaneer_Rayagada_Odisha_0009.jpg",
+  "creator": "Lopanayak",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Palakpaneer Rayagada Odisha 0009” by Lopanayak, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "paneer-tikka": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Panir_Tikka_Indian_cheese_grilled.jpg/1280px-Panir_Tikka_Indian_cheese_grilled.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panir_Tikka_Indian_cheese_grilled.jpg",
+  "creator": "Sonja Pauen - Stanhopea",
+  "license": "CC BY 2.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0/de/deed.en",
+  "attribution": "“Panir Tikka Indian cheese grilled” by Sonja Pauen - Stanhopea, CC BY 2.0 de, via Wikimedia Commons"
+ },
+ "pani-puri": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Indian_cuisine-Panipuri-03.jpg/1280px-Indian_cuisine-Panipuri-03.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_cuisine-Panipuri-03.jpg",
+  "creator": "Ramakrishna Reddy y",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "attribution": "“Indian cuisine Panipuri 03” by Ramakrishna Reddy y, CC BY-SA 2.0, via Wikimedia Commons"
+ },
+ "pav-bhaji": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Bhaji_pav_2.jpg/1280px-Bhaji_pav_2.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bhaji_pav_2.jpg",
+  "creator": "BHAAGIi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Bhaji pav 2” by BHAAGIi, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "pazham-pori": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Pazham_pori_making_04b_frying.jpg/1280px-Pazham_pori_making_04b_frying.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pazham_pori_making_04b_frying.jpg",
+  "creator": "Vis M",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Pazham pori making 04b frying” by Vis M, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "pbm": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Paneer_butter_masala_2.jpg/1280px-Paneer_butter_masala_2.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paneer_butter_masala_2.jpg",
+  "creator": "Gannu03",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Paneer butter masala 2” by Gannu03, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "pesarattu": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Pesarattu_making.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pesarattu_making.jpg",
+  "creator": "Ashok Kumar P S",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Pesarattu making” by Ashok Kumar P S, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "phirni": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Phirni_at_Cool_Point%2C_Chandni_Chawk.jpg/1280px-Phirni_at_Cool_Point%2C_Chandni_Chawk.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phirni_at_Cool_Point,_Chandni_Chawk.jpg",
+  "creator": "Anwesha394",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Phirni at Cool Point, Chandni Chawk” by Anwesha394, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "pindi-chole": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Pindi_Chana..JPG/1280px-Pindi_Chana..JPG",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pindi_Chana..JPG",
+  "creator": "Miansari66",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "attribution": "“Pindi Chana.” by Miansari66, CC0, via Wikimedia Commons"
+ },
+ "pork-vindaloo": {
+  "url": "https://live.staticflickr.com/4290/35134763340_3446a16584_b.jpg",
+  "storagePath": null,
+  "source": "Openverse",
+  "sourceUrl": "https://www.flickr.com/photos/81497476@N00/35134763340",
+  "creator": "nakashi",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "attribution": "“Pork Vindaloo curry plate at Oiwa Shokudo, Nishi Ogikubo” by nakashi, CC BY-SA 2.0, via Openverse (flickr)"
+ },
+ "prawn-balchao": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Prawns_Balchao.jpg/1280px-Prawns_Balchao.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prawns_Balchao.jpg",
+  "creator": "notpresleybutelvis",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Prawns Balchao” by notpresleybutelvis, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "punjabi-kadhi-pakora": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Kadhi_Pakora.jpg/1280px-Kadhi_Pakora.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kadhi_Pakora.jpg",
+  "creator": "Ams4wiki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Kadhi Pakora” by Ams4wiki, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "punjabi-samosa": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Samosa_4.jpg/1280px-Samosa_4.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Samosa_4.jpg",
+  "creator": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Samosa 4” by Gaurav Dhwaj Khadka, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "punugulu": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Punugulu1.JPG/1280px-Punugulu1.JPG",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Punugulu1.JPG",
+  "creator": "Balajijagadesh",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Punugulu1” by Balajijagadesh, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "puran-poli": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Bobbattu_%28Puran_Poli%29_in_making_in_Kadapa%2C_Andhra_Pradesh.jpg/1280px-Bobbattu_%28Puran_Poli%29_in_making_in_Kadapa%2C_Andhra_Pradesh.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bobbattu_(Puran_Poli)_in_making_in_Kadapa,_Andhra_Pradesh.jpg",
+  "creator": "PJeganathan",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Bobbattu (Puran Poli) in making in Kadapa, Andhra Pradesh” by PJeganathan, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "puttu-with-kadala-curry": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Coconut_puttu%2C_kadala_curry_and_steamed_banana.jpg/1280px-Coconut_puttu%2C_kadala_curry_and_steamed_banana.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coconut_puttu,_kadala_curry_and_steamed_banana.jpg",
+  "creator": "Deepak Kumaran",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "attribution": "“Coconut puttu, kadala curry and steamed banana” by Deepak Kumaran, CC BY 2.0, via Wikimedia Commons"
+ },
+ "pyaaz-kachori": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Jodhpuri_Kanda%28Pyaaz%29_Kachori_inside_stuffing.jpg/1280px-Jodhpuri_Kanda%28Pyaaz%29_Kachori_inside_stuffing.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jodhpuri_Kanda(Pyaaz)_Kachori_inside_stuffing.jpg",
+  "creator": "PabIoChocobar",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "attribution": "“Jodhpuri Kanda(Pyaaz) Kachori inside stuffing” by PabIoChocobar, CC0, via Wikimedia Commons"
+ },
+ "qubani-ka-meetha": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Kubani_ka_Meetha.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kubani_ka_Meetha.jpg",
+  "creator": "Manasi nafde",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Kubani ka Meetha” by Manasi nafde, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "ragi-dosa": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Ragi_Dosa_Mumbai.jpg/1280px-Ragi_Dosa_Mumbai.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ragi_Dosa_Mumbai.jpg",
+  "creator": "Pradeep717",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Ragi Dosa Mumbai” by Pradeep717, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "ragi-mudde": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/RAGI_MUDDE.JPG/1280px-RAGI_MUDDE.JPG",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:RAGI_MUDDE.JPG",
+  "creator": "Vsigamany",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“RAGI MUDDE” by Vsigamany, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "rajasthani-kadhi": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Rajasthani_Kadhi.jpg/1280px-Rajasthani_Kadhi.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rajasthani_Kadhi.jpg",
+  "creator": "Saurabhshekhar2329",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Rajasthani Kadhi” by Saurabhshekhar2329, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "rajma-chawal": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Rajma_Chawal_Thali.jpg/1280px-Rajma_Chawal_Thali.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rajma_Chawal_Thali.jpg",
+  "creator": "Medhi jyoti",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Rajma Chawal Thali” by Medhi jyoti, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "rasgulla": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Rasgulla_With_Rabdi.jpg/1280px-Rasgulla_With_Rabdi.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rasgulla_With_Rabdi.jpg",
+  "creator": "Prakrutim",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Rasgulla With Rabdi” by Prakrutim, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "rasmalai": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ras_malai.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ras_malai.jpg",
+  "creator": "Darakshanehaluddin",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "attribution": "“Ras malai” by Darakshanehaluddin, CC0, via Wikimedia Commons"
+ },
+ "rava-idli": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/MTR_Rava_Idli.jpg/1280px-MTR_Rava_Idli.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:MTR_Rava_Idli.jpg",
+  "creator": "Maharana7573",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“MTR Rava Idli” by Maharana7573, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "rava-upma": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Upma_South_India.JPG/1280px-Upma_South_India.JPG",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Upma_South_India.JPG",
+  "creator": "Intodustin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Upma South India” by Intodustin, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "rice-kheer": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Kheer.jpg/1280px-Kheer.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kheer.jpg",
+  "creator": "stu spivack",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "attribution": "“Kheer” by stu spivack, CC BY-SA 2.0, via Wikimedia Commons"
+ },
+ "rogan-josh": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Rogan_josh02.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rogan_josh02.jpg",
+  "creator": "gahdjun",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "attribution": "“Rogan josh02” by gahdjun, CC BY 2.0, via Wikimedia Commons"
+ },
+ "sabudana-khichdi": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Sabudana_Khichdi_with_Sweet_curd.JPG/1280px-Sabudana_Khichdi_with_Sweet_curd.JPG",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sabudana_Khichdi_with_Sweet_curd.JPG",
+  "creator": "Dheerajk88",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Sabudana Khichdi with Sweet curd” by Dheerajk88, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "sabudana-vada": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Sabudana_Vada.jpg/1280px-Sabudana_Vada.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sabudana_Vada.jpg",
+  "creator": "Yakshitha",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Sabudana Vada” by Yakshitha, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "sakkarai-pongal": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Sakkarai_Pongal_%28516038873%29.jpg/1280px-Sakkarai_Pongal_%28516038873%29.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sakkarai_Pongal_(516038873).jpg",
+  "creator": "Balamurugan Natarajan from chennai, India",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "attribution": "“Sakkarai Pongal (516038873)” by Balamurugan Natarajan from chennai, India, CC BY 2.0, via Wikimedia Commons"
+ },
+ "sandesh": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Indian_Bengali_Aam_sandesh%2C_a_type_of_popular_sweet_%28confectionery%29%2C_photographed_by_Yogabrata_Chakraborty%2C_on_May_11%2C_2023.jpg/1280px-Indian_Bengali_Aam_sandesh%2C_a_type_of_popular_sweet_%28confectionery%29%2C_photographed_by_Yogabrata_Chakraborty%2C_on_May_11%2C_2023.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Bengali_Aam_sandesh,_a_type_of_popular_sweet_(confectionery),_photographed_by_Yogabrata_Chakraborty,_on_May_11,_2023.jpg",
+  "creator": "Billjones94",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Indian Bengali Aam sandesh, a type of popular sweet (confectionery), photographed by Yogabrata Chakraborty, on May 11, 2” by Billjones94, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "santula": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Santula_Odia_Cuisine.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santula_Odia_Cuisine.jpg",
+  "creator": "ସୁଭ ପା/Subhashish Panigrahi",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "attribution": "“Santula Odia Cuisine” by ସୁଭ ପା/Subhashish Panigrahi, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ "sarson-ka-saag": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sarson_Ka_Saag_-_Mohali_2016-08-06_8227.JPG/1280px-Sarson_Ka_Saag_-_Mohali_2016-08-06_8227.JPG",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarson_Ka_Saag_-_Mohali_2016-08-06_8227.JPG",
+  "creator": "Biswarup Ganguly",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "attribution": "“Sarson Ka Saag Mohali 2016 08 06 8227” by Biswarup Ganguly, CC BY 3.0, via Wikimedia Commons"
+ },
+ "sarva-pindi": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sarvapindi_%2C_mango_pickle_-_aavakai.jpg/1280px-Sarvapindi_%2C_mango_pickle_-_aavakai.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarvapindi_,_mango_pickle_-_aavakai.jpg",
+  "creator": "Apoorva lakshmi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Sarvapindi , mango pickle aavakai” by Apoorva lakshmi, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "sattu-paratha": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Sattu_Paratha.jpg/1280px-Sattu_Paratha.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sattu_Paratha.jpg",
+  "creator": "Samar Fatma",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Sattu Paratha” by Samar Fatma, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "sawhchiar": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Sawhchiar.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sawhchiar.jpg",
+  "creator": "Coolcolney",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Sawhchiar” by Coolcolney, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "sel-roti": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Sel_roti.jpg/1280px-Sel_roti.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sel_roti.jpg",
+  "creator": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Sel roti” by Gaurav Dhwaj Khadka, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "sev-puri": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Sev_Puri_2023.jpg/1280px-Sev_Puri_2023.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sev_Puri_2023.jpg",
+  "creator": "Yakshitha",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Sev Puri 2023” by Yakshitha, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "sev-tameta-nu-shaak": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Sev_Tameta_Nu_Shaak.jpg/1280px-Sev_Tameta_Nu_Shaak.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sev_Tameta_Nu_Shaak.jpg",
+  "creator": "UserWiki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Sev Tameta Nu Shaak” by UserWiki, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "shahi-tukda": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Shahi_Tukra.jpg/1280px-Shahi_Tukra.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shahi_Tukra.jpg",
+  "creator": "Sumit Surai",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Shahi Tukra” by Sumit Surai, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "sheer-khurma": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sheer_Khurma_special.JPG/1280px-Sheer_Khurma_special.JPG",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sheer_Khurma_special.JPG",
+  "creator": "Miansari66",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "attribution": "“Sheer Khurma special” by Miansari66, Public domain, via Wikimedia Commons"
+ },
+ "shorshe-ilish": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Shorshe_Ilish_Maach.jpg/1280px-Shorshe_Ilish_Maach.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shorshe_Ilish_Maach.jpg",
+  "creator": "Marajozkee",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Shorshe Ilish Maach” by Marajozkee, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "shrikhand": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Shrikhand_london_kastoori.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shrikhand_london_kastoori.jpg",
+  "creator": "Secretlondon",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "attribution": "“Shrikhand london kastoori” by Secretlondon, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ "shukto": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Shukto-Ahare_Bangla_2016_DSC_7615.jpg/1280px-Shukto-Ahare_Bangla_2016_DSC_7615.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shukto-Ahare_Bangla_2016_DSC_7615.jpg",
+  "creator": "Schwiki",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Shukto Ahare Bangla 2016 DSC 7615” by Schwiki, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "siddu": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Kullvi_Siddu_%28Himachal_Pradesh%29.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kullvi_Siddu_(Himachal_Pradesh).jpg",
+  "creator": "Rajani Gairshail",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Kullvi Siddu (Himachal Pradesh)” by Rajani Gairshail, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "singju": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Yongchaak_Singju_with_Hawai_Maton.jpg/1280px-Yongchaak_Singju_with_Hawai_Maton.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yongchaak_Singju_with_Hawai_Maton.jpg",
+  "creator": "Punshiba18",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "attribution": "“Yongchaak Singju with Hawai Maton” by Punshiba18, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ "skyu": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Skyu_2010.jpg/1280px-Skyu_2010.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skyu_2010.jpg",
+  "creator": "Quentin Talon",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "attribution": "“Skyu 2010” by Quentin Talon, CC BY-SA 3.0, via Wikimedia Commons"
+ },
+ "sooji-halwa": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Sooji_Halwa_%28Semolina_Pudding%29.JPG/1280px-Sooji_Halwa_%28Semolina_Pudding%29.JPG",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sooji_Halwa_(Semolina_Pudding).JPG",
+  "creator": "Mdsmds0",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Sooji Halwa (Semolina Pudding)” by Mdsmds0, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "sweet-punjabi-lassi": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Lassi_1.jpg/1280px-Lassi_1.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lassi_1.jpg",
+  "creator": "Gaurav Dhwaj Khadka",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Lassi 1” by Gaurav Dhwaj Khadka, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "tandoori-chicken": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Tandoori_chicken_Indian.jpg/1280px-Tandoori_chicken_Indian.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tandoori_chicken_Indian.jpg",
+  "creator": "pelican",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "attribution": "“Tandoori chicken Indian” by pelican, CC BY-SA 2.0, via Wikimedia Commons"
+ },
+ "thalassery-chicken-biryani": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Thalassery_biryani_-1.jpg/1280px-Thalassery_biryani_-1.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thalassery_biryani_-1.jpg",
+  "creator": "Sheetal",
+  "license": "CC BY 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+  "attribution": "“Thalassery biryani 1” by Sheetal, CC BY 2.5, via Wikimedia Commons"
+ },
+ "thali": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kerala_spicy_Fish_Curry.jpg/1280px-Kerala_spicy_Fish_Curry.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerala_spicy_Fish_Curry.jpg",
+  "creator": "Ramesh NG",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "attribution": "“Kerala spicy Fish Curry” by Ramesh NG, CC BY-SA 2.0, via Wikimedia Commons"
+ },
+ "thalipeeth": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Thalipeeth_-_Maharashtra.jpg/1280px-Thalipeeth_-_Maharashtra.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thalipeeth_-_Maharashtra.jpg",
+  "creator": "Avinashvh1n1",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Thalipeeth Maharashtra” by Avinashvh1n1, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "thandai": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Thandai_Drink.JPG/1280px-Thandai_Drink.JPG",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thandai_Drink.JPG",
+  "creator": "Nithyascorner",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Thandai Drink” by Nithyascorner, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "thekua": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Thekuaa.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thekuaa.jpg",
+  "creator": "Magadhkingdom",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Thekuaa” by Magadhkingdom, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "thukpa": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Thukpa%2C_Tibetan_noodle_in_Osaka%2C_Japan.jpg/1280px-Thukpa%2C_Tibetan_noodle_in_Osaka%2C_Japan.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thukpa,_Tibetan_noodle_in_Osaka,_Japan.jpg",
+  "creator": "m-louis from Osaka",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "attribution": "“Thukpa, Tibetan noodle in Osaka, Japan” by m-louis from Osaka, CC BY-SA 2.0, via Wikimedia Commons"
+ },
+ "til-pitha": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Til_Pitha_2.jpg/1280px-Til_Pitha_2.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Til_Pitha_2.jpg",
+  "creator": "পাপৰি বৰা",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Til Pitha 2” by পাপৰি বৰা, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "tomato-rasam": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Tomato_Rasam_-_Home_Made.JPG/1280px-Tomato_Rasam_-_Home_Made.JPG",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tomato_Rasam_-_Home_Made.JPG",
+  "creator": "Mailz2kumar",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Tomato Rasam Home Made” by Mailz2kumar, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "ukadiche-modak": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ukadiche_Modak%2C_full_and_split.jpg/1280px-Ukadiche_Modak%2C_full_and_split.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ukadiche_Modak,_full_and_split.jpg",
+  "creator": "Dharmadhyaksha",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Ukadiche Modak, full and split” by Dharmadhyaksha, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "ulava-charu": {
+  "url": "https://live.staticflickr.com/2884/32713252822_52476321f2_b.jpg",
+  "storagePath": null,
+  "source": "Openverse",
+  "sourceUrl": "https://www.flickr.com/photos/56766281@N00/32713252822",
+  "creator": "balusss",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "attribution": "“రాగి ముద్ద -- ఉలవ చారు” by balusss, CC BY-SA 2.0, via Openverse (flickr)"
+ },
+ "undhiyu": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Undhiyu.jpg/1280px-Undhiyu.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Undhiyu.jpg",
+  "creator": "Jatan1992",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Undhiyu” by Jatan1992, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "vada-pav": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Crunchy_Crispy_Vada_pav.jpg/1280px-Crunchy_Crispy_Vada_pav.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crunchy_Crispy_Vada_pav.jpg",
+  "creator": "Sharvarism",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Crunchy Crispy Vada pav” by Sharvarism, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "vangi-bath": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Vaanghi_Baath.jpg/1280px-Vaanghi_Baath.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vaanghi_Baath.jpg",
+  "creator": "Sherin",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Vaanghi Baath” by Sherin, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "varan-bhaat": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Varan_Bhat.jpg/1280px-Varan_Bhat.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Varan_Bhat.jpg",
+  "creator": "Kashmira3091",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Varan Bhat” by Kashmira3091, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "veg-hakka-noodles": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Tasty_hakka_noodles_image.jpg/1280px-Tasty_hakka_noodles_image.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tasty_hakka_noodles_image.jpg",
+  "creator": "SGUae",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "attribution": "“Tasty hakka noodles image” by SGUae, CC BY 4.0, via Wikimedia Commons"
+ },
+ "vegetable-pulao": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Andhra_Vegetable_Pulao_-_WCI-Day0-Dinner.jpg/1280px-Andhra_Vegetable_Pulao_-_WCI-Day0-Dinner.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andhra_Vegetable_Pulao_-_WCI-Day0-Dinner.jpg",
+  "creator": "Sumitsurai",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Andhra Vegetable Pulao WCI Day0 Dinner” by Sumitsurai, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "ven-pongal": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Ven_Pongal_%26_sakkarai_pongal_with_vada_%26_bonda.jpg/1280px-Ven_Pongal_%26_sakkarai_pongal_with_vada_%26_bonda.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ven_Pongal_%26_sakkarai_pongal_with_vada_%26_bonda.jpg",
+  "creator": "Raamsanjay",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Ven Pongal & sakkarai pongal with vada & bonda” by Raamsanjay, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "wahan-mosdeng": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Wahan_Mosdeng_and_Ruti-_Agartala-_Tripura.jpg/1280px-Wahan_Mosdeng_and_Ruti-_Agartala-_Tripura.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wahan_Mosdeng_and_Ruti-_Agartala-_Tripura.jpg",
+  "creator": "Tuhi2001",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Wahan Mosdeng and Ruti Agartala Tripura” by Tuhi2001, CC BY-SA 4.0, via Wikimedia Commons"
+ },
+ "zunka-bhakri": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Jhunka_Bhakri_Marathi_Food_by_Dr._Raju_Kasambe_DSCN0221_%288%29.jpg/1280px-Jhunka_Bhakri_Marathi_Food_by_Dr._Raju_Kasambe_DSCN0221_%288%29.jpg",
+  "storagePath": null,
+  "source": "Wikimedia Commons",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jhunka_Bhakri_Marathi_Food_by_Dr._Raju_Kasambe_DSCN0221_(8).jpg",
+  "creator": "Dr. Raju Kasambe",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "attribution": "“Jhunka Bhakri Marathi Food by Dr. Raju Kasambe DSCN0221 (8)” by Dr. Raju Kasambe, CC BY-SA 4.0, via Wikimedia Commons"
  }
 }

@@ -10,7 +10,7 @@ import { readFileSync, readdirSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { createClient } from "@supabase/supabase-js";
 import { catalogAsLibrary } from "../src/lib/library/catalog-meta";
-import { libraryToRow } from "../src/lib/library/convert";
+import { libraryToRow, toImage } from "../src/lib/library/convert";
 import { likelySameDish } from "../src/lib/library/match";
 import { checkRecipe, inputToLibrary } from "../src/lib/library/schema";
 import type { LibraryImage, LibraryRecipe } from "../src/lib/library/types";
@@ -32,7 +32,7 @@ async function main() {
     if (!checked.ok) problems.push(...checked.problems.map((p) => `built-in ${r.id}: ${p}`));
   }
 
-  for (const file of readdirSync(DIR).filter((f) => f.endsWith(".json") && f !== "photos.json").sort()) {
+  for (const file of readdirSync(DIR).filter((f) => f.endsWith(".json") && f !== "photos.json" && f !== "photo-rejects.json").sort()) {
     const list = JSON.parse(readFileSync(join(DIR, file), "utf8")) as unknown[];
     for (const raw of list) {
       const label = `${file}: ${(raw as { slug?: string }).slug ?? "?"}`;
@@ -65,6 +65,10 @@ async function main() {
 
   library.sort((a, b) => a.name.localeCompare(b.name));
   writeFileSync("src/lib/library/seed.json", JSON.stringify(library));
+  // The recipes built into the app are shown on some screens straight from the app's own files;
+  // give those screens the same licensed photographs (and nothing else).
+  const builtIn = Object.fromEntries(catalogAsLibrary().filter((r) => photos[r.id]).map((r) => [r.id, toImage(photos[r.id])]));
+  writeFileSync("src/lib/data/catalog-images.json", JSON.stringify(builtIn, null, 1) + "\n");
 
   const count = (key: (r: LibraryRecipe) => string[]) => {
     const m = new Map<string, number>();

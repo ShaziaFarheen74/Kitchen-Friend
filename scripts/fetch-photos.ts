@@ -24,6 +24,7 @@ import type { LibraryImage, LibraryRecipe } from "../src/lib/library/types";
 
 const SEED = "src/lib/library/seed.json";
 const OUT = "data/library/photos.json";
+const REJECTS = "data/library/photo-rejects.json";
 const BUCKET = "recipe-photos";
 const args = process.argv.slice(2);
 const flag = (name: string) => args.includes(name);
@@ -74,7 +75,11 @@ async function main() {
 
   const db = flag("--store") || flag("--push") ? supabase() : null;
   const limit = Number(value("--limit") ?? 0) || Infinity;
-  const todo = library.filter((r) => !photos[r.id]).slice(0, limit);
+  // Photos a person looked at and turned down (wrong dish, meat on a vegetarian dish...). Those
+  // recipes are not looked up again automatically: the search would find the same picture.
+  // Remove a recipe from photo-rejects.json, or add a photo in Recipe Studio, to change that.
+  const rejected: Record<string, { sourceUrl: string; why: string }> = existsSync(REJECTS) ? JSON.parse(readFileSync(REJECTS, "utf8")) : {};
+  const todo = library.filter((r) => !photos[r.id] && !rejected[r.id]).slice(0, limit);
   console.log(`${library.length} recipes, ${Object.keys(photos).length} already have a photo, looking up ${todo.length}.`);
 
   const missed: string[] = [];

@@ -210,11 +210,6 @@ export function ingredientPhoto(item: PantryItem): string {
   const n = item.name.toLowerCase();
   if (/spinach|palak|methi/.test(n)) return "spinach";
   if (/coriander|mint|herb|curry leaves|greens/.test(n)) return "greens";
-  if (/rice/.test(n)) return "platesrice";
-  if (/dal|lentil/.test(n)) return "dals";
-  if (/chapati|roti|paratha|bread/.test(n)) return "southmeal";
-  if (/chicken|mutton|meat|keema/.test(n)) return "chickenplate";
-  if (/paneer/.test(n)) return "tray";
   return "market";
 }
 

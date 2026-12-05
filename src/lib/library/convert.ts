@@ -1,4 +1,3 @@
-import { guessPhotoKey } from "@/lib/ai/map";
 import type { Recipe, RecipeImage } from "@/lib/types";
 import { searchFields } from "./schema";
 import type { LibraryCard, LibraryImage, LibraryRecipe } from "./types";
@@ -25,7 +24,8 @@ export function toRecipe(r: LibraryRecipe): Recipe {
   return {
     id: r.id,
     name: r.name,
-    photoKey: guessPhotoKey(r.name),
+    // Only the recipe's own licensed photograph; otherwise the plain placeholder, never a picture of another dish.
+    photoKey: "",
     image: toImage(r.image),
     sources: r.sources,
     cuisine: r.cuisine || r.state || r.region,
@@ -68,7 +68,8 @@ export function toCard(r: LibraryRecipe): LibraryCard {
     description: r.description,
     totalMin: r.prepMin + r.cookMin,
     difficulty: r.difficulty,
-    photoKey: guessPhotoKey(r.name),
+    // Only the recipe's own licensed photograph; otherwise the plain placeholder, never a picture of another dish.
+    photoKey: "",
     image: image ? { src: image.src, credit: image.credit, href: image.href } : null,
     origin: r.origin,
     status: r.status,

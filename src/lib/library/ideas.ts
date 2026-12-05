@@ -29,29 +29,49 @@ const BASICS = /\b(turmeric|haldi|cumin|jeera|mustard seeds?|rai|chilli powder|r
 const toPantry = (list: PantryLike): Record<string, PantryItem> =>
   Object.fromEntries(list.map((i) => [i.name, { ...newPantryItem(i.name), ...i, qty: i.qty ?? null, unit: i.unit ?? "", soon: !!i.soon, cat: i.cat ?? "veg" }]));
 
+/** In almost every Indian dish, so having them says little about whether a dish suits the kitchen. */
+const AROMATICS = /\b(onions?|pyaa?z|shallots?|tomato(es)?|tamatar|spring onions?)\b/i;
+
 interface Scored {
   r: LibraryRecipe;
   missing: string[];
   have: number;
   mains: number;
+  /** How many of the person's main items (not onion, tomato or spices) the dish uses. */
+  uses: number;
   usesSoon: boolean;
   minutes: number;
   score: number;
 }
 
-function score(r: LibraryRecipe, pantry: Record<string, PantryItem>, soonKeys: string[], input: IdeasInput, faster: boolean): Scored {
+/**
+ * How well a recipe fits the kitchen. What matters most, in order:
+ *   1. it uses the person's main items (potatoes, paneer, chicken...), not just onion and tomato;
+ *   2. they have the dish's own main ingredient (the first one listed) — an omelette without eggs
+ *      is not "something you can cook";
+ *   3. little else to buy, and it fits the time they have.
+ */
+function score(r: LibraryRecipe, pantry: Record<string, PantryItem>, heroes: PantryItem[], soonKeys: string[], input: IdeasInput, faster: boolean): Scored {
   const mains = r.ingredients.filter((i) => !isStaple(i.name) && !BASICS.test(i.name));
   const missing = mains.filter((i) => !pantryHas(pantry, i.name)).map((i) => i.name.toLowerCase());
   const have = mains.length - missing.length;
+  const heroPantry = Object.fromEntries(heroes.map((h) => [h.name, h]));
+  const uses = mains.filter((i) => pantryHas(heroPantry, i.name)).length;
+  const star = mains.find((i) => !AROMATICS.test(i.name));
+  const starMissing = !!star && !pantryHas(pantry, star.name);
   const usesSoon = r.ingredients.some((i) => soonKeys.includes(ingKey(i.name)));
   const minutes = r.prepMin + r.cookMin;
+
   let s = (mains.length ? have / mains.length : 0) * 100 - missing.length * 14 + Math.min(have, 5) * 6;
-  if (input.timeMin && minutes > input.timeMin) s -= 80;
+  s += Math.min(uses, 3) * 45;
+  if (starMissing) s -= 60;
+  if (heroes.length && uses === 0) s -= 40;
+  if (input.timeMin && minutes > input.timeMin) s -= minutes <= input.timeMin * 1.5 ? 25 : 80;
   if (input.mode === "quick" || faster) s -= minutes * 0.8;
   if (input.mode === "expiring" && usesSoon) s += 50;
   if (r.tags.includes("everyday")) s += 6;
   if (input.refine.includes("Healthier") && r.tags.includes("healthy")) s += 25;
-  return { r, missing, have, mains: mains.length, usesSoon, minutes, score: s };
+  return { r, missing, have, mains: mains.length, uses, usesSoon, minutes, score: s };
 }
 
 const kind = (r: LibraryRecipe) => r.name.toLowerCase().split(" ").pop() ?? "";
@@ -81,8 +101,10 @@ export async function libraryIdeas(input: IdeasInput): Promise<{ ideas: Idea[]; 
     return r.courses.some((c) => c === "breakfast" || c === "lunch" || c === "dinner" || c === "snack");
   });
 
+  // The person's main items: everything except onion, tomato, spices and staples.
+  const heroes = Object.values(pantry).filter((p) => !AROMATICS.test(p.name) && !BASICS.test(p.name) && !isStaple(p.name));
   const ranked = pool
-    .map((r) => score(r, pantry, soonKeys, input, faster))
+    .map((r) => score(r, pantry, heroes, soonKeys, input, faster))
     .map((s) => (input.mode === "surprise" ? { ...s, score: s.score + ((s.r.name.length * 7919 + new Date().getUTCDate() * 31) % 41) - 20 } : s))
     .sort((a, b) => b.score - a.score || a.r.name.localeCompare(b.r.name));
 
@@ -105,7 +127,10 @@ export async function libraryIdeas(input: IdeasInput): Promise<{ ideas: Idea[]; 
     return { recipe: { ...recipe, why }, badge, why };
   });
 
-  const close = picked.length === 3 && picked.filter((s) => s.mains >= 2 && s.missing.length <= 2 && s.have >= 2).length >= 2 && (!input.timeMin || picked.every((s) => s.minutes <= input.timeMin!));
+  // Good enough to answer without AI: at least two ideas use the person's main items (or, with
+  // nothing but onion and tomato in the kitchen, at least two need little shopping), and all fit the time.
+  const fits = (x: Scored) => x.mains >= 2 && x.missing.length <= 2 && x.have >= 2 && (!heroes.length || x.uses > 0);
+  const close = picked.length === 3 && picked.filter(fits).length >= 2 && (!input.timeMin || picked.every((x) => x.minutes <= input.timeMin! * 1.5));
   return { ideas, close };
 }
 

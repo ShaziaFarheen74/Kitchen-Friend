@@ -1,12 +1,13 @@
 // Started from the Claude Design prototype data (shazia-data.js). Safe to edit by hand.
-import type { Recipe } from "@/lib/types";
+import type { Recipe, RecipeImage } from "@/lib/types";
+import CATALOG_IMAGES from "./catalog-images.json";
 
 /** The recipes built into the app (they also work with no connection). Quantities are for `servings` (4) people. */
-export const CATALOG_RECIPES: Record<string, Recipe> = {
+const BUILT_IN: Record<string, Recipe> = {
   "alooRice": {
     "id": "alooRice",
     "name": "Tawa Aloo Rice",
-    "photoKey": "friedrice",
+    "photoKey": "",
     "cuisine": "North Indian",
     "diet": "veg",
     "prepMin": 5,
@@ -110,7 +111,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "curdRice": {
     "id": "curdRice",
     "name": "Tadka Curd Rice",
-    "photoKey": "dals",
+    "photoKey": "",
     "cuisine": "South Indian",
     "diet": "veg",
     "prepMin": 5,
@@ -193,7 +194,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "palak": {
     "id": "palak",
     "name": "Dahi Palak Aloo",
-    "photoKey": "vegbowl",
+    "photoKey": "",
     "cuisine": "North Indian",
     "diet": "veg",
     "prepMin": 10,
@@ -284,7 +285,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "cutlets": {
     "id": "cutlets",
     "name": "Crispy Rice Cutlets",
-    "photoKey": "samosa",
+    "photoKey": "",
     "cuisine": "Street style",
     "diet": "veg",
     "prepMin": 15,
@@ -373,7 +374,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "lemonRice": {
     "id": "lemonRice",
     "name": "Lemon Rice",
-    "photoKey": "platesrice",
+    "photoKey": "",
     "cuisine": "South Indian",
     "diet": "veg",
     "prepMin": 5,
@@ -451,7 +452,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "friedRice": {
     "id": "friedRice",
     "name": "Desi Veg Fried Rice",
-    "photoKey": "pulao",
+    "photoKey": "",
     "cuisine": "Indo-Chinese",
     "diet": "veg",
     "prepMin": 10,
@@ -527,7 +528,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "karahi": {
     "id": "karahi",
     "name": "Lahori Chicken Karahi",
-    "photoKey": "karahi",
+    "photoKey": "",
     "cuisine": "Pakistani",
     "diet": "nonveg",
     "prepMin": 10,
@@ -616,7 +617,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "pbm": {
     "id": "pbm",
     "name": "Paneer Butter Masala",
-    "photoKey": "tikka",
+    "photoKey": "",
     "cuisine": "North Indian",
     "diet": "veg",
     "prepMin": 10,
@@ -708,7 +709,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "bhurji": {
     "id": "bhurji",
     "name": "Paneer Bhurji",
-    "photoKey": "tray",
+    "photoKey": "",
     "cuisine": "North Indian",
     "diet": "veg",
     "prepMin": 5,
@@ -779,7 +780,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "kadaiPaneer": {
     "id": "kadaiPaneer",
     "name": "Kadai Paneer",
-    "photoKey": "curry",
+    "photoKey": "",
     "cuisine": "North Indian",
     "diet": "veg",
     "prepMin": 15,
@@ -929,7 +930,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "dalParatha": {
     "id": "dalParatha",
     "name": "Dal Paratha",
-    "photoKey": "southmeal",
+    "photoKey": "",
     "cuisine": "North Indian",
     "diet": "veg",
     "prepMin": 20,
@@ -1047,7 +1048,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "khichdi": {
     "id": "khichdi",
     "name": "Masala Dal Khichdi",
-    "photoKey": "steelbowl",
+    "photoKey": "",
     "cuisine": "Gujarati",
     "diet": "veg",
     "prepMin": 10,
@@ -1189,7 +1190,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "chapatiNoodles": {
     "id": "chapatiNoodles",
     "name": "Chapati Noodles",
-    "photoKey": "spread",
+    "photoKey": "",
     "cuisine": "Indo-Chinese",
     "diet": "veg",
     "prepMin": 10,
@@ -1324,7 +1325,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "chapatiRoll": {
     "id": "chapatiRoll",
     "name": "Chapati Kathi Roll",
-    "photoKey": "chickenplate",
+    "photoKey": "",
     "cuisine": "Street style",
     "diet": "veg",
     "prepMin": 10,
@@ -1440,7 +1441,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "alooTikki": {
     "id": "alooTikki",
     "name": "Aloo Tikki",
-    "photoKey": "grill",
+    "photoKey": "",
     "cuisine": "Street style",
     "diet": "veg",
     "prepMin": 15,
@@ -1558,7 +1559,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "alooChaat": {
     "id": "alooChaat",
     "name": "Aloo Chaat",
-    "photoKey": "southmeal",
+    "photoKey": "",
     "cuisine": "Street style",
     "diet": "veg",
     "prepMin": 10,
@@ -1681,7 +1682,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "dosa": {
     "id": "dosa",
     "name": "Masala Dosa",
-    "photoKey": "dosa",
+    "photoKey": "",
     "cuisine": "South Indian",
     "diet": "veg",
     "prepMin": 20,
@@ -1826,7 +1827,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "thali": {
     "id": "thali",
     "name": "Kerala Fish Thali",
-    "photoKey": "thali",
+    "photoKey": "",
     "cuisine": "Kerala",
     "diet": "nonveg",
     "prepMin": 25,
@@ -1992,7 +1993,7 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
   "biryani": {
     "id": "biryani",
     "name": "Sunday Biryani",
-    "photoKey": "biryani",
+    "photoKey": "",
     "cuisine": "Hyderabadi",
     "diet": "nonveg",
     "prepMin": 30,
@@ -2059,3 +2060,11 @@ export const CATALOG_RECIPES: Record<string, Recipe> = {
     "complete": true
   }
 };
+
+/**
+ * Each recipe shows its own licensed photograph (found by scripts/fetch-photos.ts, written by
+ * npm run library:build), or a plain placeholder. Never a picture of a different dish.
+ */
+export const CATALOG_RECIPES: Record<string, Recipe> = Object.fromEntries(
+  Object.entries(BUILT_IN).map(([id, r]) => [id, { ...r, image: (CATALOG_IMAGES as Record<string, RecipeImage>)[id] ?? null }]),
+);

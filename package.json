@@ -12,7 +12,7 @@
     "library:build": "tsx scripts/build-library.ts",
     "library:seed": "tsx --env-file=.env.local scripts/build-library.ts --push",
     "library:photos": "tsx --env-file-if-exists=.env.local scripts/fetch-photos.ts",
-    "test": "tsx --test tests/match.test.ts tests/photos.test.ts",
+    "test": "tsx --conditions=react-server --test tests/match.test.ts tests/photos.test.ts tests/ideas.test.ts",
     "test:matrix": "tsx --test --test-concurrency=1 tests/matrix.test.ts"
   },
   "dependencies": {
