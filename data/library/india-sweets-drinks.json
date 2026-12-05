@@ -1,0 +1,2492 @@
+[
+  {
+    "slug": "masala-chai",
+    "name": "Masala Chai",
+    "altNames": [
+      "Masala Chaa",
+      "Masala Tea",
+      "Spiced Chai",
+      "Chai Masala Tea",
+      "Masala Chay"
+    ],
+    "region": "North-East",
+    "state": "Assam",
+    "cuisine": "Assam",
+    "courses": [
+      "beverage",
+      "breakfast"
+    ],
+    "tags": [
+      "everyday",
+      "quick"
+    ],
+    "diet": "veg",
+    "description": "India's everyday spiced milk tea: strong Assam tea leaves boiled with ginger, cardamom and whole spices, then simmered with milk and sugar until rich and caramel-coloured.",
+    "prepMin": 2,
+    "cookMin": 8,
+    "servings": 2,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Green cardamom",
+        "qty": 3,
+        "unit": ""
+      },
+      {
+        "name": "Cloves",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Cinnamon",
+        "qty": 0.5,
+        "unit": "inch",
+        "note": "a small piece"
+      },
+      {
+        "name": "Black peppercorns",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch"
+      },
+      {
+        "name": "Water",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "name": "Tea leaves",
+        "qty": 2,
+        "unit": "tsp",
+        "note": "strong Assam CTC tea"
+      },
+      {
+        "name": "Milk",
+        "qty": 1,
+        "unit": "cup",
+        "note": "full-fat"
+      },
+      {
+        "name": "Sugar",
+        "qty": 2,
+        "unit": "tsp",
+        "note": "or to taste"
+      }
+    ],
+    "equipment": [
+      "Saucepan",
+      "Mortar and pestle",
+      "Tea strainer"
+    ],
+    "steps": [
+      {
+        "text": "Lightly pound the cardamom, cloves, cinnamon and peppercorns in a mortar until they just crack open and smell fragrant. Crush the ginger separately.",
+        "timerSec": 0,
+        "uses": [
+          "Green cardamom · 3",
+          "Cloves · 2",
+          "Cinnamon · ½ inch",
+          "Black peppercorns · 2",
+          "Ginger · 1 inch"
+        ]
+      },
+      {
+        "text": "Bring the water to a boil in a saucepan. Add the crushed spices and ginger and boil until the water turns pale gold and smells strongly of ginger and cardamom.",
+        "timerSec": 120,
+        "uses": [
+          "Water · 1½ cups"
+        ]
+      },
+      {
+        "text": "Add the tea leaves and boil until the water is a deep reddish brown.",
+        "timerSec": 60,
+        "uses": [
+          "Tea leaves · 2 tsp"
+        ]
+      },
+      {
+        "text": "Pour in the milk, add the sugar and bring back to a boil. When the chai rises, lower the heat and simmer, letting it rise and settle two or three times, until it is the colour of caramel.",
+        "timerSec": 180,
+        "uses": [
+          "Milk · 1 cup",
+          "Sugar · 2 tsp"
+        ]
+      },
+      {
+        "text": "Strain into cups, pressing the leaves lightly with a spoon, and serve at once while piping hot.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Always boil the ginger in the water before the milk goes in; raw ginger added straight to milk can make it split.",
+      "For a stronger, kadak chai, simmer two minutes longer rather than adding more tea leaves, which only makes it bitter."
+    ],
+    "nutrition": {
+      "kcal": 95,
+      "protein": 4,
+      "carbs": 10,
+      "fat": 4
+    },
+    "photoQuery": "Masala chai",
+    "sources": []
+  },
+  {
+    "slug": "mango-lassi",
+    "name": "Mango Lassi",
+    "altNames": [
+      "Aam Lassi",
+      "Aam ki Lassi",
+      "Mango Lassee",
+      "Amb Lassi"
+    ],
+    "region": "North",
+    "state": "Punjab",
+    "cuisine": "Punjab",
+    "courses": [
+      "beverage"
+    ],
+    "tags": [
+      "quick",
+      "sweet"
+    ],
+    "diet": "veg",
+    "description": "A thick, chilled Punjabi summer drink of ripe mango blended with fresh curd, a little milk and a pinch of cardamom.",
+    "prepMin": 10,
+    "cookMin": 0,
+    "servings": 2,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Ripe mango",
+        "qty": 2,
+        "unit": "",
+        "note": "medium, sweet and non-fibrous"
+      },
+      {
+        "name": "Sugar",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "adjust to the sweetness of the mango"
+      },
+      {
+        "name": "Cardamom powder",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Curd",
+        "qty": 1.5,
+        "unit": "cups",
+        "note": "fresh, thick and chilled"
+      },
+      {
+        "name": "Milk",
+        "qty": 0.25,
+        "unit": "cup",
+        "note": "chilled"
+      },
+      {
+        "name": "Ice cubes",
+        "qty": 6,
+        "unit": ""
+      },
+      {
+        "name": "Pistachios",
+        "qty": 1,
+        "unit": "tsp",
+        "note": "chopped, to garnish"
+      }
+    ],
+    "equipment": [
+      "Blender"
+    ],
+    "steps": [
+      {
+        "text": "Peel the mangoes, cut the flesh away from the stone and chop it roughly. You should have about one and a half cups.",
+        "timerSec": 0,
+        "uses": [
+          "Ripe mango · 2"
+        ]
+      },
+      {
+        "text": "Blend the mango with the sugar and cardamom until it is a completely smooth, glossy puree with no fibres.",
+        "timerSec": 0,
+        "uses": [
+          "Sugar · 2 tbsp",
+          "Cardamom powder · 1 pinch"
+        ]
+      },
+      {
+        "text": "Add the curd, milk and ice. Blend in short bursts for about 20 seconds, only until the lassi is pale orange and frothy on top; blending longer thins the curd.",
+        "timerSec": 20,
+        "uses": [
+          "Curd · 1½ cups",
+          "Milk · ¼ cup",
+          "Ice cubes · 6"
+        ]
+      },
+      {
+        "text": "Taste and add a little more sugar if the mango was tart. Pour into tall glasses, sprinkle the pistachios on top and serve straight away.",
+        "timerSec": 0,
+        "uses": [
+          "Pistachios · 1 tsp"
+        ]
+      }
+    ],
+    "tips": [
+      "Use curd that is fresh and not sour; sour curd fights with the mango.",
+      "Out of season, one cup of unsweetened mango pulp works in place of the fresh fruit."
+    ],
+    "nutrition": {
+      "kcal": 260,
+      "protein": 8,
+      "carbs": 44,
+      "fat": 7
+    },
+    "photoQuery": "Mango lassi",
+    "sources": []
+  },
+  {
+    "slug": "shikanji",
+    "name": "Shikanji",
+    "altNames": [
+      "Shikanjvi",
+      "Shikanjabeen",
+      "Nimbu Pani",
+      "Nimbu Shikanji",
+      "Masala Nimbu Pani"
+    ],
+    "region": "North",
+    "state": "Delhi",
+    "cuisine": "Delhi",
+    "courses": [
+      "beverage"
+    ],
+    "tags": [
+      "quick",
+      "vegan",
+      "street-food"
+    ],
+    "diet": "veg",
+    "description": "North India's spiced lemonade, sold from street carts across Delhi in summer: lemon juice and sugar sharpened with black salt, roasted cumin and pepper.",
+    "prepMin": 10,
+    "cookMin": 2,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Cumin seeds",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Lemon",
+        "qty": 3,
+        "unit": "",
+        "note": "large and juicy"
+      },
+      {
+        "name": "Sugar",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Chilled water",
+        "qty": 4,
+        "unit": "cups"
+      },
+      {
+        "name": "Black salt",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Salt",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Black pepper powder",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Mint leaves",
+        "qty": 12,
+        "unit": ""
+      },
+      {
+        "name": "Ice cubes",
+        "qty": 8,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Small pan",
+      "Jug",
+      "Mortar and pestle"
+    ],
+    "steps": [
+      {
+        "text": "Dry roast the cumin seeds in a small pan on low heat, stirring, until they turn a shade darker and smell nutty. Cool, then crush to a coarse powder.",
+        "timerSec": 120,
+        "uses": [
+          "Cumin seeds · 1½ tsp"
+        ]
+      },
+      {
+        "text": "Squeeze the lemons into a jug and pick out the seeds. You should have about 6 tablespoons of juice.",
+        "timerSec": 0,
+        "uses": [
+          "Lemon · 3"
+        ]
+      },
+      {
+        "text": "Add the sugar and 1 cup of the water and stir until no grains of sugar are left at the bottom.",
+        "timerSec": 0,
+        "uses": [
+          "Sugar · 5 tbsp",
+          "Chilled water · 1 cup"
+        ]
+      },
+      {
+        "text": "Stir in the black salt, salt, pepper and roasted cumin. Crush the mint leaves between your palms until they smell strong, drop them in and pour in the rest of the water.",
+        "timerSec": 0,
+        "uses": [
+          "Black salt · 1 tsp",
+          "Salt · ¼ tsp",
+          "Black pepper powder · ¼ tsp",
+          "Mint leaves · 12",
+          "Chilled water · 3 cups"
+        ]
+      },
+      {
+        "text": "Taste and balance the sweet, sour and salt to your liking. Pour over ice and serve at once, stirring first because the spices settle.",
+        "timerSec": 0,
+        "uses": [
+          "Ice cubes · 8"
+        ]
+      }
+    ],
+    "tips": [
+      "Dissolve the sugar before adding the spices; it will not melt easily once the water is very cold.",
+      "For the street-cart version, top up with chilled soda water instead of the last 2 cups of plain water."
+    ],
+    "nutrition": {
+      "kcal": 65,
+      "protein": 0,
+      "carbs": 17,
+      "fat": 0
+    },
+    "photoQuery": "Shikanji",
+    "sources": []
+  },
+  {
+    "slug": "jaljeera",
+    "name": "Jaljeera",
+    "altNames": [
+      "Jal Jeera",
+      "Jaljira",
+      "Jal Jira",
+      "Jeera Pani"
+    ],
+    "region": "West",
+    "state": "Rajasthan",
+    "cuisine": "Rajasthan",
+    "courses": [
+      "beverage"
+    ],
+    "tags": [
+      "vegan",
+      "street-food",
+      "healthy"
+    ],
+    "diet": "veg",
+    "description": "A tangy, cooling cumin and mint drink from the hot plains of Rajasthan and North India, soured with tamarind and dry mango and served ice cold, often before a meal to wake up the appetite.",
+    "prepMin": 45,
+    "cookMin": 3,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Tamarind",
+        "qty": 1,
+        "unit": "tbsp",
+        "note": "seedless, soaked in a little warm water"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Fennel seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Black peppercorns",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Mint leaves",
+        "qty": 1,
+        "unit": "cup",
+        "note": "loosely packed"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Ginger",
+        "qty": 0.5,
+        "unit": "inch"
+      },
+      {
+        "name": "Chilled water",
+        "qty": 4,
+        "unit": "cups"
+      },
+      {
+        "name": "Dry mango powder",
+        "qty": 1,
+        "unit": "tsp",
+        "note": "amchur"
+      },
+      {
+        "name": "Black salt",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Asafoetida",
+        "qty": 1,
+        "unit": "pinch",
+        "note": "hing"
+      },
+      {
+        "name": "Sugar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Lemon",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Boondi",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "plain salted, to garnish"
+      }
+    ],
+    "equipment": [
+      "Small pan",
+      "Mixer grinder",
+      "Jug",
+      "Sieve"
+    ],
+    "steps": [
+      {
+        "text": "Soak the tamarind in a quarter cup of warm water until soft, then squeeze out the brown pulp and discard the fibres.",
+        "timerSec": 600,
+        "uses": [
+          "Tamarind · 1 tbsp"
+        ]
+      },
+      {
+        "text": "Dry roast the cumin, fennel and peppercorns on low heat, stirring, until the cumin is dark brown and smells smoky. Let them cool.",
+        "timerSec": 150,
+        "uses": [
+          "Cumin seeds · 1 tbsp",
+          "Fennel seeds · 1 tsp",
+          "Black peppercorns · ½ tsp"
+        ]
+      },
+      {
+        "text": "Grind the roasted spices with the mint, coriander, ginger and a quarter cup of the water to a smooth, dark green paste.",
+        "timerSec": 0,
+        "uses": [
+          "Mint leaves · 1 cup",
+          "Coriander leaves · ½ cup",
+          "Ginger · ½ inch",
+          "Chilled water · ¼ cup"
+        ]
+      },
+      {
+        "text": "Scrape the paste into a jug. Add the tamarind pulp, dry mango powder, black salt, asafoetida, sugar, the juice of the lemon and the rest of the water. Stir until the sugar dissolves, then add salt to taste.",
+        "timerSec": 0,
+        "uses": [
+          "Dry mango powder · 1 tsp",
+          "Black salt · 1½ tsp",
+          "Asafoetida · 1 pinch",
+          "Sugar · 1 tbsp",
+          "Lemon · 1",
+          "Chilled water · 3¾ cups",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Strain through a sieve if you like it smooth, then chill so the flavours settle and deepen.",
+        "timerSec": 1800,
+        "uses": []
+      },
+      {
+        "text": "Stir well, because the spices sink, pour into glasses and float the boondi on top just before serving so it stays crisp.",
+        "timerSec": 0,
+        "uses": [
+          "Boondi · 2 tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "Roast the cumin properly dark; pale cumin gives a flat drink without the smoky taste jaljeera is known for.",
+      "The green paste keeps for three days in the fridge, so you can mix a fresh glass whenever you want one."
+    ],
+    "nutrition": {
+      "kcal": 40,
+      "protein": 1,
+      "carbs": 9,
+      "fat": 1
+    },
+    "photoQuery": "Jaljeera",
+    "sources": []
+  },
+  {
+    "slug": "aam-panna",
+    "name": "Aam Panna",
+    "altNames": [
+      "Kairi Panha",
+      "Kairiche Panhe",
+      "Aam Panha",
+      "Aam ka Panna",
+      "Raw Mango Panna",
+      "Kairi ka Panna"
+    ],
+    "region": "West",
+    "state": "Maharashtra",
+    "cuisine": "Maharashtra",
+    "courses": [
+      "beverage"
+    ],
+    "tags": [
+      "vegan",
+      "healthy",
+      "festival"
+    ],
+    "diet": "veg",
+    "description": "A sweet and sour summer cooler made from boiled raw green mangoes. This is the Maharashtrian way, known as kairi panha, sweetened with jaggery and scented with cardamom and saffron.",
+    "prepMin": 15,
+    "cookMin": 20,
+    "servings": 6,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Raw green mango",
+        "qty": 500,
+        "unit": "g",
+        "note": "2 large, firm and sour"
+      },
+      {
+        "name": "Water",
+        "qty": 2,
+        "unit": "cups",
+        "note": "for cooking the mangoes"
+      },
+      {
+        "name": "Jaggery",
+        "qty": 200,
+        "unit": "g",
+        "note": "grated, about 1 cup"
+      },
+      {
+        "name": "Cardamom powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Saffron",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Chilled water",
+        "qty": 6,
+        "unit": "cups",
+        "note": "to dilute"
+      },
+      {
+        "name": "Ice cubes",
+        "qty": 12,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Pressure cooker",
+      "Blender",
+      "Jug"
+    ],
+    "steps": [
+      {
+        "text": "Wash the mangoes and pressure cook them whole with the water for 3 whistles, or boil covered for 20 minutes, until the skin turns pale olive and the flesh is very soft when pressed.",
+        "timerSec": 900,
+        "uses": [
+          "Raw green mango · 500 g",
+          "Water · 2 cups"
+        ]
+      },
+      {
+        "text": "Let the mangoes cool until you can handle them. Peel off the skin and squeeze and scrape all the soft pulp away from the stone. Discard the skin, stone and cooking water.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Blend the pulp with the jaggery, cardamom, saffron and salt until you have a smooth, glossy, golden-brown concentrate with no lumps of jaggery.",
+        "timerSec": 0,
+        "uses": [
+          "Jaggery · 200 g",
+          "Cardamom powder · ½ tsp",
+          "Saffron · 1 pinch",
+          "Salt · ½ tsp"
+        ]
+      },
+      {
+        "text": "For each glass, stir about 5 tablespoons of the concentrate into 1 cup of chilled water until evenly mixed. Taste and add more concentrate if you want it stronger.",
+        "timerSec": 0,
+        "uses": [
+          "Chilled water · 6 cups"
+        ]
+      },
+      {
+        "text": "Drop in the ice and serve at once, while it is very cold.",
+        "timerSec": 0,
+        "uses": [
+          "Ice cubes · 12"
+        ]
+      }
+    ],
+    "tips": [
+      "The concentrate keeps for a week in a clean jar in the fridge; dilute it glass by glass.",
+      "For the North Indian style, use sugar in place of jaggery and season with roasted cumin powder, black salt and crushed mint instead of cardamom and saffron.",
+      "Very sour mangoes need a little more jaggery, so taste the concentrate before bottling."
+    ],
+    "nutrition": {
+      "kcal": 160,
+      "protein": 1,
+      "carbs": 40,
+      "fat": 0
+    },
+    "photoQuery": "Aam panna",
+    "sources": []
+  },
+  {
+    "slug": "thandai",
+    "name": "Thandai",
+    "altNames": [
+      "Sardai",
+      "Thandayi",
+      "Shardai",
+      "Badam Thandai"
+    ],
+    "region": "North",
+    "state": "Uttar Pradesh",
+    "cuisine": "Uttar Pradesh",
+    "courses": [
+      "beverage"
+    ],
+    "tags": [
+      "festival",
+      "sweet"
+    ],
+    "diet": "veg",
+    "description": "The chilled festival milk of Uttar Pradesh, famous in Varanasi and Mathura at Holi and Mahashivratri: milk flavoured with a ground paste of almonds, seeds, fennel, pepper, cardamom and rose.",
+    "prepMin": 190,
+    "cookMin": 10,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Almonds",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "name": "Cashews",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Pistachios",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "unsalted"
+      },
+      {
+        "name": "Melon seeds",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "magaz"
+      },
+      {
+        "name": "Poppy seeds",
+        "qty": 1,
+        "unit": "tbsp",
+        "note": "khus khus"
+      },
+      {
+        "name": "Fennel seeds",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Black peppercorns",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Green cardamom",
+        "qty": 6,
+        "unit": ""
+      },
+      {
+        "name": "Dried rose petals",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Water",
+        "qty": 1,
+        "unit": "cup",
+        "note": "warm, for soaking"
+      },
+      {
+        "name": "Full-fat milk",
+        "qty": 1,
+        "unit": "L"
+      },
+      {
+        "name": "Sugar",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Saffron",
+        "qty": 1,
+        "unit": "pinch"
+      }
+    ],
+    "equipment": [
+      "Mixer grinder",
+      "Heavy saucepan",
+      "Fine sieve or muslin cloth"
+    ],
+    "steps": [
+      {
+        "text": "Soak the almonds, cashews, pistachios, melon seeds, poppy seeds, fennel, peppercorns, cardamom and rose petals together in the warm water until the nuts are plump.",
+        "timerSec": 7200,
+        "uses": [
+          "Almonds · ¼ cup",
+          "Cashews · 2 tbsp",
+          "Pistachios · 2 tbsp",
+          "Melon seeds · 2 tbsp",
+          "Poppy seeds · 1 tbsp",
+          "Fennel seeds · 1 tbsp",
+          "Black peppercorns · ½ tsp",
+          "Green cardamom · 6",
+          "Dried rose petals · 1 tbsp",
+          "Water · 1 cup"
+        ]
+      },
+      {
+        "text": "While they soak, bring the milk to a boil, stir in the sugar and saffron until the sugar dissolves and the milk turns pale yellow, then cool it completely.",
+        "timerSec": 480,
+        "uses": [
+          "Full-fat milk · 1 L",
+          "Sugar · 5 tbsp",
+          "Saffron · 1 pinch"
+        ]
+      },
+      {
+        "text": "Slip the skins off the almonds. Grind everything with its soaking water to a very fine paste; rubbed between your fingers it should feel smooth, not gritty.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Whisk the paste into the cooled milk, cover and chill so the spices infuse the milk.",
+        "timerSec": 3600,
+        "uses": []
+      },
+      {
+        "text": "Strain through a fine sieve or muslin cloth, pressing hard on the residue until it is almost dry and all the flavoured milk has come through.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Stir well and pour into glasses. Serve very cold.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Grind the paste as fine as your mixer allows; a coarse paste leaves most of the flavour behind in the sieve.",
+      "The pepper should give a gentle warmth at the back of the throat. Start with a little less if serving children."
+    ],
+    "nutrition": {
+      "kcal": 330,
+      "protein": 12,
+      "carbs": 30,
+      "fat": 18
+    },
+    "photoQuery": "Thandai",
+    "sources": []
+  },
+  {
+    "slug": "badam-milk",
+    "name": "Badam Milk",
+    "altNames": [
+      "Badam Doodh",
+      "Badam Paal",
+      "Badami Haalu",
+      "Badam Haalu",
+      "Kesar Badam Milk",
+      "Almond Milk"
+    ],
+    "region": "South",
+    "state": "Karnataka",
+    "cuisine": "Karnataka",
+    "courses": [
+      "beverage"
+    ],
+    "tags": [
+      "sweet",
+      "festival"
+    ],
+    "diet": "veg",
+    "description": "Milk simmered with a paste of blanched almonds, saffron and cardamom until lightly thick and golden. A favourite at Karnataka's sweet stalls and darshinis, served hot or chilled.",
+    "prepMin": 35,
+    "cookMin": 20,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Almonds",
+        "qty": 0.25,
+        "unit": "cup",
+        "note": "about 30"
+      },
+      {
+        "name": "Hot water",
+        "qty": 1,
+        "unit": "cup",
+        "note": "for soaking"
+      },
+      {
+        "name": "Full-fat milk",
+        "qty": 1,
+        "unit": "L"
+      },
+      {
+        "name": "Saffron",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Sugar",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Cardamom powder",
+        "qty": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "equipment": [
+      "Mixer grinder",
+      "Heavy saucepan"
+    ],
+    "steps": [
+      {
+        "text": "Soak the almonds in the hot water until the skins wrinkle, then drain and pinch each almond so the skin slips off.",
+        "timerSec": 1800,
+        "uses": [
+          "Almonds · ¼ cup",
+          "Hot water · 1 cup"
+        ]
+      },
+      {
+        "text": "Keep 4 almonds aside and cut them into slivers. Grind the rest with a quarter cup (60 ml) of the milk to a smooth, pale paste.",
+        "timerSec": 0,
+        "uses": [
+          "Full-fat milk · 60 ml"
+        ]
+      },
+      {
+        "text": "Bring the remaining milk to a boil in a heavy saucepan, stirring now and then so it does not catch at the bottom.",
+        "timerSec": 420,
+        "uses": [
+          "Full-fat milk · 940 ml"
+        ]
+      },
+      {
+        "text": "Stir in the almond paste and saffron. Simmer on low heat, stirring often, until the milk thickens slightly, turns pale yellow and no longer smells of raw almond.",
+        "timerSec": 600,
+        "uses": [
+          "Saffron · 1 pinch"
+        ]
+      },
+      {
+        "text": "Add the sugar and cardamom and simmer until the sugar has fully dissolved.",
+        "timerSec": 120,
+        "uses": [
+          "Sugar · 4 tbsp",
+          "Cardamom powder · ¼ tsp"
+        ]
+      },
+      {
+        "text": "Pour into glasses and scatter the slivered almonds on top. Serve hot, or cool and chill it for a cold drink.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Stir right to the bottom of the pan once the almond paste is in; it sinks and scorches easily.",
+      "A tiny pinch of turmeric deepens the yellow colour if your saffron is weak."
+    ],
+    "nutrition": {
+      "kcal": 250,
+      "protein": 10,
+      "carbs": 25,
+      "fat": 13
+    },
+    "photoQuery": "Badam milk",
+    "sources": []
+  },
+  {
+    "slug": "gulab-jamun",
+    "name": "Gulab Jamun",
+    "altNames": [
+      "Gulab Jamoon",
+      "Gulaab Jamun",
+      "Gulab Jaman",
+      "Khoya Gulab Jamun",
+      "Mawa Gulab Jamun"
+    ],
+    "region": "North",
+    "state": "Uttar Pradesh",
+    "cuisine": "Uttar Pradesh",
+    "courses": [
+      "dessert"
+    ],
+    "tags": [
+      "festival",
+      "sweet",
+      "fried"
+    ],
+    "diet": "veg",
+    "description": "Soft, deep-brown balls of khoya fried slowly in ghee and soaked in cardamom and rose syrup. The classic North Indian celebration sweet, made here the traditional halwai way with khoya.",
+    "prepMin": 145,
+    "cookMin": 30,
+    "servings": 8,
+    "difficulty": "Advanced",
+    "ingredients": [
+      {
+        "name": "Sugar",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "Water",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "Green cardamom",
+        "qty": 4,
+        "unit": "",
+        "note": "lightly crushed"
+      },
+      {
+        "name": "Saffron",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Rose water",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Khoya",
+        "qty": 250,
+        "unit": "g",
+        "note": "soft unsweetened mawa, at room temperature, grated"
+      },
+      {
+        "name": "Maida",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Baking soda",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Milk",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "use only as much as the dough needs"
+      },
+      {
+        "name": "Ghee",
+        "qty": 2,
+        "unit": "cups",
+        "note": "or oil, for deep frying"
+      }
+    ],
+    "equipment": [
+      "Wide saucepan",
+      "Kadai",
+      "Slotted spoon"
+    ],
+    "steps": [
+      {
+        "text": "Boil the sugar, water and cardamom in a wide pan, stirring until the sugar dissolves. Simmer until the syrup feels slightly sticky between your fingers but forms no thread. Take off the heat, stir in the saffron and rose water and keep it warm.",
+        "timerSec": 300,
+        "uses": [
+          "Sugar · 2 cups",
+          "Water · 2 cups",
+          "Green cardamom · 4",
+          "Saffron · 1 pinch",
+          "Rose water · 1 tsp"
+        ]
+      },
+      {
+        "text": "Mash the khoya with the heel of your palm until it is smooth with no grains. Mix in the maida and baking soda, then add the milk a teaspoon at a time and bring it together into a soft, smooth dough. Do not knead it hard.",
+        "timerSec": 0,
+        "uses": [
+          "Khoya · 250 g",
+          "Maida · 4 tbsp",
+          "Baking soda · 1 pinch",
+          "Milk · 2 tbsp"
+        ]
+      },
+      {
+        "text": "Grease your palms and roll the dough into 16 small balls that are perfectly smooth, with no cracks, because cracks open up in the hot ghee. Keep them covered with a damp cloth.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Heat the ghee in a kadai on low heat. Test with a tiny piece of dough: it should sink, then rise slowly with gentle bubbles. If it shoots up at once the ghee is too hot, so take it off the heat for a minute.",
+        "timerSec": 0,
+        "uses": [
+          "Ghee · 2 cups"
+        ]
+      },
+      {
+        "text": "Fry the balls in 2 or 3 batches on low heat, moving them gently all the time with a slotted spoon, until they are an even deep golden brown all over.",
+        "timerSec": 480,
+        "uses": []
+      },
+      {
+        "text": "Drain for a minute, then drop the hot jamuns into the warm syrup. Leave them to soak until they have swollen and are soft right to the centre. Serve warm or at room temperature with a little syrup.",
+        "timerSec": 7200,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Slow frying is the whole secret: on high heat the outside browns while the centre stays a hard, raw lump.",
+      "The syrup must be warm, not boiling. In boiling syrup the jamuns wrinkle and collapse; in cold syrup they do not soak.",
+      "If the first test ball breaks apart in the ghee, knead one more teaspoon of maida into the dough."
+    ],
+    "nutrition": {
+      "kcal": 320,
+      "protein": 6,
+      "carbs": 48,
+      "fat": 12
+    },
+    "photoQuery": "Gulab jamun",
+    "sources": []
+  },
+  {
+    "slug": "rice-kheer",
+    "name": "Rice Kheer",
+    "altNames": [
+      "Chawal ki Kheer",
+      "Kheer",
+      "Chawal Kheer",
+      "Doodh Chawal ki Kheer",
+      "Rice Khir"
+    ],
+    "region": "North",
+    "state": "Uttar Pradesh",
+    "cuisine": "Uttar Pradesh",
+    "courses": [
+      "dessert"
+    ],
+    "tags": [
+      "festival",
+      "sweet",
+      "rice",
+      "one-pot"
+    ],
+    "diet": "veg",
+    "description": "North India's slow-cooked rice pudding: a little basmati simmered in plenty of full-fat milk until creamy, then sweetened and finished with cardamom, saffron and nuts.",
+    "prepMin": 20,
+    "cookMin": 55,
+    "servings": 6,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Basmati rice",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "name": "Full-fat milk",
+        "qty": 1,
+        "unit": "L"
+      },
+      {
+        "name": "Sugar",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Cardamom powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Saffron",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Almonds",
+        "qty": 10,
+        "unit": "",
+        "note": "slivered"
+      },
+      {
+        "name": "Cashews",
+        "qty": 10,
+        "unit": "",
+        "note": "halved"
+      },
+      {
+        "name": "Raisins",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "equipment": [
+      "Heavy-bottomed pan",
+      "Wooden spoon"
+    ],
+    "steps": [
+      {
+        "text": "Wash the rice until the water runs clear, soak it in fresh water, then drain.",
+        "timerSec": 1200,
+        "uses": [
+          "Basmati rice · ¼ cup"
+        ]
+      },
+      {
+        "text": "Bring the milk to a boil in a wide, heavy-bottomed pan, stirring so it does not stick or boil over.",
+        "timerSec": 480,
+        "uses": [
+          "Full-fat milk · 1 L"
+        ]
+      },
+      {
+        "text": "Add the drained rice and lower the heat. Simmer, stirring every few minutes and scraping the cream from the sides back into the pan, until the grains mash easily between your fingers and the milk has reduced by nearly half and coats the back of the spoon.",
+        "timerSec": 2400,
+        "uses": []
+      },
+      {
+        "text": "Stir in the sugar, cardamom, saffron, almonds, cashews and raisins. Simmer until the sugar has dissolved and the kheer is creamy and pale gold.",
+        "timerSec": 300,
+        "uses": [
+          "Sugar · 6 tbsp",
+          "Cardamom powder · ½ tsp",
+          "Saffron · 1 pinch",
+          "Almonds · 10",
+          "Cashews · 10",
+          "Raisins · 1 tbsp"
+        ]
+      },
+      {
+        "text": "Take it off the heat while it is still a little loose, because kheer thickens a lot as it cools. Serve warm or well chilled.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Add the sugar only after the rice is fully soft; sugar added early stops the grains from cooking through.",
+      "If the chilled kheer becomes too thick, loosen it with a little boiled and cooled milk."
+    ],
+    "nutrition": {
+      "kcal": 240,
+      "protein": 7,
+      "carbs": 34,
+      "fat": 9
+    },
+    "photoQuery": "Kheer",
+    "sources": []
+  },
+  {
+    "slug": "besan-ladoo",
+    "name": "Besan Ladoo",
+    "altNames": [
+      "Besan Laddu",
+      "Besan ke Laddu",
+      "Besan Laddoo",
+      "Besan Ladu",
+      "Besan na Ladva"
+    ],
+    "region": "West",
+    "state": "Rajasthan",
+    "cuisine": "Rajasthan",
+    "courses": [
+      "dessert",
+      "snack"
+    ],
+    "tags": [
+      "festival",
+      "sweet"
+    ],
+    "diet": "veg",
+    "description": "Round sweets of gram flour roasted slowly in ghee until nutty and golden, then mixed with sugar and cardamom. A Diwali staple in Rajasthani and North Indian homes that keeps for weeks.",
+    "prepMin": 55,
+    "cookMin": 25,
+    "servings": 6,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Ghee",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Besan",
+        "qty": 2,
+        "unit": "cups",
+        "note": "slightly coarse ladoo besan if you can get it"
+      },
+      {
+        "name": "Cashews",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "chopped"
+      },
+      {
+        "name": "Powdered sugar",
+        "qty": 1,
+        "unit": "cup",
+        "note": "boora or tagar if available"
+      },
+      {
+        "name": "Cardamom powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "equipment": [
+      "Heavy kadai",
+      "Flat spatula",
+      "Wide plate"
+    ],
+    "steps": [
+      {
+        "text": "Melt the ghee in a heavy kadai on low heat and stir in the besan. At first it will look like damp, lumpy sand.",
+        "timerSec": 0,
+        "uses": [
+          "Ghee · ½ cup",
+          "Besan · 2 cups"
+        ]
+      },
+      {
+        "text": "Roast on low heat, stirring without a break and pressing out the lumps. The mixture will loosen and turn glossy, then become golden brown with a strong nutty smell and ghee showing at the edges.",
+        "timerSec": 1350,
+        "uses": []
+      },
+      {
+        "text": "Take the kadai off the heat and keep stirring for 2 minutes, because the hot pan can still burn the besan. Stir in the cashews, spread the mixture on a wide plate and cool until it is just warm to the touch.",
+        "timerSec": 1200,
+        "uses": [
+          "Cashews · 2 tbsp"
+        ]
+      },
+      {
+        "text": "Add the powdered sugar and cardamom and rub everything together with your fingertips until evenly mixed, with no white streaks of sugar.",
+        "timerSec": 0,
+        "uses": [
+          "Powdered sugar · 1 cup",
+          "Cardamom powder · ½ tsp"
+        ]
+      },
+      {
+        "text": "Take small handfuls, press firmly in your fist and roll into 12 tight, smooth balls.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Leave the ladoos on the plate until firm, then store them in an airtight box.",
+        "timerSec": 1800,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Never rush the roasting on high heat; under-roasted besan tastes raw and sticks to the roof of the mouth.",
+      "Add the sugar only when the besan is barely warm. In hot besan the sugar melts and the ladoos go flat and sticky.",
+      "If the mixture will not hold together, mix in a teaspoon of warm melted ghee."
+    ],
+    "nutrition": {
+      "kcal": 400,
+      "protein": 9,
+      "carbs": 45,
+      "fat": 21
+    },
+    "photoQuery": "Besan laddu",
+    "sources": []
+  },
+  {
+    "slug": "kaju-katli",
+    "name": "Kaju Katli",
+    "altNames": [
+      "Kaju Barfi",
+      "Kaju Katri",
+      "Kaju Burfi",
+      "Kaju ki Barfi",
+      "Cashew Katli"
+    ],
+    "region": "West",
+    "state": "Rajasthan",
+    "cuisine": "Rajasthan",
+    "courses": [
+      "dessert"
+    ],
+    "tags": [
+      "festival",
+      "sweet"
+    ],
+    "diet": "veg",
+    "description": "Thin, smooth diamonds of cashew fudge made from ground cashews cooked in sugar syrup. One of India's best-loved gift sweets, a speciality of the sweet shops of Rajasthan and the north.",
+    "prepMin": 30,
+    "cookMin": 12,
+    "servings": 8,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Cashews",
+        "qty": 250,
+        "unit": "g",
+        "note": "whole, plain, at room temperature and completely dry"
+      },
+      {
+        "name": "Sugar",
+        "qty": 125,
+        "unit": "g",
+        "note": "about half a cup plus 2 tbsp"
+      },
+      {
+        "name": "Water",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Ghee",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "equipment": [
+      "Mixer grinder",
+      "Sieve",
+      "Non-stick or heavy kadai",
+      "Rolling pin",
+      "Butter paper"
+    ],
+    "steps": [
+      {
+        "text": "Grind the cashews in short pulses to a fine powder, shaking the jar between pulses. Sieve it and grind the coarse bits again. Do not run the mixer continuously or the cashews release oil and turn pasty.",
+        "timerSec": 0,
+        "uses": [
+          "Cashews · 250 g"
+        ]
+      },
+      {
+        "text": "Heat the sugar and water in a kadai on medium heat, stirring until the sugar dissolves. Boil until the syrup just reaches one-string consistency: a cooled drop pulled between finger and thumb forms a single short thread.",
+        "timerSec": 180,
+        "uses": [
+          "Sugar · 125 g",
+          "Water · 5 tbsp"
+        ]
+      },
+      {
+        "text": "Lower the heat and add the cashew powder. Stir constantly until the mixture thickens, leaves the sides of the kadai and gathers into one soft lump. To test, cool a pinch and roll it: it should form a ball that does not stick to your fingers.",
+        "timerSec": 420,
+        "uses": []
+      },
+      {
+        "text": "Tip the mixture onto greased butter paper and add the ghee. As soon as it is cool enough to touch, knead it for about a minute until smooth and pliable.",
+        "timerSec": 0,
+        "uses": [
+          "Ghee · 1 tsp"
+        ]
+      },
+      {
+        "text": "Cover with a second sheet of paper and roll out evenly to about half a centimetre thick.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Leave to cool until set, then cut into diamonds with a sharp knife and lift the pieces off once they are fully cool.",
+        "timerSec": 900,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "If the cooled dough is crumbly it was overcooked; knead in a teaspoon of warm milk to bring it back. If it is too sticky to roll, return it to the kadai and cook a minute or two more.",
+      "Cashews straight from the fridge turn oily when ground, so bring them to room temperature first.",
+      "Press on edible silver leaf before cutting for the sweet-shop finish."
+    ],
+    "nutrition": {
+      "kcal": 240,
+      "protein": 6,
+      "carbs": 25,
+      "fat": 14
+    },
+    "photoQuery": "Kaju katli",
+    "sources": []
+  },
+  {
+    "slug": "rasmalai",
+    "name": "Rasmalai",
+    "altNames": [
+      "Ras Malai",
+      "Rossomalai",
+      "Roshmalai",
+      "Rasamalai",
+      "Rosh Malai"
+    ],
+    "region": "East",
+    "state": "West Bengal",
+    "cuisine": "West Bengal",
+    "courses": [
+      "dessert"
+    ],
+    "tags": [
+      "festival",
+      "sweet"
+    ],
+    "diet": "veg",
+    "description": "Soft discs of fresh chhena poached in light sugar syrup, then soaked in chilled, thickened milk scented with saffron and cardamom. A celebrated sweet of Bengal.",
+    "prepMin": 300,
+    "cookMin": 50,
+    "servings": 6,
+    "difficulty": "Advanced",
+    "ingredients": [
+      {
+        "name": "Full-fat milk",
+        "qty": 1.75,
+        "unit": "L",
+        "note": "1 L for the chhena, 750 ml for the saffron milk"
+      },
+      {
+        "name": "Lemon juice",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "mixed with 2 tbsp water"
+      },
+      {
+        "name": "Sugar",
+        "qty": 1.25,
+        "unit": "cups",
+        "note": "1 cup for the syrup, 4 tbsp for the saffron milk"
+      },
+      {
+        "name": "Water",
+        "qty": 4,
+        "unit": "cups",
+        "note": "for the syrup"
+      },
+      {
+        "name": "Saffron",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Cardamom powder",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Pistachios",
+        "qty": 1,
+        "unit": "tbsp",
+        "note": "slivered"
+      },
+      {
+        "name": "Almonds",
+        "qty": 1,
+        "unit": "tbsp",
+        "note": "slivered"
+      }
+    ],
+    "equipment": [
+      "Heavy saucepan",
+      "Muslin cloth",
+      "Wide pan with lid",
+      "Kadai"
+    ],
+    "steps": [
+      {
+        "text": "Bring 1 litre of the milk to a boil, switch off the heat and wait one minute. Add the diluted lemon juice a spoonful at a time, stirring gently, until the milk splits into soft white curds and clear greenish whey.",
+        "timerSec": 480,
+        "uses": [
+          "Full-fat milk · 1 L",
+          "Lemon juice · 2 tbsp"
+        ]
+      },
+      {
+        "text": "Strain through a muslin cloth and rinse the chhena under cold water to wash off the sourness. Squeeze gently, then hang the cloth until the chhena is moist and crumbly but no longer dripping.",
+        "timerSec": 1800,
+        "uses": []
+      },
+      {
+        "text": "Knead the chhena on a plate with the heel of your palm until it is completely smooth, feels slightly greasy and comes together as a ball. Divide into 12 smooth, crack-free balls and flatten each gently into a disc.",
+        "timerSec": 600,
+        "uses": []
+      },
+      {
+        "text": "Bring 1 cup of the sugar and the water to a rolling boil in a wide pan. Slide in the discs, cover and cook on medium-high heat, keeping the syrup bubbling throughout, until they have doubled in size.",
+        "timerSec": 900,
+        "uses": [
+          "Sugar · 1 cup",
+          "Water · 4 cups"
+        ]
+      },
+      {
+        "text": "Meanwhile, simmer the remaining 750 ml of milk in a kadai, stirring often, until it has reduced by about a third and is lightly thick. Stir in the remaining sugar, the saffron and cardamom until the milk turns pale yellow, then let it cool.",
+        "timerSec": 1200,
+        "uses": [
+          "Full-fat milk · 750 ml",
+          "Sugar · 4 tbsp",
+          "Saffron · 1 pinch",
+          "Cardamom powder · ¼ tsp"
+        ]
+      },
+      {
+        "text": "Let the discs cool in their syrup. Lift them out one by one, press gently between your palms to squeeze out the syrup, and slip them into the saffron milk.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Chill until the discs have soaked up the milk and are soft and juicy all the way through. Scatter the pistachios and almonds on top and serve cold.",
+        "timerSec": 14400,
+        "uses": [
+          "Pistachios · 1 tbsp",
+          "Almonds · 1 tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "Use fresh full-fat cow's milk for the chhena; it gives softer discs than buffalo milk or long-life milk.",
+      "Chhena that is too wet breaks up in the syrup and chhena that is too dry turns rubbery. It should feel like soft, moist dough.",
+      "Use a wide pan and do not crowd it, because the discs double in size as they cook."
+    ],
+    "nutrition": {
+      "kcal": 310,
+      "protein": 11,
+      "carbs": 40,
+      "fat": 12
+    },
+    "photoQuery": "Ras malai",
+    "sources": []
+  },
+  {
+    "slug": "coconut-ladoo",
+    "name": "Coconut Ladoo",
+    "altNames": [
+      "Nariyal Ladoo",
+      "Naralache Ladoo",
+      "Narali Ladu",
+      "Coconut Laddu",
+      "Nariyal ke Laddu",
+      "Khopra Ladoo"
+    ],
+    "region": "West",
+    "state": "Maharashtra",
+    "cuisine": "Maharashtra",
+    "courses": [
+      "dessert",
+      "snack"
+    ],
+    "tags": [
+      "festival",
+      "sweet"
+    ],
+    "diet": "veg",
+    "description": "Soft white ladoos of fresh grated coconut cooked down with milk, sugar and cardamom. Along the Maharashtra coast they are made for Narali Purnima, Ganesh Chaturthi and Diwali.",
+    "prepMin": 40,
+    "cookMin": 20,
+    "servings": 6,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Ghee",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Fresh coconut",
+        "qty": 2,
+        "unit": "cups",
+        "note": "grated, white part only"
+      },
+      {
+        "name": "Milk",
+        "qty": 0.5,
+        "unit": "cup",
+        "note": "full-fat"
+      },
+      {
+        "name": "Sugar",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "name": "Cardamom powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Cashews",
+        "qty": 1,
+        "unit": "tbsp",
+        "note": "chopped"
+      },
+      {
+        "name": "Desiccated coconut",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "for rolling"
+      }
+    ],
+    "equipment": [
+      "Heavy kadai",
+      "Spatula",
+      "Plate"
+    ],
+    "steps": [
+      {
+        "text": "Heat the ghee in a heavy kadai on low heat and stir the grated coconut in it until it smells sweet and fragrant but has not changed colour.",
+        "timerSec": 180,
+        "uses": [
+          "Ghee · 1 tsp",
+          "Fresh coconut · 2 cups"
+        ]
+      },
+      {
+        "text": "Add the milk and sugar. The sugar will melt and make the mixture wet and loose.",
+        "timerSec": 0,
+        "uses": [
+          "Milk · ½ cup",
+          "Sugar · ¾ cup"
+        ]
+      },
+      {
+        "text": "Cook on medium-low heat, stirring all the time, until the moisture dries up and the mixture comes together as one sticky mass that leaves the sides of the kadai. It should stay white, so do not let it brown.",
+        "timerSec": 840,
+        "uses": []
+      },
+      {
+        "text": "Stir in the cardamom and cashews, take off the heat and spread on a plate. Cool until it is warm but comfortable to hold.",
+        "timerSec": 600,
+        "uses": [
+          "Cardamom powder · ½ tsp",
+          "Cashews · 1 tbsp"
+        ]
+      },
+      {
+        "text": "Grease your palms, roll the mixture into 12 firm balls and roll each one in the desiccated coconut. Leave them to set until firm.",
+        "timerSec": 1800,
+        "uses": [
+          "Desiccated coconut · 2 tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "To check it is ready, roll a pinch of the hot mixture between your fingers; it should hold a ball shape without sticking.",
+      "Made with fresh coconut and milk, these keep for two days outside and a week in the fridge."
+    ],
+    "nutrition": {
+      "kcal": 230,
+      "protein": 2,
+      "carbs": 31,
+      "fat": 11
+    },
+    "photoQuery": "Coconut laddu",
+    "sources": []
+  },
+  {
+    "slug": "gujiya",
+    "name": "Gujiya",
+    "altNames": [
+      "Gujia",
+      "Gujhiya",
+      "Gujhia",
+      "Mawa Gujiya",
+      "Khoya Gujiya"
+    ],
+    "region": "North",
+    "state": "Uttar Pradesh",
+    "cuisine": "Uttar Pradesh",
+    "courses": [
+      "dessert",
+      "snack"
+    ],
+    "tags": [
+      "festival",
+      "sweet",
+      "fried"
+    ],
+    "diet": "veg",
+    "description": "Crisp, half-moon pastries filled with roasted khoya, coconut and dry fruits and fried slowly until pale golden. The signature Holi sweet of Uttar Pradesh.",
+    "prepMin": 60,
+    "cookMin": 40,
+    "servings": 8,
+    "difficulty": "Advanced",
+    "ingredients": [
+      {
+        "name": "Maida",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "Salt",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Ghee",
+        "qty": 4,
+        "unit": "tbsp",
+        "note": "melted, for the dough"
+      },
+      {
+        "name": "Water",
+        "qty": 0.5,
+        "unit": "cup",
+        "note": "use only as much as the dough needs"
+      },
+      {
+        "name": "Khoya",
+        "qty": 200,
+        "unit": "g",
+        "note": "unsweetened mawa, crumbled"
+      },
+      {
+        "name": "Powdered sugar",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Desiccated coconut",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "name": "Cashews",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "finely chopped"
+      },
+      {
+        "name": "Almonds",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "finely chopped"
+      },
+      {
+        "name": "Raisins",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Chironji",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Cardamom powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Oil",
+        "qty": 2,
+        "unit": "cups",
+        "note": "or ghee, for deep frying"
+      }
+    ],
+    "equipment": [
+      "Mixing bowl",
+      "Kadai",
+      "Rolling pin",
+      "Gujiya mould",
+      "Slotted spoon"
+    ],
+    "steps": [
+      {
+        "text": "Rub the melted ghee and salt into the maida with your fingertips until it looks like breadcrumbs and holds its shape when pressed in your fist. Add the water a little at a time and knead to a stiff, smooth dough. Cover with a damp cloth and rest it.",
+        "timerSec": 1800,
+        "uses": [
+          "Maida · 2 cups",
+          "Salt · 1 pinch",
+          "Ghee · 4 tbsp",
+          "Water · ½ cup"
+        ]
+      },
+      {
+        "text": "Roast the khoya in a kadai on low heat, stirring, until it turns light golden, smells toasty and starts to release its fat. Tip it onto a plate and cool completely.",
+        "timerSec": 360,
+        "uses": [
+          "Khoya · 200 g"
+        ]
+      },
+      {
+        "text": "Crumble the cooled khoya and mix in the powdered sugar, coconut, cashews, almonds, raisins, chironji and cardamom until evenly combined.",
+        "timerSec": 0,
+        "uses": [
+          "Powdered sugar · ½ cup",
+          "Desiccated coconut · ¼ cup",
+          "Cashews · 2 tbsp",
+          "Almonds · 2 tbsp",
+          "Raisins · 1 tbsp",
+          "Chironji · 1 tbsp",
+          "Cardamom powder · ½ tsp"
+        ]
+      },
+      {
+        "text": "Roll small balls of dough into thin circles about 10 cm across. Place a tablespoon of filling on one half, wet the edge with water, fold over into a half-moon and press firmly to seal. Pleat the edge or use a gujiya mould. Keep the shaped ones covered.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Heat the oil in a kadai on medium-low heat. A small piece of dough dropped in should rise slowly to the surface with gentle bubbles.",
+        "timerSec": 0,
+        "uses": [
+          "Oil · 2 cups"
+        ]
+      },
+      {
+        "text": "Fry 3 or 4 gujiyas at a time on low heat, turning them now and then, until they are crisp and pale golden with tiny blisters on the surface.",
+        "timerSec": 480,
+        "uses": []
+      },
+      {
+        "text": "Drain on a rack or paper and cool completely before storing in an airtight box, where they stay crisp for about two weeks.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Do not overfill and do seal the edges well; a gujiya that opens in the kadai spills its filling and spoils the whole batch of oil.",
+      "Mix sugar into the khoya only when it is completely cool, or the filling turns wet and makes the pastry soggy.",
+      "Fry on low heat throughout. Hot oil browns the outside fast but leaves the pastry soft."
+    ],
+    "nutrition": {
+      "kcal": 390,
+      "protein": 8,
+      "carbs": 46,
+      "fat": 20
+    },
+    "photoQuery": "Gujiya",
+    "sources": []
+  },
+  {
+    "slug": "sheer-khurma",
+    "name": "Sheer Khurma",
+    "altNames": [
+      "Sheer Korma",
+      "Sheer Khorma",
+      "Sheer Qorma",
+      "Shir Khurma",
+      "Sheer Kurma"
+    ],
+    "region": "South",
+    "state": "Telangana",
+    "cuisine": "Telangana",
+    "courses": [
+      "dessert",
+      "breakfast"
+    ],
+    "tags": [
+      "festival",
+      "sweet"
+    ],
+    "diet": "veg",
+    "description": "The Eid morning sweet of Hyderabad: fine vermicelli roasted in ghee and simmered in rich milk with dates, saffron and plenty of nuts. The name means milk with dates.",
+    "prepMin": 15,
+    "cookMin": 35,
+    "servings": 6,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Dried dates",
+        "qty": 6,
+        "unit": "",
+        "note": "chuara, soaked overnight in water"
+      },
+      {
+        "name": "Ghee",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Almonds",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "slivered"
+      },
+      {
+        "name": "Cashews",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "halved"
+      },
+      {
+        "name": "Pistachios",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "slivered"
+      },
+      {
+        "name": "Chironji",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Raisins",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Fine vermicelli",
+        "qty": 50,
+        "unit": "g",
+        "note": "thin seviyan, broken into short lengths"
+      },
+      {
+        "name": "Full-fat milk",
+        "qty": 1,
+        "unit": "L"
+      },
+      {
+        "name": "Green cardamom",
+        "qty": 4,
+        "unit": "",
+        "note": "lightly crushed"
+      },
+      {
+        "name": "Sugar",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Saffron",
+        "qty": 1,
+        "unit": "pinch"
+      }
+    ],
+    "equipment": [
+      "Heavy-bottomed pan",
+      "Small kadai"
+    ],
+    "steps": [
+      {
+        "text": "Drain the soaked dates, remove the seeds and cut the flesh into thin slices.",
+        "timerSec": 0,
+        "uses": [
+          "Dried dates · 6"
+        ]
+      },
+      {
+        "text": "Heat half the ghee in a small kadai on low heat. Fry the almonds, cashews, pistachios and chironji until light golden, add the raisins and stir until they puff up, then lift everything out.",
+        "timerSec": 120,
+        "uses": [
+          "Ghee · 1 tbsp",
+          "Almonds · 2 tbsp",
+          "Cashews · 2 tbsp",
+          "Pistachios · 2 tbsp",
+          "Chironji · 1 tbsp",
+          "Raisins · 1 tbsp"
+        ]
+      },
+      {
+        "text": "Add the rest of the ghee to the same kadai and roast the vermicelli on low heat, stirring all the time, until it is an even golden brown and smells toasty.",
+        "timerSec": 180,
+        "uses": [
+          "Ghee · 1 tbsp",
+          "Fine vermicelli · 50 g"
+        ]
+      },
+      {
+        "text": "Bring the milk to a boil with the cardamom in a heavy-bottomed pan. Simmer, stirring often and scraping the sides, until it has reduced a little and looks creamy.",
+        "timerSec": 900,
+        "uses": [
+          "Full-fat milk · 1 L",
+          "Green cardamom · 4"
+        ]
+      },
+      {
+        "text": "Add the roasted vermicelli and the sliced dates and simmer until the vermicelli is completely soft.",
+        "timerSec": 420,
+        "uses": []
+      },
+      {
+        "text": "Stir in the sugar, saffron and fried nuts and simmer until the sugar dissolves. It should be loose enough to pour, like thin kheer.",
+        "timerSec": 240,
+        "uses": [
+          "Sugar · 5 tbsp",
+          "Saffron · 1 pinch"
+        ]
+      },
+      {
+        "text": "Serve warm in small bowls, or chill it. It thickens as it stands, so stir in a little warm milk before serving if needed.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "If you cannot find dried dates, use soft dates, seeded and chopped, and add them along with the sugar so they do not fall apart.",
+      "Sheer khurma is meant to be thin and milky. Use far less vermicelli than you would for seviyan kheer."
+    ],
+    "nutrition": {
+      "kcal": 330,
+      "protein": 9,
+      "carbs": 41,
+      "fat": 15
+    },
+    "photoQuery": "Sheer khurma",
+    "sources": []
+  },
+  {
+    "slug": "sooji-halwa",
+    "name": "Sooji Halwa",
+    "altNames": [
+      "Suji Halwa",
+      "Sooji ka Halwa",
+      "Suji ka Halwa",
+      "Rava Halwa",
+      "Semolina Halwa"
+    ],
+    "region": "North",
+    "state": "Punjab",
+    "cuisine": "Punjab",
+    "courses": [
+      "dessert",
+      "breakfast"
+    ],
+    "tags": [
+      "festival",
+      "sweet",
+      "quick"
+    ],
+    "diet": "veg",
+    "description": "Semolina roasted in ghee until golden and cooked with hot sugar syrup into a soft, glossy halwa. In Punjab and across North India it is made for pujas and served with puri and kala chana at Ashtami.",
+    "prepMin": 5,
+    "cookMin": 20,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Water",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "name": "Sugar",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Green cardamom",
+        "qty": 4,
+        "unit": "",
+        "note": "crushed"
+      },
+      {
+        "name": "Ghee",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Cashews",
+        "qty": 8,
+        "unit": "",
+        "note": "halved"
+      },
+      {
+        "name": "Sooji",
+        "qty": 0.5,
+        "unit": "cup",
+        "note": "fine semolina"
+      },
+      {
+        "name": "Raisins",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Almonds",
+        "qty": 8,
+        "unit": "",
+        "note": "slivered, to garnish"
+      }
+    ],
+    "equipment": [
+      "Kadai",
+      "Saucepan",
+      "Spatula"
+    ],
+    "steps": [
+      {
+        "text": "Boil the water with the sugar and cardamom in a saucepan until the sugar dissolves completely. Keep this syrup hot on the lowest heat.",
+        "timerSec": 180,
+        "uses": [
+          "Water · 1½ cups",
+          "Sugar · ½ cup",
+          "Green cardamom · 4"
+        ]
+      },
+      {
+        "text": "Heat the ghee in a kadai on low heat and fry the cashews until golden. Lift them out with a spoon, leaving the ghee behind.",
+        "timerSec": 60,
+        "uses": [
+          "Ghee · 6 tbsp",
+          "Cashews · 8"
+        ]
+      },
+      {
+        "text": "Add the sooji to the ghee and roast on low heat, stirring all the time, until it turns golden, smells nutty and the ghee begins to separate from it.",
+        "timerSec": 540,
+        "uses": [
+          "Sooji · ½ cup"
+        ]
+      },
+      {
+        "text": "Stand back and pour in the hot syrup slowly, because it will splutter. Stir without stopping so no lumps form, and add the raisins.",
+        "timerSec": 0,
+        "uses": [
+          "Raisins · 1 tbsp"
+        ]
+      },
+      {
+        "text": "Cook, stirring, until the sooji has soaked up all the liquid and the halwa is thick and glossy, leaves the sides of the kadai and shows ghee at the edges.",
+        "timerSec": 210,
+        "uses": []
+      },
+      {
+        "text": "Stir in the fried cashews, scatter the almonds on top and serve warm.",
+        "timerSec": 0,
+        "uses": [
+          "Almonds · 8"
+        ]
+      }
+    ],
+    "tips": [
+      "The syrup must be hot when it goes in. Cold water makes the sooji clump and turn pasty.",
+      "Roast the sooji patiently to a proper golden colour; that is where the taste of the halwa comes from."
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": 4,
+      "carbs": 46,
+      "fat": 21
+    },
+    "photoQuery": "Suji halwa",
+    "sources": []
+  },
+  {
+    "slug": "malai-kulfi",
+    "name": "Malai Kulfi",
+    "altNames": [
+      "Kulfi",
+      "Malai Qulfi",
+      "Matka Kulfi",
+      "Kulfi Malai",
+      "Doodh Kulfi"
+    ],
+    "region": "North",
+    "state": "Delhi",
+    "cuisine": "Delhi",
+    "courses": [
+      "dessert"
+    ],
+    "tags": [
+      "sweet",
+      "street-food",
+      "festival"
+    ],
+    "diet": "veg",
+    "description": "India's dense, creamy frozen dessert, made by slowly boiling full-fat milk down to a third and freezing it in moulds without churning. A summer favourite of Old Delhi's kulfi sellers.",
+    "prepMin": 500,
+    "cookMin": 70,
+    "servings": 6,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Full-fat milk",
+        "qty": 1.5,
+        "unit": "L"
+      },
+      {
+        "name": "Sugar",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Cardamom powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Saffron",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Pistachios",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "finely chopped"
+      },
+      {
+        "name": "Almonds",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "finely chopped"
+      }
+    ],
+    "equipment": [
+      "Wide heavy kadai",
+      "Flat spatula",
+      "Kulfi moulds"
+    ],
+    "steps": [
+      {
+        "text": "Bring the milk to a boil in a wide, heavy kadai, stirring so it does not catch at the bottom.",
+        "timerSec": 600,
+        "uses": [
+          "Full-fat milk · 1.5 L"
+        ]
+      },
+      {
+        "text": "Lower the heat and simmer, stirring every few minutes and scraping the layer of malai from the sides back into the milk, until it has reduced to about a third. It should be thick, slightly grainy and creamy beige.",
+        "timerSec": 3300,
+        "uses": []
+      },
+      {
+        "text": "Stir in the sugar, cardamom, saffron, pistachios and almonds and cook until the sugar dissolves and the mixture thickly coats the spatula.",
+        "timerSec": 300,
+        "uses": [
+          "Sugar · 6 tbsp",
+          "Cardamom powder · ½ tsp",
+          "Saffron · 1 pinch",
+          "Pistachios · 2 tbsp",
+          "Almonds · 2 tbsp"
+        ]
+      },
+      {
+        "text": "Take off the heat and cool completely to room temperature, stirring now and then so a skin does not form on top.",
+        "timerSec": 1800,
+        "uses": []
+      },
+      {
+        "text": "Pour into kulfi moulds or small steel glasses, leaving a little space at the top, and cover tightly. Freeze until solid right through.",
+        "timerSec": 28800,
+        "uses": []
+      },
+      {
+        "text": "To serve, dip each mould in water for a few seconds, run a knife around the edge and slide the kulfi out onto a plate.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Use the widest pan you have; the larger the surface, the faster the milk reduces.",
+      "Do not rush the reduction on high heat. Scorched milk gives the whole batch a burnt taste that cannot be hidden.",
+      "Pour the mixture into the moulds only when it is fully cool, or ice crystals form and the kulfi loses its dense texture."
+    ],
+    "nutrition": {
+      "kcal": 250,
+      "protein": 9,
+      "carbs": 26,
+      "fat": 12
+    },
+    "photoQuery": "Kulfi",
+    "sources": []
+  },
+  {
+    "slug": "falooda",
+    "name": "Falooda",
+    "altNames": [
+      "Faluda",
+      "Falooda Kulfi",
+      "Rose Falooda",
+      "Phalooda",
+      "Faloodah"
+    ],
+    "region": "West",
+    "state": "Maharashtra",
+    "cuisine": "Maharashtra",
+    "courses": [
+      "dessert",
+      "beverage"
+    ],
+    "tags": [
+      "street-food",
+      "sweet"
+    ],
+    "diet": "veg",
+    "description": "A tall, layered cold dessert drink of rose syrup, soaked basil seeds, soft falooda sev and chilled milk topped with ice cream. A favourite of Mumbai's juice centres and Irani cafes.",
+    "prepMin": 30,
+    "cookMin": 10,
+    "servings": 2,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Sabja seeds",
+        "qty": 1,
+        "unit": "tbsp",
+        "note": "sweet basil seeds, also called tukmaria"
+      },
+      {
+        "name": "Water",
+        "qty": 0.5,
+        "unit": "cup",
+        "note": "for soaking the seeds"
+      },
+      {
+        "name": "Full-fat milk",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "Sugar",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Falooda sev",
+        "qty": 40,
+        "unit": "g",
+        "note": "thin cornflour vermicelli"
+      },
+      {
+        "name": "Rose syrup",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Vanilla ice cream",
+        "qty": 2,
+        "unit": "",
+        "note": "scoops; a slice of kulfi also works"
+      },
+      {
+        "name": "Pistachios",
+        "qty": 1,
+        "unit": "tbsp",
+        "note": "chopped"
+      }
+    ],
+    "equipment": [
+      "Saucepan",
+      "Sieve",
+      "Two tall glasses"
+    ],
+    "steps": [
+      {
+        "text": "Soak the sabja seeds in the water until they swell up and each seed has a clear, jelly-like coat.",
+        "timerSec": 1200,
+        "uses": [
+          "Sabja seeds · 1 tbsp",
+          "Water · ½ cup"
+        ]
+      },
+      {
+        "text": "Boil the milk with the sugar until it is slightly thick and creamy, then cool it and chill until very cold.",
+        "timerSec": 300,
+        "uses": [
+          "Full-fat milk · 2 cups",
+          "Sugar · 1 tbsp"
+        ]
+      },
+      {
+        "text": "Cook the falooda sev in plenty of boiling water until soft and translucent. Drain, rinse under cold water so it does not stick, and snip into short lengths.",
+        "timerSec": 210,
+        "uses": [
+          "Falooda sev · 40 g"
+        ]
+      },
+      {
+        "text": "Put one and a half tablespoons of rose syrup in the bottom of each tall glass. Layer half the soaked sabja seeds and half the sev on top of it in each glass.",
+        "timerSec": 0,
+        "uses": [
+          "Rose syrup · 3 tbsp"
+        ]
+      },
+      {
+        "text": "Pour the chilled milk slowly down the side of each glass so the pink and white layers stay separate.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Top each glass with a scoop of ice cream, drizzle over the remaining rose syrup and sprinkle with the pistachios. Serve at once with a long spoon and a straw.",
+        "timerSec": 0,
+        "uses": [
+          "Vanilla ice cream · 2",
+          "Rose syrup · 1 tbsp",
+          "Pistachios · 1 tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "Everything except the ice cream can be prepared hours ahead and kept in the fridge; assemble just before serving.",
+      "If you cannot find falooda sev, thin rice vermicelli boiled until soft is the closest substitute."
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": 10,
+      "carbs": 58,
+      "fat": 12
+    },
+    "photoQuery": "Falooda",
+    "sources": []
+  }
+]

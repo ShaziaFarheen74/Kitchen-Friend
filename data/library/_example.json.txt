@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "bisi-bele-bath",
+    "name": "Bisi Bele Bath",
+    "altNames": ["Bisi Bele Bhath", "Bisibelebath", "Bisi Bele Huli Anna"],
+    "region": "South",
+    "state": "Karnataka",
+    "cuisine": "Karnataka",
+    "courses": ["lunch", "dinner"],
+    "tags": ["everyday", "one-pot", "rice", "lentils"],
+    "diet": "veg",
+    "description": "Karnataka's hot lentil rice: rice and toor dal cooked soft with vegetables, tamarind, and a roasted spice powder, finished with ghee.",
+    "prepMin": 20,
+    "cookMin": 40,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      { "name": "Rice", "qty": 1, "unit": "cup" },
+      { "name": "Toor dal", "qty": 0.5, "unit": "cup" },
+      { "name": "Mixed vegetables", "qty": 2, "unit": "cups", "note": "carrot, beans, peas, chopped" },
+      { "name": "Tamarind", "qty": 1, "unit": "tbsp", "note": "soaked in warm water" },
+      { "name": "Bisi bele bath powder", "qty": 3, "unit": "tbsp" },
+      { "name": "Ghee", "qty": 2, "unit": "tbsp" },
+      { "name": "Mustard seeds", "qty": 1, "unit": "tsp" },
+      { "name": "Curry leaves", "qty": 12, "unit": "" },
+      { "name": "Salt", "qty": null, "unit": "" }
+    ],
+    "equipment": ["Pressure cooker", "Kadai"],
+    "steps": [
+      { "text": "Wash the rice and dal. Pressure cook them with 4 cups of water and a pinch of turmeric for 4 whistles, until very soft.", "timerSec": 900, "uses": ["Rice · 1 cup", "Toor dal · ½ cup"] },
+      { "text": "Boil the vegetables in 1 cup of water with salt until just tender.", "timerSec": 480, "uses": ["Mixed vegetables · 2 cups"] },
+      { "text": "Stir the tamarind water and spice powder into the vegetables and simmer until the raw smell goes.", "timerSec": 300, "uses": ["Tamarind · 1 tbsp", "Bisi bele bath powder · 3 tbsp"] },
+      { "text": "Mash the rice and dal lightly, add it to the pot with enough hot water to make it loose, and simmer on low heat, stirring often.", "timerSec": 480, "uses": [] },
+      { "text": "Heat the ghee, crackle the mustard seeds and curry leaves, pour over the pot, and serve hot.", "timerSec": 0, "uses": ["Ghee · 2 tbsp", "Mustard seeds · 1 tsp", "Curry leaves · 12"] }
+    ],
+    "tips": ["It thickens as it cools, so keep it looser than you want and add hot water when reheating.", "Serve with boondi or potato chips for crunch."],
+    "nutrition": { "kcal": 380, "protein": 11, "carbs": 62, "fat": 9 },
+    "photoQuery": "Bisi bele bath",
+    "sources": []
+  }
+]

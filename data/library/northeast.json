@@ -1,0 +1,3212 @@
+[
+  {
+    "slug": "masor-tenga",
+    "name": "Masor Tenga",
+    "altNames": [
+      "Masor Tenga Jul",
+      "Maasor Tenga",
+      "Machor Tenga",
+      "Assamese Sour Fish Curry",
+      "Tenga Fish Curry"
+    ],
+    "region": "North-East",
+    "state": "Assam",
+    "cuisine": "Assamese",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "everyday",
+      "fish"
+    ],
+    "diet": "nonveg",
+    "description": "Assam's light, sour fish curry: river fish fried in mustard oil and simmered in a thin tomato gravy, sharpened with lemon at the end. It is the cooling everyday curry of an Assamese summer meal.",
+    "prepMin": 15,
+    "cookMin": 30,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Rohu fish",
+        "qty": 500,
+        "unit": "g",
+        "note": "cut into steaks"
+      },
+      {
+        "name": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Mustard oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Fenugreek seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Tomatoes",
+        "qty": 3,
+        "unit": "",
+        "note": "ripe, chopped"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 3,
+        "unit": "",
+        "note": "slit"
+      },
+      {
+        "name": "Water",
+        "qty": 2.5,
+        "unit": "cups"
+      },
+      {
+        "name": "Lemon juice",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "chopped"
+      }
+    ],
+    "equipment": [
+      "Kadai",
+      "Flat ladle"
+    ],
+    "steps": [
+      {
+        "text": "Wash the fish and pat it dry. Rub the pieces with half the turmeric and a little salt and leave them for 10 minutes.",
+        "timerSec": 600,
+        "uses": [
+          "Rohu fish · 500 g",
+          "Turmeric · ½ tsp",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Heat the mustard oil in a kadai until it just starts to smoke and turns paler. Lower the heat and fry the fish for 2 to 3 minutes on each side until golden, then lift it out.",
+        "timerSec": 360,
+        "uses": [
+          "Mustard oil · 3 tbsp"
+        ]
+      },
+      {
+        "text": "Drop the fenugreek seeds into the same oil. As soon as they darken a shade and smell nutty, add the tomatoes, green chillies, the remaining turmeric and salt. Cook until the tomatoes collapse into a pulp and oil shows at the edges.",
+        "timerSec": 360,
+        "uses": [
+          "Fenugreek seeds · ½ tsp",
+          "Tomatoes · 3",
+          "Green chillies · 3",
+          "Turmeric · ½ tsp",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Pour in the water, bring it to a boil and simmer for 5 minutes to make a thin, bright gravy.",
+        "timerSec": 300,
+        "uses": [
+          "Water · 2½ cups"
+        ]
+      },
+      {
+        "text": "Slide in the fried fish and simmer gently for 6 to 8 minutes. The fish is done when the flesh is opaque right through and flakes easily at the bone.",
+        "timerSec": 420,
+        "uses": []
+      },
+      {
+        "text": "Switch off the heat, stir in the lemon juice and coriander, rest for 5 minutes and serve with plain rice.",
+        "timerSec": 300,
+        "uses": [
+          "Lemon juice · 1 tbsp",
+          "Coriander leaves · 2 tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "Fenugreek seeds burn in seconds and turn bitter, so have the tomatoes ready before they go in.",
+      "Add the lemon juice only after the heat is off; boiling it makes the gravy bitter.",
+      "Many homes add a few pieces of bottle gourd or a mashed boiled potato to the gravy for body."
+    ],
+    "nutrition": {
+      "kcal": 260,
+      "protein": 24,
+      "carbs": 6,
+      "fat": 15
+    },
+    "photoQuery": "Masor tenga",
+    "sources": []
+  },
+  {
+    "slug": "aloo-pitika",
+    "name": "Aloo Pitika",
+    "altNames": [
+      "Alu Pitika",
+      "Aloo Pitikia",
+      "Alu Pitika Bhaat",
+      "Assamese Mashed Potato"
+    ],
+    "region": "North-East",
+    "state": "Assam",
+    "cuisine": "Assamese",
+    "courses": [
+      "lunch",
+      "dinner",
+      "side"
+    ],
+    "tags": [
+      "everyday",
+      "quick",
+      "vegan"
+    ],
+    "diet": "veg",
+    "description": "Assam's comfort mash: boiled potatoes worked by hand with raw mustard oil, onion, green chilli and coriander. It is eaten with plain rice and dal in almost every Assamese home.",
+    "prepMin": 5,
+    "cookMin": 20,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Potatoes",
+        "qty": 4,
+        "unit": "",
+        "note": "medium"
+      },
+      {
+        "name": "Onion",
+        "qty": 1,
+        "unit": "",
+        "note": "small, finely chopped"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 2,
+        "unit": "",
+        "note": "finely chopped"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "chopped"
+      },
+      {
+        "name": "Mustard oil",
+        "qty": 1,
+        "unit": "tbsp",
+        "note": "raw, pungent"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Saucepan",
+      "Mixing bowl"
+    ],
+    "steps": [
+      {
+        "text": "Wash the potatoes and boil them in their skins in enough water to cover until a knife slides in easily, about 20 minutes, or pressure cook for 3 whistles.",
+        "timerSec": 1200,
+        "uses": [
+          "Potatoes · 4"
+        ]
+      },
+      {
+        "text": "Peel the potatoes while they are still warm and mash them with your hand or the back of a ladle, leaving the mash a little coarse.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Add the onion, green chillies, coriander and salt, then pour the raw mustard oil over. Mix with your fingers until the sharp smell of the oil rises and the mash holds together.",
+        "timerSec": 0,
+        "uses": [
+          "Onion · 1",
+          "Green chillies · 2",
+          "Coriander leaves · 2 tbsp",
+          "Salt · to taste",
+          "Mustard oil · 1 tbsp"
+        ]
+      },
+      {
+        "text": "Shape the mash into balls or a mound and serve at room temperature with hot rice and dal.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "The mustard oil is never heated here; its raw bite is the whole flavour of the dish.",
+      "For a smoky version, roast a dried red chilli over the flame until it darkens and crush it into the mash."
+    ],
+    "nutrition": {
+      "kcal": 150,
+      "protein": 3,
+      "carbs": 28,
+      "fat": 4
+    },
+    "photoQuery": "Aloo pitika",
+    "sources": []
+  },
+  {
+    "slug": "khar",
+    "name": "Khar",
+    "altNames": [
+      "Amitar Khar",
+      "Omita Khar",
+      "Papaya Khar",
+      "Kol Khar",
+      "Assamese Khar"
+    ],
+    "region": "North-East",
+    "state": "Assam",
+    "cuisine": "Assamese",
+    "courses": [
+      "lunch"
+    ],
+    "tags": [
+      "everyday",
+      "healthy",
+      "vegan"
+    ],
+    "diet": "veg",
+    "description": "The mild alkaline dish that opens a traditional Assamese meal: raw papaya cooked soft with khar, the filtered ash water of banana peel, and finished with raw mustard oil. Baking soda stands in for khar in most city kitchens.",
+    "prepMin": 15,
+    "cookMin": 25,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Raw papaya",
+        "qty": 500,
+        "unit": "g",
+        "note": "peeled, deseeded, cut into small cubes"
+      },
+      {
+        "name": "Mustard oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Panch phoron",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Dried red chilli",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "Garlic",
+        "qty": 3,
+        "unit": "cloves",
+        "note": "crushed"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "grated"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 2,
+        "unit": "",
+        "note": "slit"
+      },
+      {
+        "name": "Baking soda",
+        "qty": 0.5,
+        "unit": "tsp",
+        "note": "or 2 tbsp liquid kola khar"
+      },
+      {
+        "name": "Water",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Kadai with lid"
+    ],
+    "steps": [
+      {
+        "text": "Heat 1½ tbsp of the mustard oil in a kadai until it smokes lightly. Add the panch phoron and the dried red chilli and let them splutter.",
+        "timerSec": 0,
+        "uses": [
+          "Mustard oil · 1½ tbsp",
+          "Panch phoron · ½ tsp",
+          "Dried red chilli · 1"
+        ]
+      },
+      {
+        "text": "Add the garlic and ginger and fry for a few seconds until fragrant. Tip in the papaya, green chillies and salt and stir on medium heat for 3 to 4 minutes.",
+        "timerSec": 240,
+        "uses": [
+          "Garlic · 3 cloves",
+          "Ginger · 1 inch",
+          "Raw papaya · 500 g",
+          "Green chillies · 2",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Sprinkle in the baking soda, pour in the water, cover and simmer until the papaya is very soft and breaks when pressed with the ladle, about 15 minutes.",
+        "timerSec": 900,
+        "uses": [
+          "Baking soda · ½ tsp",
+          "Water · 1½ cups"
+        ]
+      },
+      {
+        "text": "Mash the papaya lightly so the dish is mushy with a little liquid, and simmer uncovered for 2 to 3 minutes.",
+        "timerSec": 180,
+        "uses": []
+      },
+      {
+        "text": "Take it off the heat, drizzle the remaining raw mustard oil on top and serve as the first course with plain rice.",
+        "timerSec": 0,
+        "uses": [
+          "Mustard oil · ½ tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "Measure the soda carefully; too much makes the dish taste soapy.",
+      "Khar is meant to be mild: no turmeric, no souring agent and very little chilli.",
+      "Real kola khar is made by burning dried banana peel and filtering water through the ash. If you have it, use 2 tbsp in place of the soda."
+    ],
+    "nutrition": {
+      "kcal": 110,
+      "protein": 2,
+      "carbs": 12,
+      "fat": 7
+    },
+    "photoQuery": "Khar Assamese dish",
+    "sources": []
+  },
+  {
+    "slug": "til-pitha",
+    "name": "Til Pitha",
+    "altNames": [
+      "Til Pithe",
+      "Tilor Pitha",
+      "Assamese Til Pitha",
+      "Sesame Rice Roll"
+    ],
+    "region": "North-East",
+    "state": "Assam",
+    "cuisine": "Assamese",
+    "courses": [
+      "snack",
+      "dessert"
+    ],
+    "tags": [
+      "festival",
+      "sweet",
+      "rice",
+      "vegan"
+    ],
+    "diet": "veg",
+    "description": "Assam's Magh Bihu sweet: paper-thin rolls of freshly pounded sticky rice flour, set on a hot tawa without oil and filled with roasted black sesame and jaggery.",
+    "prepMin": 300,
+    "cookMin": 30,
+    "servings": 6,
+    "difficulty": "Advanced",
+    "ingredients": [
+      {
+        "name": "Sticky rice",
+        "qty": 2,
+        "unit": "cups",
+        "note": "bora saul"
+      },
+      {
+        "name": "Black sesame seeds",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Jaggery",
+        "qty": 0.5,
+        "unit": "cup",
+        "note": "grated"
+      }
+    ],
+    "equipment": [
+      "Heavy tawa",
+      "Mixer or mortar",
+      "Fine sieve",
+      "Flat spatula"
+    ],
+    "steps": [
+      {
+        "text": "Wash the sticky rice and soak it for 4 hours. Drain it in a sieve for 30 minutes; the grains should be damp but not dripping.",
+        "timerSec": 14400,
+        "uses": [
+          "Sticky rice · 2 cups"
+        ]
+      },
+      {
+        "text": "Pound the damp rice, or pulse it in small batches in a mixer, to a fine flour and sieve it. Keep the flour covered with a damp cloth. A fistful should clump when squeezed.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Dry-roast the sesame seeds on low heat until they pop and smell nutty, 3 to 4 minutes. Cool, pound them coarsely and mix with the jaggery.",
+        "timerSec": 240,
+        "uses": [
+          "Black sesame seeds · ½ cup",
+          "Jaggery · ½ cup"
+        ]
+      },
+      {
+        "text": "Heat a heavy tawa on low to medium heat with no oil. Spread a handful of the rice flour into a thin oval and press it lightly with your fingers. Cook for about a minute until the flour sets into a sheet.",
+        "timerSec": 60,
+        "uses": []
+      },
+      {
+        "text": "Lay a line of the sesame filling down the centre, fold one side over it and roll the sheet into a tight cylinder with the spatula, pressing the seam down.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Roll the pitha on the tawa for another minute until it is firm with a few light brown specks. Lift it off; it turns crisp as it cools. Repeat with the rest and store airtight.",
+        "timerSec": 60,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "The dampness of the flour decides everything: too dry and the sheet cracks, too wet and it sticks to the tawa.",
+      "Keep the heat low so the rice sets before it browns.",
+      "Wipe the tawa with a dry cloth between pithas to remove loose flour."
+    ],
+    "nutrition": {
+      "kcal": 300,
+      "protein": 6,
+      "carbs": 55,
+      "fat": 7
+    },
+    "photoQuery": "Til pitha",
+    "sources": []
+  },
+  {
+    "slug": "haah-kumura",
+    "name": "Haah Kumura",
+    "altNames": [
+      "Hanhor Mangxo Komora",
+      "Haahor Mangxo Kumura",
+      "Hah Kumura",
+      "Duck with Ash Gourd",
+      "Assamese Duck Curry"
+    ],
+    "region": "North-East",
+    "state": "Assam",
+    "cuisine": "Assamese",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "festival"
+    ],
+    "diet": "nonveg",
+    "description": "Assam's winter feast curry of duck cooked with ash gourd in mustard oil, with whole spices and a heavy hand of crushed black pepper. It is made for Magh Bihu and for honoured guests.",
+    "prepMin": 30,
+    "cookMin": 90,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Duck",
+        "qty": 750,
+        "unit": "g",
+        "note": "curry cut, on the bone, with skin"
+      },
+      {
+        "name": "Ash gourd",
+        "qty": 400,
+        "unit": "g",
+        "note": "peeled, deseeded, cut into large cubes"
+      },
+      {
+        "name": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Mustard oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Bay leaves",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Cinnamon",
+        "qty": 1,
+        "unit": "inch"
+      },
+      {
+        "name": "Green cardamom",
+        "qty": 3,
+        "unit": ""
+      },
+      {
+        "name": "Cloves",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "name": "Onions",
+        "qty": 2,
+        "unit": "",
+        "note": "finely sliced"
+      },
+      {
+        "name": "Ginger",
+        "qty": 2,
+        "unit": "inch",
+        "note": "ground to a paste"
+      },
+      {
+        "name": "Garlic",
+        "qty": 8,
+        "unit": "cloves",
+        "note": "ground to a paste"
+      },
+      {
+        "name": "Cumin powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Black peppercorns",
+        "qty": 1,
+        "unit": "tbsp",
+        "note": "coarsely crushed"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 3,
+        "unit": "",
+        "note": "slit"
+      },
+      {
+        "name": "Hot water",
+        "qty": 3,
+        "unit": "cups"
+      }
+    ],
+    "equipment": [
+      "Heavy kadai with lid",
+      "Mortar and pestle"
+    ],
+    "steps": [
+      {
+        "text": "Rub the duck pieces with the turmeric and salt and set them aside for 20 minutes.",
+        "timerSec": 1200,
+        "uses": [
+          "Duck · 750 g",
+          "Turmeric · 1 tsp",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Heat the mustard oil in a heavy kadai until it smokes lightly, then lower the heat. Add the bay leaves, cinnamon, cardamom and cloves. When they smell fragrant, add the onions and fry until golden brown.",
+        "timerSec": 480,
+        "uses": [
+          "Mustard oil · 3 tbsp",
+          "Bay leaves · 2",
+          "Cinnamon · 1 inch",
+          "Green cardamom · 3",
+          "Cloves · 4",
+          "Onions · 2"
+        ]
+      },
+      {
+        "text": "Stir in the ginger and garlic pastes and fry until the raw smell goes.",
+        "timerSec": 120,
+        "uses": [
+          "Ginger · 2 inch",
+          "Garlic · 8 cloves"
+        ]
+      },
+      {
+        "text": "Add the duck and fry on medium-high heat, stirring, until the pieces brown and their fat melts into the pan, 10 to 12 minutes.",
+        "timerSec": 720,
+        "uses": []
+      },
+      {
+        "text": "Add the cumin powder, half the crushed pepper and the green chillies. Pour in the hot water, cover and simmer on low heat until the duck is almost tender, about 45 minutes.",
+        "timerSec": 2700,
+        "uses": [
+          "Cumin powder · 1 tsp",
+          "Black peppercorns · ½ tbsp",
+          "Green chillies · 3",
+          "Hot water · 3 cups"
+        ]
+      },
+      {
+        "text": "Add the ash gourd, cover and cook until the gourd is soft and translucent, about 15 minutes. The duck is done when the meat pulls away from the bone easily and shows no pink at the bone.",
+        "timerSec": 900,
+        "uses": [
+          "Ash gourd · 400 g"
+        ]
+      },
+      {
+        "text": "Stir in the remaining pepper, simmer for 2 minutes, then rest the curry covered for 10 minutes before serving with rice.",
+        "timerSec": 120,
+        "uses": [
+          "Black peppercorns · ½ tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "Duck is fatty, so go easy on the oil; spoon off extra fat from the top before serving if you like.",
+      "A pressure cooker cuts the simmering to 5 or 6 whistles, but add the ash gourd only after opening it.",
+      "Choose a firm, mature ash gourd with a chalky white skin; it holds its shape in the gravy."
+    ],
+    "nutrition": {
+      "kcal": 450,
+      "protein": 24,
+      "carbs": 9,
+      "fat": 35
+    },
+    "photoQuery": "Duck curry with ash gourd Assam",
+    "sources": []
+  },
+  {
+    "slug": "jadoh",
+    "name": "Jadoh",
+    "altNames": [
+      "Ja Doh",
+      "Ja-doh",
+      "Jadoh Rice",
+      "Khasi Pork Rice"
+    ],
+    "region": "North-East",
+    "state": "Meghalaya",
+    "cuisine": "Khasi",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "everyday",
+      "pork",
+      "rice",
+      "one-pot"
+    ],
+    "diet": "nonveg",
+    "description": "The Khasi rice-and-meat dish of Meghalaya: short-grain hill rice cooked in one pot with fatty pork, onion, ginger, turmeric and black pepper until yellow and fragrant. It is sold at every jadoh stall in Shillong.",
+    "prepMin": 20,
+    "cookMin": 60,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Short-grain rice",
+        "qty": 2,
+        "unit": "cups",
+        "note": "joha or Khasi red rice"
+      },
+      {
+        "name": "Pork",
+        "qty": 400,
+        "unit": "g",
+        "note": "with some fat, cut into small cubes"
+      },
+      {
+        "name": "Oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Bay leaves",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Onions",
+        "qty": 2,
+        "unit": "",
+        "note": "chopped"
+      },
+      {
+        "name": "Ginger",
+        "qty": 2,
+        "unit": "inch",
+        "note": "ground to a paste"
+      },
+      {
+        "name": "Garlic",
+        "qty": 6,
+        "unit": "cloves",
+        "note": "ground to a paste"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 2,
+        "unit": "",
+        "note": "slit"
+      },
+      {
+        "name": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Black pepper",
+        "qty": 1,
+        "unit": "tsp",
+        "note": "crushed"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Water",
+        "qty": 4,
+        "unit": "cups"
+      }
+    ],
+    "equipment": [
+      "Heavy pot with tight lid"
+    ],
+    "steps": [
+      {
+        "text": "Wash the rice until the water runs nearly clear and leave it to drain for 15 minutes.",
+        "timerSec": 900,
+        "uses": [
+          "Short-grain rice · 2 cups"
+        ]
+      },
+      {
+        "text": "Heat the oil in a heavy pot and add the pork. Fry on medium heat until the fat melts out and the edges of the meat brown, 8 to 10 minutes.",
+        "timerSec": 600,
+        "uses": [
+          "Oil · 1 tbsp",
+          "Pork · 400 g"
+        ]
+      },
+      {
+        "text": "Add the bay leaves and onions and fry until soft and golden. Stir in the ginger, garlic and green chillies and fry until the raw smell goes.",
+        "timerSec": 420,
+        "uses": [
+          "Bay leaves · 2",
+          "Onions · 2",
+          "Ginger · 2 inch",
+          "Garlic · 6 cloves",
+          "Green chillies · 2"
+        ]
+      },
+      {
+        "text": "Stir in the turmeric, pepper and salt. Add ½ cup of the water, cover and cook for 15 minutes until the pork is nearly tender.",
+        "timerSec": 900,
+        "uses": [
+          "Turmeric · 1 tsp",
+          "Black pepper · 1 tsp",
+          "Salt · to taste",
+          "Water · ½ cup"
+        ]
+      },
+      {
+        "text": "Add the drained rice and stir for 2 minutes until every grain is yellow and glossy with fat.",
+        "timerSec": 120,
+        "uses": []
+      },
+      {
+        "text": "Pour in the remaining 3½ cups of water and bring to a boil. Cover tightly and cook on the lowest heat until the water is absorbed and the rice is soft, 18 to 20 minutes.",
+        "timerSec": 1200,
+        "uses": [
+          "Water · 3½ cups"
+        ]
+      },
+      {
+        "text": "Rest the pot covered for 10 minutes, then fluff the rice. The pork should be fully tender with no pink inside. Serve hot with sliced onion and a wedge of lime.",
+        "timerSec": 600,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Use pork with a good layer of fat; the rice is meant to be cooked in it.",
+      "Red hill rice needs a little more water and a few more minutes than white rice.",
+      "Chicken can replace the pork for a lighter jadoh; shorten the first simmer to 8 minutes."
+    ],
+    "nutrition": {
+      "kcal": 560,
+      "protein": 20,
+      "carbs": 75,
+      "fat": 19
+    },
+    "photoQuery": "Jadoh",
+    "sources": []
+  },
+  {
+    "slug": "dohneiiong",
+    "name": "Dohneiiong",
+    "altNames": [
+      "Doh Neiiong",
+      "Doh Nei Iong",
+      "Doh Sniang Neiiong",
+      "Dohneiong",
+      "Khasi Black Sesame Pork"
+    ],
+    "region": "North-East",
+    "state": "Meghalaya",
+    "cuisine": "Khasi",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pork",
+      "festival"
+    ],
+    "diet": "nonveg",
+    "description": "A Khasi pork curry from Meghalaya with a thick, dark gravy of roasted black sesame seeds. It is rich and nutty rather than spicy, and is eaten with plain rice or jadoh.",
+    "prepMin": 20,
+    "cookMin": 70,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Pork",
+        "qty": 600,
+        "unit": "g",
+        "note": "belly or shoulder with fat, cubed"
+      },
+      {
+        "name": "Black sesame seeds",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Mustard oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Bay leaves",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Onions",
+        "qty": 2,
+        "unit": "",
+        "note": "finely chopped"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1.5,
+        "unit": "inch",
+        "note": "crushed"
+      },
+      {
+        "name": "Garlic",
+        "qty": 8,
+        "unit": "cloves",
+        "note": "crushed"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 4,
+        "unit": "",
+        "note": "slit"
+      },
+      {
+        "name": "Turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Water",
+        "qty": 2,
+        "unit": "cups"
+      }
+    ],
+    "equipment": [
+      "Kadai with lid",
+      "Mixer or mortar"
+    ],
+    "steps": [
+      {
+        "text": "Dry-roast the sesame seeds on low heat until they pop and smell nutty, about 3 minutes. Do not let them scorch or they turn bitter. Cool, then grind with a little water to a smooth black paste.",
+        "timerSec": 180,
+        "uses": [
+          "Black sesame seeds · 4 tbsp"
+        ]
+      },
+      {
+        "text": "Heat the mustard oil in a kadai and add the pork. Fry on medium-high heat until the fat runs and the pieces are lightly browned, about 10 minutes.",
+        "timerSec": 600,
+        "uses": [
+          "Mustard oil · 1 tbsp",
+          "Pork · 600 g"
+        ]
+      },
+      {
+        "text": "Add the bay leaves and onions and fry until soft and golden. Add the ginger, garlic, green chillies, turmeric and salt and fry for 2 minutes.",
+        "timerSec": 420,
+        "uses": [
+          "Bay leaves · 2",
+          "Onions · 2",
+          "Ginger · 1½ inch",
+          "Garlic · 8 cloves",
+          "Green chillies · 4",
+          "Turmeric · ½ tsp",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Pour in the water, cover and simmer until the pork is tender, 35 to 40 minutes.",
+        "timerSec": 2400,
+        "uses": [
+          "Water · 2 cups"
+        ]
+      },
+      {
+        "text": "Stir in the sesame paste and cook uncovered on low heat, stirring often, until the gravy is thick, dark and glossy, clings to the pork and fat floats on top, about 10 minutes.",
+        "timerSec": 600,
+        "uses": []
+      },
+      {
+        "text": "Check that the pork is soft right through with no pink inside, adjust the salt and serve hot with rice.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Roast the sesame only until it pops; over-roasted seeds make the whole curry bitter.",
+      "The gravy should coat the meat, not sit like a broth, so reduce it well at the end.",
+      "A pressure cooker tenderises the pork in 4 whistles; add the sesame paste after opening."
+    ],
+    "nutrition": {
+      "kcal": 560,
+      "protein": 24,
+      "carbs": 8,
+      "fat": 48
+    },
+    "photoQuery": "Doh neiiong",
+    "sources": []
+  },
+  {
+    "slug": "pumaloi",
+    "name": "Pumaloi",
+    "altNames": [
+      "Pu Maloi",
+      "Pumaloi Rice",
+      "Khasi Steamed Rice Cake"
+    ],
+    "region": "North-East",
+    "state": "Meghalaya",
+    "cuisine": "Khasi",
+    "courses": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "everyday",
+      "steamed",
+      "rice",
+      "vegan"
+    ],
+    "diet": "veg",
+    "description": "A plain steamed rice cake of the Khasi people of Meghalaya, made by steaming damp, freshly pounded rice powder until it sets soft and crumbly. It is eaten with tea or alongside meat curries.",
+    "prepMin": 280,
+    "cookMin": 20,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "qty": 2,
+        "unit": "cups",
+        "note": "short-grain"
+      },
+      {
+        "name": "Salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Water",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "for sprinkling, only if needed"
+      }
+    ],
+    "equipment": [
+      "Steamer or idli pot",
+      "Muslin cloth",
+      "Mixer or mortar"
+    ],
+    "steps": [
+      {
+        "text": "Wash the rice and soak it for 4 hours. Drain it and spread it on a cloth for 30 minutes until the surface is dry but the grains are still damp inside.",
+        "timerSec": 14400,
+        "uses": [
+          "Rice · 2 cups"
+        ]
+      },
+      {
+        "text": "Pound the rice, or pulse it in a mixer, to a coarse powder like fine rava. Stop before it turns pasty, then mix in the salt.",
+        "timerSec": 0,
+        "uses": [
+          "Salt · ½ tsp"
+        ]
+      },
+      {
+        "text": "Squeeze a fistful of the powder: it should hold its shape and crumble when poked. If it is too dry, sprinkle on the water a little at a time and rub it in with your fingertips.",
+        "timerSec": 0,
+        "uses": [
+          "Water · 2 tbsp"
+        ]
+      },
+      {
+        "text": "Bring water to a rolling boil in a steamer. Line the steamer plate or small bowls with damp muslin and fill loosely with the rice powder. Do not press it down.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Cover and steam on high heat for 15 to 20 minutes, until the powder turns from chalky white to slightly translucent, smells of cooked rice and holds together as a soft cake.",
+        "timerSec": 1200,
+        "uses": []
+      },
+      {
+        "text": "Lift the cakes out with the cloth, turn them onto a plate and serve hot with tea or a meat curry.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Traditionally pumaloi is steamed in a khiew ranei, an earthen pot set over boiling water.",
+      "Packing the powder loosely lets the steam pass through; pressed powder cooks into a hard lump.",
+      "Eat it fresh, as it dries out and hardens once cold."
+    ],
+    "nutrition": {
+      "kcal": 330,
+      "protein": 6,
+      "carbs": 74,
+      "fat": 1
+    },
+    "photoQuery": "Pumaloi",
+    "sources": []
+  },
+  {
+    "slug": "eromba",
+    "name": "Eromba",
+    "altNames": [
+      "Iromba",
+      "Eronba",
+      "Ironba",
+      "Manipuri Eromba"
+    ],
+    "region": "North-East",
+    "state": "Manipur",
+    "cuisine": "Manipuri",
+    "courses": [
+      "lunch",
+      "dinner",
+      "side"
+    ],
+    "tags": [
+      "everyday",
+      "healthy",
+      "fish",
+      "fermented"
+    ],
+    "diet": "nonveg",
+    "description": "Manipur's everyday mash of boiled vegetables pounded with chillies and ngari, the fermented fish of the Meitei kitchen. It is oil-free, fiery and pungent, and eaten with plain rice.",
+    "prepMin": 15,
+    "cookMin": 25,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Potatoes",
+        "qty": 2,
+        "unit": "",
+        "note": "medium, peeled and halved"
+      },
+      {
+        "name": "Mixed vegetables",
+        "qty": 2,
+        "unit": "cups",
+        "note": "French beans, okra, pumpkin or bamboo shoot, in chunks"
+      },
+      {
+        "name": "Dried red chillies",
+        "qty": 5,
+        "unit": ""
+      },
+      {
+        "name": "Water",
+        "qty": 3,
+        "unit": "cups"
+      },
+      {
+        "name": "Ngari (fermented fish)",
+        "qty": 2,
+        "unit": "",
+        "note": "whole pieces"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Spring onions",
+        "qty": 2,
+        "unit": "",
+        "note": "chopped"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "chopped"
+      }
+    ],
+    "equipment": [
+      "Saucepan",
+      "Mortar and pestle",
+      "Mixing bowl"
+    ],
+    "steps": [
+      {
+        "text": "Boil the potatoes, mixed vegetables and dried red chillies in the water with a little salt until everything is very soft, 15 to 20 minutes.",
+        "timerSec": 1080,
+        "uses": [
+          "Potatoes · 2",
+          "Mixed vegetables · 2 cups",
+          "Dried red chillies · 5",
+          "Water · 3 cups",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Meanwhile roast the ngari on a dry tawa or directly over a low flame, turning it, until it is heated right through, smells strongly toasty and the edges char lightly, 1 to 2 minutes.",
+        "timerSec": 90,
+        "uses": [
+          "Ngari (fermented fish) · 2"
+        ]
+      },
+      {
+        "text": "Lift the softened chillies out of the pot and pound them with the roasted ngari and a little salt to a coarse paste.",
+        "timerSec": 0,
+        "uses": [
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Drain the vegetables, keeping the cooking water. Add them to the paste and mash with a ladle to a coarse, sticky mash, loosening it with a few spoonfuls of the cooking water until soft and spoonable but not runny.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Taste for salt, scatter the spring onions and coriander on top and serve at room temperature with rice.",
+        "timerSec": 0,
+        "uses": [
+          "Spring onions · 2",
+          "Coriander leaves · 2 tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "In Manipur the mash is finished with maroi, a local chive; spring onion greens are the closest substitute.",
+      "Yongchak (tree beans) are the prized vegetable for eromba when in season.",
+      "Start with one piece of ngari if you are new to it; the flavour is strong."
+    ],
+    "nutrition": {
+      "kcal": 120,
+      "protein": 5,
+      "carbs": 22,
+      "fat": 1
+    },
+    "photoQuery": "Eromba",
+    "sources": []
+  },
+  {
+    "slug": "kangshoi",
+    "name": "Kangshoi",
+    "altNames": [
+      "Kangsoi",
+      "Chamthong",
+      "Kangshoi Stew",
+      "Manipuri Vegetable Stew"
+    ],
+    "region": "North-East",
+    "state": "Manipur",
+    "cuisine": "Manipuri",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "everyday",
+      "healthy",
+      "fish",
+      "one-pot"
+    ],
+    "diet": "nonveg",
+    "description": "A clear, oil-free Manipuri stew of seasonal vegetables boiled with onion, ginger and roasted ngari, and often a little dried fish. It is served piping hot and soupy with rice.",
+    "prepMin": 15,
+    "cookMin": 25,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Ngari (fermented fish)",
+        "qty": 2,
+        "unit": "",
+        "note": "whole pieces"
+      },
+      {
+        "name": "Dried fish",
+        "qty": 30,
+        "unit": "g",
+        "note": "smoked; optional"
+      },
+      {
+        "name": "Water",
+        "qty": 4,
+        "unit": "cups"
+      },
+      {
+        "name": "Onion",
+        "qty": 1,
+        "unit": "",
+        "note": "sliced"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "crushed"
+      },
+      {
+        "name": "Garlic",
+        "qty": 3,
+        "unit": "cloves",
+        "note": "crushed"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 2,
+        "unit": "",
+        "note": "slit"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Potato",
+        "qty": 1,
+        "unit": "",
+        "note": "large, cubed"
+      },
+      {
+        "name": "French beans",
+        "qty": 100,
+        "unit": "g",
+        "note": "cut into short lengths"
+      },
+      {
+        "name": "Mustard greens",
+        "qty": 1,
+        "unit": "bunch",
+        "note": "roughly torn"
+      },
+      {
+        "name": "Spring onions",
+        "qty": 3,
+        "unit": "",
+        "note": "chopped"
+      }
+    ],
+    "equipment": [
+      "Deep pot",
+      "Tawa"
+    ],
+    "steps": [
+      {
+        "text": "Roast the ngari on a dry tawa or over a low flame until it is hot through and smells toasty. Rinse the dried fish in warm water.",
+        "timerSec": 60,
+        "uses": [
+          "Ngari (fermented fish) · 2",
+          "Dried fish · 30 g"
+        ]
+      },
+      {
+        "text": "Bring the water to a boil in a deep pot. Add the onion, ginger, garlic, green chillies, roasted ngari, dried fish and salt and boil for 5 minutes until the broth smells savoury.",
+        "timerSec": 300,
+        "uses": [
+          "Water · 4 cups",
+          "Onion · 1",
+          "Ginger · 1 inch",
+          "Garlic · 3 cloves",
+          "Green chillies · 2",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Add the potato and beans and cook until the potato is nearly tender, about 8 minutes.",
+        "timerSec": 480,
+        "uses": [
+          "Potato · 1",
+          "French beans · 100 g"
+        ]
+      },
+      {
+        "text": "Add the mustard greens and simmer uncovered until the leaves are wilted but still bright green and the stalks are tender, 4 to 5 minutes.",
+        "timerSec": 300,
+        "uses": [
+          "Mustard greens · 1 bunch"
+        ]
+      },
+      {
+        "text": "Stir in the spring onions, check the salt and switch off the heat. Serve at once, with plenty of broth, alongside rice.",
+        "timerSec": 0,
+        "uses": [
+          "Spring onions · 3"
+        ]
+      }
+    ],
+    "tips": [
+      "Any seasonal vegetable works: peas, cabbage, cauliflower, bottle gourd or pumpkin leaves.",
+      "Leave the lid off once the greens go in so they keep their colour.",
+      "Maroi, the Manipuri chive, is the traditional finishing herb where you can find it."
+    ],
+    "nutrition": {
+      "kcal": 90,
+      "protein": 6,
+      "carbs": 14,
+      "fat": 1
+    },
+    "photoQuery": "Kangshoi",
+    "sources": []
+  },
+  {
+    "slug": "chak-hao-kheer",
+    "name": "Chak-hao Kheer",
+    "altNames": [
+      "Chakhao Kheer",
+      "Chak Hao Kheer",
+      "Chak-hao Amubi Kheer",
+      "Black Rice Kheer",
+      "Manipuri Black Rice Pudding"
+    ],
+    "region": "North-East",
+    "state": "Manipur",
+    "cuisine": "Manipuri",
+    "courses": [
+      "dessert"
+    ],
+    "tags": [
+      "festival",
+      "sweet",
+      "rice"
+    ],
+    "diet": "veg",
+    "description": "Manipur's purple rice pudding, made by slowly simmering chak-hao, the fragrant black rice of the state, in milk until it turns violet and creamy. It is served at feasts and festivals.",
+    "prepMin": 245,
+    "cookMin": 65,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Black rice",
+        "qty": 0.5,
+        "unit": "cup",
+        "note": "chak-hao"
+      },
+      {
+        "name": "Water",
+        "qty": 1,
+        "unit": "cup",
+        "note": "for soaking"
+      },
+      {
+        "name": "Milk",
+        "qty": 1,
+        "unit": "L",
+        "note": "full-fat"
+      },
+      {
+        "name": "Bay leaf",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "Sugar",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Green cardamom",
+        "qty": 4,
+        "unit": "",
+        "note": "crushed"
+      },
+      {
+        "name": "Cashews",
+        "qty": 10,
+        "unit": "",
+        "note": "halved"
+      },
+      {
+        "name": "Raisins",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "equipment": [
+      "Heavy-bottomed pan",
+      "Wooden ladle"
+    ],
+    "steps": [
+      {
+        "text": "Wash the black rice and soak it in the water for 4 hours. Keep the purple soaking water.",
+        "timerSec": 14400,
+        "uses": [
+          "Black rice · ½ cup",
+          "Water · 1 cup"
+        ]
+      },
+      {
+        "text": "Bring the milk to a boil in a heavy pan with the bay leaf, then simmer for 10 minutes, stirring so it does not catch at the bottom.",
+        "timerSec": 600,
+        "uses": [
+          "Milk · 1 L",
+          "Bay leaf · 1"
+        ]
+      },
+      {
+        "text": "Add the rice with its soaking water. Cook on low heat, stirring every few minutes, until the grains are soft and split open and the milk is thick and deep purple, 40 to 45 minutes.",
+        "timerSec": 2700,
+        "uses": []
+      },
+      {
+        "text": "Add the sugar, cardamom, cashews and raisins and cook for 5 minutes more, until the kheer coats the back of a spoon.",
+        "timerSec": 300,
+        "uses": [
+          "Sugar · 5 tbsp",
+          "Green cardamom · 4",
+          "Cashews · 10",
+          "Raisins · 1 tbsp"
+        ]
+      },
+      {
+        "text": "Remove the bay leaf and serve warm or chilled. The kheer thickens as it cools.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Black rice takes much longer to soften than white rice, so do not skip the soaking.",
+      "Add the sugar only after the rice is soft; sugar added early keeps the grains hard.",
+      "Loosen chilled kheer with a splash of milk before serving."
+    ],
+    "nutrition": {
+      "kcal": 330,
+      "protein": 10,
+      "carbs": 52,
+      "fat": 10
+    },
+    "photoQuery": "Chak-hao kheer",
+    "sources": []
+  },
+  {
+    "slug": "singju",
+    "name": "Singju",
+    "altNames": [
+      "Singzu",
+      "Shingju",
+      "Manipuri Singju",
+      "Manipuri Salad"
+    ],
+    "region": "North-East",
+    "state": "Manipur",
+    "cuisine": "Manipuri",
+    "courses": [
+      "snack",
+      "side"
+    ],
+    "tags": [
+      "street-food",
+      "healthy",
+      "quick",
+      "vegan"
+    ],
+    "diet": "veg",
+    "description": "Manipur's crunchy, fiery salad of finely shredded raw vegetables tossed with roasted perilla seed powder, roasted gram flour and chilli. This is the vegetarian version sold by street vendors and made for feasts.",
+    "prepMin": 25,
+    "cookMin": 8,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Lotus stem",
+        "qty": 1,
+        "unit": "",
+        "note": "small, peeled and sliced paper-thin"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Perilla seeds",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "thoiding; or white sesame seeds"
+      },
+      {
+        "name": "Besan",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Dried red chillies",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "name": "Cabbage",
+        "qty": 2,
+        "unit": "cups",
+        "note": "very finely shredded"
+      },
+      {
+        "name": "Onion",
+        "qty": 1,
+        "unit": "",
+        "note": "small, thinly sliced"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 0.25,
+        "unit": "cup",
+        "note": "chopped"
+      }
+    ],
+    "equipment": [
+      "Small pan",
+      "Mortar and pestle",
+      "Wide mixing bowl"
+    ],
+    "steps": [
+      {
+        "text": "Soak the lotus stem slices in salted water for 10 minutes so they do not turn brown, then drain and pat dry.",
+        "timerSec": 600,
+        "uses": [
+          "Lotus stem · 1",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Dry-roast the perilla seeds on low heat until they crackle and smell nutty, 2 to 3 minutes. Cool and pound to a coarse powder.",
+        "timerSec": 150,
+        "uses": [
+          "Perilla seeds · 2 tbsp"
+        ]
+      },
+      {
+        "text": "In the same pan roast the besan on low heat, stirring, until it turns a shade darker and smells toasty, 3 to 4 minutes. Roast the dried red chillies until dark and brittle and crush them to flakes.",
+        "timerSec": 240,
+        "uses": [
+          "Besan · 2 tbsp",
+          "Dried red chillies · 4"
+        ]
+      },
+      {
+        "text": "Just before serving, put the cabbage, lotus stem, onion and coriander in a wide bowl. Add the perilla powder, besan, chilli flakes and salt and mix with your fingers, squeezing lightly, until every shred is coated.",
+        "timerSec": 0,
+        "uses": [
+          "Cabbage · 2 cups",
+          "Onion · 1",
+          "Coriander leaves · ¼ cup",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Serve at once while the vegetables are still crisp.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Shred the vegetables as finely as you can; the fineness is what makes a good singju.",
+      "Wash lotus stem well, as mud hides inside the holes.",
+      "The home-style version is seasoned with roasted ngari, the fermented fish of Manipur, mashed with the chilli instead of the besan and perilla."
+    ],
+    "nutrition": {
+      "kcal": 110,
+      "protein": 5,
+      "carbs": 14,
+      "fat": 4
+    },
+    "photoQuery": "Singju",
+    "sources": []
+  },
+  {
+    "slug": "smoked-pork-with-bamboo-shoot",
+    "name": "Smoked Pork with Bamboo Shoot",
+    "altNames": [
+      "Naga Smoked Pork with Bamboo Shoot",
+      "Pork with Bamboo Shoot",
+      "Naga Pork Curry",
+      "Pork Bastenga"
+    ],
+    "region": "North-East",
+    "state": "Nagaland",
+    "cuisine": "Naga",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pork",
+      "fermented"
+    ],
+    "diet": "nonveg",
+    "description": "Nagaland's best-known pork dish: home-smoked pork simmered without oil with fermented bamboo shoot, pounded chillies, ginger and garlic until the gravy is thick, sour and smoky.",
+    "prepMin": 15,
+    "cookMin": 60,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Smoked pork",
+        "qty": 500,
+        "unit": "g",
+        "note": "with fat"
+      },
+      {
+        "name": "Water",
+        "qty": 3,
+        "unit": "cups"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Dried red chillies",
+        "qty": 6,
+        "unit": ""
+      },
+      {
+        "name": "Ginger",
+        "qty": 1.5,
+        "unit": "inch"
+      },
+      {
+        "name": "Garlic",
+        "qty": 8,
+        "unit": "cloves"
+      },
+      {
+        "name": "Tomatoes",
+        "qty": 2,
+        "unit": "",
+        "note": "chopped"
+      },
+      {
+        "name": "Fermented bamboo shoot",
+        "qty": 4,
+        "unit": "tbsp"
+      }
+    ],
+    "equipment": [
+      "Heavy pot with lid",
+      "Mortar and pestle"
+    ],
+    "steps": [
+      {
+        "text": "Wash the smoked pork in hot water, rubbing off any soot, and cut it into chunky pieces.",
+        "timerSec": 0,
+        "uses": [
+          "Smoked pork · 500 g"
+        ]
+      },
+      {
+        "text": "Put the pork in a heavy pot with the water, salt and whole dried red chillies. Bring to a boil, cover and simmer until the pork is half tender, about 25 minutes.",
+        "timerSec": 1500,
+        "uses": [
+          "Water · 3 cups",
+          "Salt · to taste",
+          "Dried red chillies · 6"
+        ]
+      },
+      {
+        "text": "Lift out the softened chillies and pound them with the ginger and garlic to a coarse paste.",
+        "timerSec": 0,
+        "uses": [
+          "Ginger · 1½ inch",
+          "Garlic · 8 cloves"
+        ]
+      },
+      {
+        "text": "Stir the paste, tomatoes and fermented bamboo shoot into the pot. Simmer uncovered until the gravy is reduced, thick and glossy with fat floating on top, 25 to 30 minutes.",
+        "timerSec": 1650,
+        "uses": [
+          "Tomatoes · 2",
+          "Fermented bamboo shoot · 4 tbsp"
+        ]
+      },
+      {
+        "text": "Check that the pork is soft enough to cut with a spoon and cooked right through, adjust the salt and serve with steamed rice and boiled greens.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "No oil is needed; the pork fat melts into the gravy.",
+      "Fermented bamboo shoot is strongly sour, so add 2 tbsp first and taste before adding the rest.",
+      "A fresh king chilli (raja mircha) is the Naga choice of heat; use just a small piece if you have one."
+    ],
+    "nutrition": {
+      "kcal": 480,
+      "protein": 24,
+      "carbs": 6,
+      "fat": 40
+    },
+    "photoQuery": "Naga smoked pork bamboo shoot",
+    "sources": []
+  },
+  {
+    "slug": "galho",
+    "name": "Galho",
+    "altNames": [
+      "Galho Rice",
+      "Zawo",
+      "Naga Khichdi",
+      "Naga Rice Porridge"
+    ],
+    "region": "North-East",
+    "state": "Nagaland",
+    "cuisine": "Naga",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "everyday",
+      "pork",
+      "rice",
+      "one-pot",
+      "fermented"
+    ],
+    "diet": "nonveg",
+    "description": "A soupy rice dish of the Angami Nagas of Nagaland, in which rice is boiled soft with smoked pork, leafy greens and axone, the fermented soybean. It is the Naga answer to khichdi.",
+    "prepMin": 15,
+    "cookMin": 45,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "qty": 1,
+        "unit": "cup",
+        "note": "short-grain or sticky"
+      },
+      {
+        "name": "Smoked pork",
+        "qty": 250,
+        "unit": "g"
+      },
+      {
+        "name": "Water",
+        "qty": 6,
+        "unit": "cups"
+      },
+      {
+        "name": "Axone",
+        "qty": 1,
+        "unit": "tbsp",
+        "note": "fermented soybean"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 3,
+        "unit": "",
+        "note": "crushed"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "crushed"
+      },
+      {
+        "name": "Garlic",
+        "qty": 4,
+        "unit": "cloves",
+        "note": "crushed"
+      },
+      {
+        "name": "Mustard greens",
+        "qty": 2,
+        "unit": "cups",
+        "note": "chopped; or spinach"
+      }
+    ],
+    "equipment": [
+      "Deep heavy pot",
+      "Wooden ladle"
+    ],
+    "steps": [
+      {
+        "text": "Wash the rice and drain it. Wash the smoked pork in hot water and cut it into small pieces.",
+        "timerSec": 0,
+        "uses": [
+          "Rice · 1 cup",
+          "Smoked pork · 250 g"
+        ]
+      },
+      {
+        "text": "Bring the water to a boil in a deep pot. Add the pork, axone and crushed green chillies and boil for 10 minutes until the broth smells smoky.",
+        "timerSec": 600,
+        "uses": [
+          "Water · 6 cups",
+          "Axone · 1 tbsp",
+          "Green chillies · 3"
+        ]
+      },
+      {
+        "text": "Add the rice and salt. Cook on medium-low heat, stirring now and then so it does not stick, until the grains break down and the pot is thick and soupy, about 25 minutes.",
+        "timerSec": 1500,
+        "uses": [
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Add the ginger, garlic and greens and cook for 5 minutes more, until the greens are wilted and the pork is soft and cooked through.",
+        "timerSec": 300,
+        "uses": [
+          "Ginger · 1 inch",
+          "Garlic · 4 cloves",
+          "Mustard greens · 2 cups"
+        ]
+      },
+      {
+        "text": "Galho should pour like a thick soup; stir in a little hot water if it has turned stiff. Serve hot with a chilli chutney.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Axone has a powerful smell that mellows as it boils; start with less if you are new to it.",
+      "For a vegetarian galho, leave out the pork and add more greens and a few beans.",
+      "It thickens quickly as it stands, so serve it straight from the pot."
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": 15,
+      "carbs": 42,
+      "fat": 16
+    },
+    "photoQuery": "Galho",
+    "sources": []
+  },
+  {
+    "slug": "bai",
+    "name": "Bai",
+    "altNames": [
+      "Mizo Bai",
+      "Bai Stew",
+      "Mizo Vegetable Stew"
+    ],
+    "region": "North-East",
+    "state": "Mizoram",
+    "cuisine": "Mizo",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "everyday",
+      "healthy",
+      "pork",
+      "fermented",
+      "one-pot"
+    ],
+    "diet": "nonveg",
+    "description": "The everyday boiled stew of Mizoram: seasonal vegetables and greens simmered in water with chillies, a pinch of alkali, and the fermented seasonings sa-um and bekang. It is light, soupy and cooked without oil.",
+    "prepMin": 15,
+    "cookMin": 20,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Pumpkin",
+        "qty": 200,
+        "unit": "g",
+        "note": "peeled, cubed"
+      },
+      {
+        "name": "French beans",
+        "qty": 100,
+        "unit": "g",
+        "note": "cut into short lengths"
+      },
+      {
+        "name": "Brinjal",
+        "qty": 1,
+        "unit": "",
+        "note": "small, cubed"
+      },
+      {
+        "name": "Spinach",
+        "qty": 1,
+        "unit": "bunch",
+        "note": "or pumpkin or mustard leaves, roughly chopped"
+      },
+      {
+        "name": "Water",
+        "qty": 4,
+        "unit": "cups"
+      },
+      {
+        "name": "Sa-um (fermented pork fat)",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Bekang",
+        "qty": 1,
+        "unit": "tbsp",
+        "note": "fermented soybean"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 4,
+        "unit": "",
+        "note": "slit"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Baking soda",
+        "qty": 1,
+        "unit": "pinch",
+        "note": "in place of chingal, ash water"
+      }
+    ],
+    "equipment": [
+      "Deep pot"
+    ],
+    "steps": [
+      {
+        "text": "Wash and cut all the vegetables, keeping the firm vegetables and the leafy greens in separate piles.",
+        "timerSec": 0,
+        "uses": [
+          "Pumpkin · 200 g",
+          "French beans · 100 g",
+          "Brinjal · 1",
+          "Spinach · 1 bunch"
+        ]
+      },
+      {
+        "text": "Bring the water to a boil. Add the sa-um, bekang, green chillies and salt and boil for 3 to 4 minutes until the fat melts and the broth smells sharp and savoury.",
+        "timerSec": 240,
+        "uses": [
+          "Water · 4 cups",
+          "Sa-um (fermented pork fat) · 1 tbsp",
+          "Bekang · 1 tbsp",
+          "Green chillies · 4",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Add the pumpkin, beans and brinjal and cook until just tender, 8 to 10 minutes.",
+        "timerSec": 540,
+        "uses": []
+      },
+      {
+        "text": "Add the baking soda and the greens and simmer uncovered for 4 to 5 minutes, until the leaves are soft but still green.",
+        "timerSec": 300,
+        "uses": [
+          "Baking soda · 1 pinch"
+        ]
+      },
+      {
+        "text": "Taste for salt and serve hot and soupy with plain rice.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "For a vegetarian bai, leave out the sa-um and use only bekang.",
+      "The pinch of soda stands in for chingal, the filtered ash water that Mizo cooks use to soften greens and keep them green.",
+      "Bamboo shoot, cowpea leaves, okra and a handful of rice are all common additions."
+    ],
+    "nutrition": {
+      "kcal": 90,
+      "protein": 4,
+      "carbs": 10,
+      "fat": 4
+    },
+    "photoQuery": "Mizo bai",
+    "sources": []
+  },
+  {
+    "slug": "sawhchiar",
+    "name": "Sawhchiar",
+    "altNames": [
+      "Sawchiar",
+      "Sawhchiar Rice",
+      "Arsa Sawhchiar",
+      "Mizo Rice Porridge"
+    ],
+    "region": "North-East",
+    "state": "Mizoram",
+    "cuisine": "Mizo",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "everyday",
+      "chicken",
+      "rice",
+      "one-pot"
+    ],
+    "diet": "nonveg",
+    "description": "A Mizo dish of rice and meat cooked together into a thick, savoury porridge. This chicken version is a household comfort meal in Mizoram and is also cooked in big pots for community gatherings.",
+    "prepMin": 10,
+    "cookMin": 55,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Chicken",
+        "qty": 400,
+        "unit": "g",
+        "note": "on the bone, small pieces"
+      },
+      {
+        "name": "Water",
+        "qty": 7,
+        "unit": "cups"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1.5,
+        "unit": "inch",
+        "note": "crushed"
+      },
+      {
+        "name": "Garlic",
+        "qty": 4,
+        "unit": "cloves",
+        "note": "crushed"
+      },
+      {
+        "name": "Bay leaves",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Black pepper",
+        "qty": 0.5,
+        "unit": "tsp",
+        "note": "crushed"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "chopped"
+      }
+    ],
+    "equipment": [
+      "Deep heavy pot",
+      "Wooden ladle"
+    ],
+    "steps": [
+      {
+        "text": "Wash the rice and drain it. Rinse the chicken pieces.",
+        "timerSec": 0,
+        "uses": [
+          "Rice · 1 cup",
+          "Chicken · 400 g"
+        ]
+      },
+      {
+        "text": "Bring the water to a boil with the chicken, ginger, garlic, bay leaves and salt. Skim off the grey foam and simmer for 15 minutes.",
+        "timerSec": 900,
+        "uses": [
+          "Water · 7 cups",
+          "Ginger · 1½ inch",
+          "Garlic · 4 cloves",
+          "Bay leaves · 2",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Add the rice and cook on low heat, stirring often, until the grains burst and the porridge is thick and creamy, 30 to 35 minutes.",
+        "timerSec": 1920,
+        "uses": []
+      },
+      {
+        "text": "Check the chicken: the meat should fall off the bone with no pink at the bone and clear juices. Stir in the pepper and loosen with hot water if it is too thick.",
+        "timerSec": 0,
+        "uses": [
+          "Black pepper · ½ tsp"
+        ]
+      },
+      {
+        "text": "Ladle into bowls, scatter the coriander on top and serve hot.",
+        "timerSec": 0,
+        "uses": [
+          "Coriander leaves · 2 tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "Stir right down to the bottom of the pot in the last 15 minutes; the starch catches easily.",
+      "Pork or smoked meat is used in the same way in place of chicken.",
+      "Serve with a fiery chilli chutney on the side."
+    ],
+    "nutrition": {
+      "kcal": 350,
+      "protein": 22,
+      "carbs": 40,
+      "fat": 10
+    },
+    "photoQuery": "Sawhchiar",
+    "sources": []
+  },
+  {
+    "slug": "chakhwi",
+    "name": "Chakhwi",
+    "altNames": [
+      "Chakhui",
+      "Chikhvi",
+      "Tripuri Bamboo Shoot Curry"
+    ],
+    "region": "North-East",
+    "state": "Tripura",
+    "cuisine": "Tripuri",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pork"
+    ],
+    "diet": "nonveg",
+    "description": "A Tripuri curry from Tripura of bamboo shoot, jackfruit seeds and green papaya cooked with pork in alkaline water, with no oil, and thickened lightly with rice flour. Baking soda replaces the traditional ash water.",
+    "prepMin": 30,
+    "cookMin": 55,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Bamboo shoot",
+        "qty": 250,
+        "unit": "g",
+        "note": "fresh and tender, thinly sliced"
+      },
+      {
+        "name": "Jackfruit seeds",
+        "qty": 15,
+        "unit": "",
+        "note": "outer skin peeled, halved"
+      },
+      {
+        "name": "Water",
+        "qty": 4,
+        "unit": "cups"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Baking soda",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Pork",
+        "qty": 400,
+        "unit": "g",
+        "note": "with some fat, cut into small pieces"
+      },
+      {
+        "name": "Raw papaya",
+        "qty": 200,
+        "unit": "g",
+        "note": "peeled, cubed"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 6,
+        "unit": "",
+        "note": "ground to a paste"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "crushed"
+      },
+      {
+        "name": "Rice flour",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Lime leaves",
+        "qty": 3,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Deep heavy pot with lid",
+      "Saucepan"
+    ],
+    "steps": [
+      {
+        "text": "Boil the bamboo shoot slices in plenty of plain water for 10 minutes and drain, to remove their bitterness. Peel and halve the jackfruit seeds.",
+        "timerSec": 600,
+        "uses": [
+          "Bamboo shoot · 250 g",
+          "Jackfruit seeds · 15"
+        ]
+      },
+      {
+        "text": "Bring the 4 cups of water to a boil in a deep pot with the salt and baking soda. Add the pork and jackfruit seeds, cover and cook for 25 minutes until the pork is nearly tender.",
+        "timerSec": 1500,
+        "uses": [
+          "Water · 4 cups",
+          "Salt · to taste",
+          "Baking soda · ½ tsp",
+          "Pork · 400 g"
+        ]
+      },
+      {
+        "text": "Add the bamboo shoot, papaya, chilli paste and ginger. Simmer until the papaya is soft and a jackfruit seed crushes easily between your fingers, about 15 minutes.",
+        "timerSec": 900,
+        "uses": [
+          "Raw papaya · 200 g",
+          "Green chillies · 6",
+          "Ginger · 1 inch"
+        ]
+      },
+      {
+        "text": "Stir the rice flour with 4 tbsp of water until smooth and pour it into the pot, stirring. Cook for 5 minutes until the gravy turns cloudy, thickens slightly and loses its raw flour taste.",
+        "timerSec": 300,
+        "uses": [
+          "Rice flour · 2 tbsp"
+        ]
+      },
+      {
+        "text": "Tear in the lime leaves. Check that the pork is soft and cooked through with no pink inside, rest for 5 minutes and serve with rice.",
+        "timerSec": 300,
+        "uses": [
+          "Lime leaves · 3"
+        ]
+      }
+    ],
+    "tips": [
+      "Leave out the pork for the equally traditional vegetable chakhwi; the cooking order stays the same.",
+      "Tinned or brined bamboo shoot only needs rinsing, not the first boiling.",
+      "Measure the soda; more than this gives a soapy taste."
+    ],
+    "nutrition": {
+      "kcal": 420,
+      "protein": 20,
+      "carbs": 28,
+      "fat": 25
+    },
+    "photoQuery": "Chakhwi Tripura",
+    "sources": []
+  },
+  {
+    "slug": "wahan-mosdeng",
+    "name": "Wahan Mosdeng",
+    "altNames": [
+      "Wahan Mosodeng",
+      "Wahan Mosdeng Pork Salad",
+      "Tripuri Pork Salad",
+      "Pork Bharta"
+    ],
+    "region": "North-East",
+    "state": "Tripura",
+    "cuisine": "Tripuri",
+    "courses": [
+      "lunch",
+      "dinner",
+      "side"
+    ],
+    "tags": [
+      "pork"
+    ],
+    "diet": "nonveg",
+    "description": "A Tripuri pork dish from Tripura: boiled pork chopped small and rubbed with a paste of flame-roasted green chillies, then mixed with raw onion and coriander. It uses no oil and no powdered spices.",
+    "prepMin": 15,
+    "cookMin": 45,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Pork",
+        "qty": 500,
+        "unit": "g",
+        "note": "with a little fat, in large chunks"
+      },
+      {
+        "name": "Water",
+        "qty": 3,
+        "unit": "cups"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "sliced"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Green chillies",
+        "qty": 8,
+        "unit": ""
+      },
+      {
+        "name": "Onion",
+        "qty": 1,
+        "unit": "",
+        "note": "large, thinly sliced"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 0.5,
+        "unit": "cup",
+        "note": "chopped"
+      },
+      {
+        "name": "Lemon juice",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "equipment": [
+      "Pot with lid",
+      "Mortar and pestle",
+      "Mixing bowl"
+    ],
+    "steps": [
+      {
+        "text": "Boil the pork in the water with the ginger and salt, covered, until completely tender, 35 to 40 minutes. Cut the thickest piece open: it must show no pink.",
+        "timerSec": 2400,
+        "uses": [
+          "Pork · 500 g",
+          "Water · 3 cups",
+          "Ginger · 1 inch",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Drain the pork well and let it cool a little, then cut it into small bite-sized pieces.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Roast the green chillies over an open flame or on a dry tawa until the skins blister and blacken in patches. Pound them with a pinch of salt to a coarse paste.",
+        "timerSec": 180,
+        "uses": [
+          "Green chillies · 8",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Put the warm pork in a bowl with the chilli paste, onion, coriander and lemon juice. Rub everything together with your fingers so the meat takes up the chilli, and taste for salt.",
+        "timerSec": 0,
+        "uses": [
+          "Onion · 1",
+          "Coriander leaves · ½ cup",
+          "Lemon juice · 1 tbsp"
+        ]
+      },
+      {
+        "text": "Serve warm or at room temperature with plain rice.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Drain the pork thoroughly; this is a dry dish, not a curry.",
+      "Keep the stock for a soup or for cooking rice.",
+      "Take the seeds out of half the roasted chillies for a milder version."
+    ],
+    "nutrition": {
+      "kcal": 330,
+      "protein": 27,
+      "carbs": 4,
+      "fat": 23
+    },
+    "photoQuery": "Wahan mosdeng",
+    "sources": []
+  },
+  {
+    "slug": "zan",
+    "name": "Zan",
+    "altNames": [
+      "Zan Porridge",
+      "Monpa Zan",
+      "Finger Millet Zan",
+      "Millet Porridge"
+    ],
+    "region": "North-East",
+    "state": "Arunachal Pradesh",
+    "cuisine": "Monpa",
+    "courses": [
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "everyday",
+      "healthy",
+      "millet",
+      "vegan"
+    ],
+    "diet": "veg",
+    "description": "The staple of the Monpa people of Arunachal Pradesh: finger millet flour cooked in boiling salted water and beaten into a thick, smooth porridge. It is eaten hot with boiled greens, vegetables or meat.",
+    "prepMin": 10,
+    "cookMin": 25,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Finger millet flour",
+        "qty": 1.5,
+        "unit": "cups",
+        "note": "ragi flour"
+      },
+      {
+        "name": "Water",
+        "qty": 4,
+        "unit": "cups"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "crushed"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 2,
+        "unit": "",
+        "note": "slit"
+      },
+      {
+        "name": "Spinach",
+        "qty": 1,
+        "unit": "bunch",
+        "note": "or mustard greens, roughly chopped"
+      }
+    ],
+    "equipment": [
+      "Heavy deep pot with lid",
+      "Wooden spatula",
+      "Saucepan"
+    ],
+    "steps": [
+      {
+        "text": "Bring 3 cups of the water to a boil in a heavy deep pot with a little salt.",
+        "timerSec": 0,
+        "uses": [
+          "Water · 3 cups",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Lower the heat and tip the millet flour onto the water in a heap without stirring. Cover and cook for 5 minutes so the flour steams.",
+        "timerSec": 300,
+        "uses": [
+          "Finger millet flour · 1½ cups"
+        ]
+      },
+      {
+        "text": "Stir hard with a wooden spatula, pressing any lumps against the side of the pot, until the flour and water come together into a smooth, thick, glossy mass that leaves the sides of the pot, 5 to 7 minutes.",
+        "timerSec": 360,
+        "uses": []
+      },
+      {
+        "text": "Cover and leave on the lowest heat for 3 to 4 minutes to cook through. It should have no raw flour taste.",
+        "timerSec": 240,
+        "uses": []
+      },
+      {
+        "text": "Meanwhile boil the remaining 1 cup of water with the ginger, green chillies and salt. Add the greens and cook until wilted and tender, about 5 minutes.",
+        "timerSec": 300,
+        "uses": [
+          "Water · 1 cup",
+          "Ginger · 1 inch",
+          "Green chillies · 2",
+          "Spinach · 1 bunch",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Scoop the zan into bowls with a wet ladle and serve hot with the greens and their broth.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Use a heavy pot and steady stirring; millet flour lumps and catches quickly.",
+      "Monpa homes often serve zan with a stew of vegetables or meat seasoned with fermented cheese or fermented soybean.",
+      "Wet the ladle each time you scoop so the porridge slides off cleanly."
+    ],
+    "nutrition": {
+      "kcal": 170,
+      "protein": 5,
+      "carbs": 36,
+      "fat": 1
+    },
+    "photoQuery": "Zan Arunachal Pradesh",
+    "sources": []
+  },
+  {
+    "slug": "momos",
+    "name": "Momos",
+    "altNames": [
+      "Momo",
+      "Chicken Momos",
+      "Steamed Momos",
+      "Sikkim Momo",
+      "Dumplings"
+    ],
+    "region": "North-East",
+    "state": "Sikkim",
+    "cuisine": "Sikkimese",
+    "courses": [
+      "snack",
+      "starter",
+      "dinner"
+    ],
+    "tags": [
+      "street-food",
+      "chicken",
+      "steamed"
+    ],
+    "diet": "nonveg",
+    "description": "Sikkim's favourite steamed dumplings: thin flour wrappers pleated around a juicy filling of minced chicken, onion and ginger, served hot with a fiery tomato and red chilli chutney.",
+    "prepMin": 60,
+    "cookMin": 25,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Maida",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "Water",
+        "qty": 0.75,
+        "unit": "cup",
+        "note": "for the dough, added gradually"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Chicken mince",
+        "qty": 300,
+        "unit": "g"
+      },
+      {
+        "name": "Onion",
+        "qty": 1,
+        "unit": "",
+        "note": "large, very finely chopped"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "grated"
+      },
+      {
+        "name": "Garlic",
+        "qty": 6,
+        "unit": "cloves"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "finely chopped"
+      },
+      {
+        "name": "Black pepper",
+        "qty": 0.5,
+        "unit": "tsp",
+        "note": "ground"
+      },
+      {
+        "name": "Oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Tomatoes",
+        "qty": 3,
+        "unit": ""
+      },
+      {
+        "name": "Dried red chillies",
+        "qty": 4,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Steamer",
+      "Rolling pin",
+      "Round cutter or bowl",
+      "Mixer"
+    ],
+    "steps": [
+      {
+        "text": "Knead the maida with a pinch of salt and enough of the water to make a smooth, firm dough. Cover with a damp cloth and rest for 30 minutes.",
+        "timerSec": 1800,
+        "uses": [
+          "Maida · 2 cups",
+          "Water · ¾ cup",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Mince 4 of the garlic cloves and mix them with the chicken mince, onion, ginger, coriander, pepper, 1 tbsp of the oil and salt.",
+        "timerSec": 0,
+        "uses": [
+          "Chicken mince · 300 g",
+          "Onion · 1",
+          "Ginger · 1 inch",
+          "Garlic · 4 cloves",
+          "Coriander leaves · 2 tbsp",
+          "Black pepper · ½ tsp",
+          "Oil · 1 tbsp",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "For the chutney, boil the tomatoes and dried red chillies in a little water for 8 minutes until the tomato skins split. Cool, peel the tomatoes and grind with the remaining garlic and salt until smooth.",
+        "timerSec": 480,
+        "uses": [
+          "Tomatoes · 3",
+          "Dried red chillies · 4",
+          "Garlic · 2 cloves",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Roll the dough out thin and cut rounds about 3 inches across, keeping them covered. Put a heaped teaspoon of filling in the centre of each, then pleat and pinch the edges firmly shut into a half-moon or a round pouch.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Grease the steamer plate with the remaining oil and set the momos on it without touching. Steam over boiling water for 10 to 12 minutes, until the wrappers look shiny and slightly translucent and are no longer sticky to touch.",
+        "timerSec": 720,
+        "uses": [
+          "Oil · 1 tbsp"
+        ]
+      },
+      {
+        "text": "Break one momo open to check: the filling must be firm and white right through with no pink and clear juices. Serve at once with the chutney.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Roll the edges of each round thinner than the centre so the pleats do not turn doughy.",
+      "A spoonful of the oil in the filling keeps lean chicken mince juicy.",
+      "For vegetable momos, use finely chopped cabbage, carrot and onion, salted and squeezed dry, and steam for 8 minutes."
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": 22,
+      "carbs": 50,
+      "fat": 10
+    },
+    "photoQuery": "Momo food",
+    "sources": []
+  },
+  {
+    "slug": "gundruk-soup",
+    "name": "Gundruk Soup",
+    "altNames": [
+      "Gundruk ko Jhol",
+      "Gundruk Jhol",
+      "Gundruk ko Soup",
+      "Fermented Greens Soup"
+    ],
+    "region": "North-East",
+    "state": "Sikkim",
+    "cuisine": "Sikkimese",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "everyday",
+      "healthy",
+      "fermented",
+      "vegan"
+    ],
+    "diet": "veg",
+    "description": "A thin, tangy soup of gundruk, the sun-dried fermented mustard and radish greens of the Sikkim and Darjeeling hills, cooked with onion, tomato and garlic in mustard oil and eaten with rice.",
+    "prepMin": 15,
+    "cookMin": 20,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Gundruk",
+        "qty": 40,
+        "unit": "g",
+        "note": "dried fermented greens, about 1 cup"
+      },
+      {
+        "name": "Mustard oil",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Dried red chillies",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Onion",
+        "qty": 1,
+        "unit": "",
+        "note": "chopped"
+      },
+      {
+        "name": "Garlic",
+        "qty": 4,
+        "unit": "cloves",
+        "note": "chopped"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "chopped"
+      },
+      {
+        "name": "Tomato",
+        "qty": 1,
+        "unit": "",
+        "note": "large, chopped"
+      },
+      {
+        "name": "Turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Water",
+        "qty": 3,
+        "unit": "cups"
+      }
+    ],
+    "equipment": [
+      "Kadai or saucepan"
+    ],
+    "steps": [
+      {
+        "text": "Soak the gundruk in warm water for 10 minutes until soft. Squeeze it out and chop it roughly.",
+        "timerSec": 600,
+        "uses": [
+          "Gundruk · 40 g"
+        ]
+      },
+      {
+        "text": "Heat the mustard oil in a kadai until it smokes lightly. Add the dried red chillies, then the onion, and fry until light golden.",
+        "timerSec": 240,
+        "uses": [
+          "Mustard oil · 1 tbsp",
+          "Dried red chillies · 2",
+          "Onion · 1"
+        ]
+      },
+      {
+        "text": "Add the garlic and ginger and fry for half a minute. Add the tomato, turmeric and salt and cook until the tomato breaks down and oil shows at the edges.",
+        "timerSec": 240,
+        "uses": [
+          "Garlic · 4 cloves",
+          "Ginger · 1 inch",
+          "Tomato · 1",
+          "Turmeric · ½ tsp",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Add the gundruk and fry for 2 minutes until its sour smell rises.",
+        "timerSec": 120,
+        "uses": []
+      },
+      {
+        "text": "Pour in the water, bring to a boil and simmer for 10 minutes until the broth is light brown and tangy.",
+        "timerSec": 600,
+        "uses": [
+          "Water · 3 cups"
+        ]
+      },
+      {
+        "text": "Check the salt and serve hot in bowls with plain rice.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Go easy on the salt until the end; gundruk concentrates as the soup simmers.",
+      "A handful of soybeans fried crisp in the oil before the onion is a common addition in hill homes.",
+      "Do not soak the gundruk for too long or its sourness washes away."
+    ],
+    "nutrition": {
+      "kcal": 80,
+      "protein": 3,
+      "carbs": 9,
+      "fat": 4
+    },
+    "photoQuery": "Gundruk",
+    "sources": []
+  },
+  {
+    "slug": "sel-roti",
+    "name": "Sel Roti",
+    "altNames": [
+      "Selroti",
+      "Sel",
+      "Shel Roti",
+      "Nepali Rice Ring Bread"
+    ],
+    "region": "North-East",
+    "state": "Sikkim",
+    "cuisine": "Sikkimese",
+    "courses": [
+      "snack",
+      "breakfast"
+    ],
+    "tags": [
+      "festival",
+      "sweet",
+      "fried",
+      "rice",
+      "bread"
+    ],
+    "diet": "veg",
+    "description": "A crisp, lightly sweet ring of fried rice batter made by the Nepali community of Sikkim for Dasain and Tihar. The outside is reddish-gold and crunchy and the inside soft and chewy.",
+    "prepMin": 560,
+    "cookMin": 30,
+    "servings": 6,
+    "difficulty": "Advanced",
+    "ingredients": [
+      {
+        "name": "Rice",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "Sugar",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Ghee",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Green cardamom",
+        "qty": 4,
+        "unit": "",
+        "note": "seeds powdered"
+      },
+      {
+        "name": "Milk",
+        "qty": 0.5,
+        "unit": "cup",
+        "note": "added gradually, as needed"
+      },
+      {
+        "name": "Oil",
+        "qty": 2,
+        "unit": "cups",
+        "note": "for deep frying"
+      }
+    ],
+    "equipment": [
+      "Mixer",
+      "Wide kadai",
+      "Thin wooden stick or skewer"
+    ],
+    "steps": [
+      {
+        "text": "Wash the rice and soak it for 8 hours or overnight. Drain it well.",
+        "timerSec": 28800,
+        "uses": [
+          "Rice · 2 cups"
+        ]
+      },
+      {
+        "text": "Grind the rice with the sugar, ghee and cardamom, adding the milk a little at a time, to a thick batter that still feels slightly grainy, like fine rava.",
+        "timerSec": 0,
+        "uses": [
+          "Sugar · ½ cup",
+          "Ghee · 2 tbsp",
+          "Green cardamom · 4",
+          "Milk · ½ cup"
+        ]
+      },
+      {
+        "text": "Beat the batter by hand for 3 to 4 minutes. It should fall from the ladle in a thick, unbroken ribbon. Cover and rest for 1 hour.",
+        "timerSec": 3600,
+        "uses": []
+      },
+      {
+        "text": "Heat the oil in a wide kadai on medium heat. Test with a drop of batter: it should sink, then rise slowly with steady bubbles.",
+        "timerSec": 0,
+        "uses": [
+          "Oil · 2 cups"
+        ]
+      },
+      {
+        "text": "Pour the batter from your cupped hand or a small cup in one continuous circle to form a ring in the oil. Fry until the underside is golden, 1 to 2 minutes.",
+        "timerSec": 90,
+        "uses": []
+      },
+      {
+        "text": "Flip the ring with a thin stick and fry the other side until deep reddish-gold and crisp. Lift it out through the hole and drain.",
+        "timerSec": 60,
+        "uses": []
+      },
+      {
+        "text": "Fry the rest the same way. Serve warm or at room temperature with tea or a spicy potato curry.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "If the rings spread and break, the batter is too thin: stir in a spoonful of rice flour. If they come out hard, loosen it with a little milk.",
+      "Keep the oil at medium heat; too hot and the outside browns before the inside cooks.",
+      "Sel roti keeps for several days in an airtight tin."
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": 5,
+      "carbs": 68,
+      "fat": 10
+    },
+    "photoQuery": "Sel roti",
+    "sources": []
+  },
+  {
+    "slug": "phagshapa",
+    "name": "Phagshapa",
+    "altNames": [
+      "Phagshapha",
+      "Fagshapa",
+      "Phaksha Paa",
+      "Sikkimese Pork with Radish"
+    ],
+    "region": "North-East",
+    "state": "Sikkim",
+    "cuisine": "Sikkimese",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "pork"
+    ],
+    "diet": "nonveg",
+    "description": "A Bhutia dish from Sikkim of fatty pork strips stewed with white radish and whole dried red chillies. It is cooked in the pork's own fat with no added oil and hardly any spice.",
+    "prepMin": 15,
+    "cookMin": 60,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Pork belly",
+        "qty": 500,
+        "unit": "g",
+        "note": "with fat, cut into thick strips"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "sliced"
+      },
+      {
+        "name": "Garlic",
+        "qty": 4,
+        "unit": "cloves",
+        "note": "crushed"
+      },
+      {
+        "name": "Dried red chillies",
+        "qty": 8,
+        "unit": "",
+        "note": "halved, seeds shaken out"
+      },
+      {
+        "name": "Water",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      },
+      {
+        "name": "Radish",
+        "qty": 300,
+        "unit": "g",
+        "note": "white mooli, peeled, cut into thick batons"
+      }
+    ],
+    "equipment": [
+      "Heavy kadai with lid"
+    ],
+    "steps": [
+      {
+        "text": "Put the pork strips in a heavy kadai on low heat with no oil. Cook, turning them, until the fat melts out and the pork is lightly golden, about 10 minutes.",
+        "timerSec": 600,
+        "uses": [
+          "Pork belly · 500 g"
+        ]
+      },
+      {
+        "text": "Add the ginger, garlic and dried red chillies and stir in the fat for a minute, until the chillies darken slightly and smell smoky. Do not let them burn.",
+        "timerSec": 60,
+        "uses": [
+          "Ginger · 1 inch",
+          "Garlic · 4 cloves",
+          "Dried red chillies · 8"
+        ]
+      },
+      {
+        "text": "Add the water and salt, cover and simmer until the pork is tender, about 30 minutes.",
+        "timerSec": 1800,
+        "uses": [
+          "Water · 2 cups",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Add the radish, cover and cook until it is soft and translucent and most of the liquid has gone, leaving a little red, oily gravy, 12 to 15 minutes.",
+        "timerSec": 840,
+        "uses": [
+          "Radish · 300 g"
+        ]
+      },
+      {
+        "text": "Check that the pork is cooked right through with no pink inside and serve hot with plain rice.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Traditionally the dish is made with strips of dried pork fat; fresh fatty belly is the usual home substitute.",
+      "Use more or fewer chillies to set the heat; keeping the seeds in makes it much hotter.",
+      "Add the radish only after the pork is tender, or it will cook to a mush."
+    ],
+    "nutrition": {
+      "kcal": 600,
+      "protein": 13,
+      "carbs": 6,
+      "fat": 58
+    },
+    "photoQuery": "Phagshapa",
+    "sources": []
+  }
+]

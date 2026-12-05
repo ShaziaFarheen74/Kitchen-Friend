@@ -1,0 +1,3770 @@
+[
+  {
+    "slug": "rogan-josh",
+    "name": "Rogan Josh",
+    "altNames": [
+      "Roghan Josh",
+      "Rogan Gosht",
+      "Roganjosh",
+      "Kashmiri Mutton Curry"
+    ],
+    "region": "North",
+    "state": "Jammu and Kashmir",
+    "cuisine": "Kashmiri",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mutton",
+      "festival"
+    ],
+    "diet": "nonveg",
+    "description": "Kashmir's best-known mutton curry: meat browned in mustard oil and simmered with curd, Kashmiri chilli, fennel and dry ginger into a thin, deep red gravy. This is the Kashmiri Pandit style, made without onion or garlic.",
+    "prepMin": 15,
+    "cookMin": 85,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Mutton",
+        "qty": 750,
+        "unit": "g",
+        "note": "on the bone, medium pieces"
+      },
+      {
+        "name": "Mustard oil",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Cloves",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "name": "Black cardamom",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Green cardamom",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "name": "Cinnamon",
+        "qty": 1,
+        "unit": "inch"
+      },
+      {
+        "name": "Bay leaves",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Hing",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Kashmiri red chilli powder",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Curd",
+        "qty": 1,
+        "unit": "cup",
+        "note": "whisked smooth, at room temperature"
+      },
+      {
+        "name": "Fennel powder",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "name": "Dry ginger powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Water",
+        "qty": 2,
+        "unit": "cups",
+        "note": "hot"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Heavy pot with lid"
+    ],
+    "steps": [
+      {
+        "text": "Heat the mustard oil in a heavy pot until it just starts to smoke, then lower the heat and let it cool for a minute. Add the cloves, black and green cardamom, cinnamon, bay leaves and hing and let them sizzle until fragrant.",
+        "timerSec": 0,
+        "uses": [
+          "Mustard oil · 4 tbsp",
+          "Cloves · 4",
+          "Black cardamom · 2",
+          "Green cardamom · 4",
+          "Cinnamon · 1 inch",
+          "Bay leaves · 2",
+          "Hing · ¼ tsp"
+        ]
+      },
+      {
+        "text": "Add the mutton and fry on high heat, turning the pieces, until they are well browned all over and the moisture has dried up.",
+        "timerSec": 600,
+        "uses": [
+          "Mutton · 750 g"
+        ]
+      },
+      {
+        "text": "Lower the heat. Stir the chilli powder into 3 tbsp of water, add it to the pot and fry for a minute until the oil turns deep red. Add the whisked curd a spoonful at a time, stirring all the while, until it is absorbed and the oil separates.",
+        "timerSec": 300,
+        "uses": [
+          "Kashmiri red chilli powder · 1½ tbsp",
+          "Curd · 1 cup"
+        ]
+      },
+      {
+        "text": "Add the fennel powder, dry ginger powder, salt and the hot water. Bring to a boil, cover, and simmer on low heat until the mutton is tender and comes away from the bone easily, with no pink left inside.",
+        "timerSec": 3600,
+        "uses": [
+          "Fennel powder · 2 tsp",
+          "Dry ginger powder · 1 tsp",
+          "Water · 2 cups",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Uncover and simmer until the gravy is thin but glossy, with red oil floating on top. Rest for 10 minutes and serve with plain rice.",
+        "timerSec": 300,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "In a pressure cooker the mutton needs about 5 whistles on medium heat; finish it uncovered so the oil rises.",
+      "Add the curd slowly on low heat. Cold curd poured in all at once will split.",
+      "Kashmiri cooks deepen the red with ratan jot (alkanet root) warmed in a little oil; it is optional."
+    ],
+    "nutrition": {
+      "kcal": 460,
+      "protein": 30,
+      "carbs": 6,
+      "fat": 34
+    },
+    "photoQuery": "Rogan josh",
+    "sources": []
+  },
+  {
+    "slug": "kashmiri-dum-aloo",
+    "name": "Kashmiri Dum Aloo",
+    "altNames": [
+      "Dum Olav",
+      "Dum Oluv",
+      "Dum Aloo Kashmiri",
+      "Kashmiri Dam Aloo"
+    ],
+    "region": "North",
+    "state": "Jammu and Kashmir",
+    "cuisine": "Kashmiri",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "festival",
+      "fried"
+    ],
+    "diet": "veg",
+    "description": "Whole baby potatoes, pricked and fried in mustard oil, then slow-cooked on dum in a curd gravy red with Kashmiri chilli and scented with fennel and dry ginger. A Kashmiri Pandit classic with no onion, garlic or tomato.",
+    "prepMin": 15,
+    "cookMin": 55,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Baby potatoes",
+        "qty": 500,
+        "unit": "g",
+        "note": "of even size"
+      },
+      {
+        "name": "Mustard oil",
+        "qty": 1,
+        "unit": "cup",
+        "note": "for deep frying; 3 tbsp of it is kept for the gravy"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Cloves",
+        "qty": 3,
+        "unit": ""
+      },
+      {
+        "name": "Black cardamom",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "Hing",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Kashmiri red chilli powder",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Curd",
+        "qty": 0.75,
+        "unit": "cup",
+        "note": "whisked smooth, at room temperature"
+      },
+      {
+        "name": "Fennel powder",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "name": "Dry ginger powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Water",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Kadai",
+      "Heavy pot with tight lid"
+    ],
+    "steps": [
+      {
+        "text": "Boil the potatoes in salted water until a knife goes in but they still hold their shape. Drain, peel, and prick each one deeply all over with a fork or toothpick.",
+        "timerSec": 900,
+        "uses": [
+          "Baby potatoes · 500 g"
+        ]
+      },
+      {
+        "text": "Heat the mustard oil in a kadai until it smokes, then lower to medium. Fry the potatoes, turning them, until they are deep golden with a firm crust. Lift them out and drain.",
+        "timerSec": 540,
+        "uses": [
+          "Mustard oil · 1 cup"
+        ]
+      },
+      {
+        "text": "Put 3 tbsp of the frying oil in a heavy pot on low heat. Add the cumin, cloves, black cardamom and hing. Stir the chilli powder into 2 tbsp of water and add it, then add the curd a little at a time, stirring until the oil separates.",
+        "timerSec": 240,
+        "uses": [
+          "Cumin seeds · ½ tsp",
+          "Cloves · 3",
+          "Black cardamom · 1",
+          "Hing · ¼ tsp",
+          "Kashmiri red chilli powder · 1 tbsp",
+          "Curd · ¾ cup"
+        ]
+      },
+      {
+        "text": "Add the fennel powder, dry ginger powder, salt and water and bring to a boil. Add the fried potatoes, cover tightly, and cook on the lowest heat until the gravy is thick, clings to the potatoes and red oil shows on top.",
+        "timerSec": 1200,
+        "uses": [
+          "Fennel powder · 2 tsp",
+          "Dry ginger powder · 1 tsp",
+          "Water · 1½ cups",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Switch off the heat and leave the pot covered for 10 minutes so the potatoes soak up the gravy. Serve with plain rice or roti.",
+        "timerSec": 600,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Prick the potatoes right to the centre; this is how the gravy gets inside.",
+      "Fry the potatoes slowly on medium heat. A proper crust keeps them from breaking during dum.",
+      "It tastes better a few hours later, once the potatoes have absorbed the masala."
+    ],
+    "nutrition": {
+      "kcal": 270,
+      "protein": 5,
+      "carbs": 26,
+      "fat": 16
+    },
+    "photoQuery": "Kashmiri dum aloo",
+    "sources": []
+  },
+  {
+    "slug": "kashmiri-yakhni",
+    "name": "Kashmiri Yakhni",
+    "altNames": [
+      "Yakhni",
+      "Mutton Yakhni",
+      "Yakhean",
+      "Kashmiri Mutton Yakhni"
+    ],
+    "region": "North",
+    "state": "Jammu and Kashmir",
+    "cuisine": "Kashmiri",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mutton",
+      "festival"
+    ],
+    "diet": "nonveg",
+    "description": "A mild, pale Kashmiri mutton curry in which tender meat is finished in a smooth curd gravy flavoured with fennel, dry ginger, cardamom and dried mint. It has no turmeric or red chilli and is part of the wazwan feast.",
+    "prepMin": 15,
+    "cookMin": 80,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Mutton",
+        "qty": 750,
+        "unit": "g",
+        "note": "on the bone, medium pieces"
+      },
+      {
+        "name": "Water",
+        "qty": 4,
+        "unit": "cups"
+      },
+      {
+        "name": "Bay leaves",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Black cardamom",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Cloves",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "name": "Cinnamon",
+        "qty": 1,
+        "unit": "inch"
+      },
+      {
+        "name": "Fennel powder",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Dry ginger powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Curd",
+        "qty": 2,
+        "unit": "cups",
+        "note": "fresh, not sour, at room temperature"
+      },
+      {
+        "name": "Ghee",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Shahi jeera",
+        "qty": 0.5,
+        "unit": "tsp",
+        "note": "or cumin seeds"
+      },
+      {
+        "name": "Green cardamom",
+        "qty": 4,
+        "unit": "",
+        "note": "lightly crushed"
+      },
+      {
+        "name": "Hing",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Dried mint",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Heavy pot with lid",
+      "Whisk",
+      "Strainer"
+    ],
+    "steps": [
+      {
+        "text": "Put the mutton in a pot with the water, bay leaves, black cardamom, cloves, cinnamon, fennel powder, dry ginger powder and salt. Bring to a boil, skim off the scum, then cover and simmer until the meat is tender and no longer pink inside.",
+        "timerSec": 3000,
+        "uses": [
+          "Mutton · 750 g",
+          "Water · 4 cups",
+          "Bay leaves · 2",
+          "Black cardamom · 2",
+          "Cloves · 4",
+          "Cinnamon · 1 inch",
+          "Fennel powder · 1 tbsp",
+          "Dry ginger powder · 1 tsp",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Lift out the mutton pieces. Strain the stock and keep about 2 cups of it.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Whisk the curd until completely smooth. Heat the ghee in a clean pot on low heat, add the shahi jeera, green cardamom and hing, then pour in the curd. Stir without stopping on medium heat until it comes to a boil and no longer smells raw.",
+        "timerSec": 540,
+        "uses": [
+          "Curd · 2 cups",
+          "Ghee · 2 tbsp",
+          "Shahi jeera · ½ tsp",
+          "Green cardamom · 4",
+          "Hing · 1 pinch"
+        ]
+      },
+      {
+        "text": "Add the mutton and the strained stock. Simmer uncovered until the gravy is creamy, pale and lightly coats the meat. Check the salt.",
+        "timerSec": 900,
+        "uses": []
+      },
+      {
+        "text": "Crush the dried mint between your palms over the pot, cover, and rest for 5 minutes. Serve hot with plain rice.",
+        "timerSec": 300,
+        "uses": [
+          "Dried mint · 1 tsp"
+        ]
+      }
+    ],
+    "tips": [
+      "Keep stirring the curd until it boils. If you stop early it will split into grains.",
+      "Use fresh, full-fat curd. Sour curd makes the yakhni sharp instead of mellow.",
+      "In a pressure cooker the mutton takes about 5 whistles; use 3 cups of water."
+    ],
+    "nutrition": {
+      "kcal": 430,
+      "protein": 32,
+      "carbs": 7,
+      "fat": 30
+    },
+    "photoQuery": "Yakhni Kashmiri",
+    "sources": []
+  },
+  {
+    "slug": "kahwa",
+    "name": "Kahwa",
+    "altNames": [
+      "Kahwah",
+      "Kehwa",
+      "Qehwa",
+      "Kahva",
+      "Kashmiri Kahwa"
+    ],
+    "region": "North",
+    "state": "Jammu and Kashmir",
+    "cuisine": "Kashmiri",
+    "courses": [
+      "beverage"
+    ],
+    "tags": [
+      "vegan",
+      "quick",
+      "healthy"
+    ],
+    "diet": "veg",
+    "description": "Kashmir's fragrant green tea, simmered with cardamom, cinnamon and saffron, lightly sweetened and poured over slivered almonds. It is served through the day and after heavy meals, especially in winter.",
+    "prepMin": 5,
+    "cookMin": 10,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Water",
+        "qty": 4,
+        "unit": "cups"
+      },
+      {
+        "name": "Green cardamom",
+        "qty": 4,
+        "unit": "",
+        "note": "lightly crushed"
+      },
+      {
+        "name": "Cinnamon",
+        "qty": 1,
+        "unit": "inch"
+      },
+      {
+        "name": "Cloves",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Saffron",
+        "qty": 1,
+        "unit": "pinch",
+        "note": "10 to 12 strands"
+      },
+      {
+        "name": "Sugar",
+        "qty": 4,
+        "unit": "tsp"
+      },
+      {
+        "name": "Kashmiri green tea leaves",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "name": "Almonds",
+        "qty": 8,
+        "unit": "",
+        "note": "blanched and slivered"
+      }
+    ],
+    "equipment": [
+      "Saucepan with lid",
+      "Tea strainer"
+    ],
+    "steps": [
+      {
+        "text": "Bring the water to a boil with the crushed cardamom, cinnamon and cloves. Simmer on low heat until the water smells of the spices and turns pale gold.",
+        "timerSec": 300,
+        "uses": [
+          "Water · 4 cups",
+          "Green cardamom · 4",
+          "Cinnamon · 1 inch",
+          "Cloves · 2"
+        ]
+      },
+      {
+        "text": "Add the saffron and sugar and stir until the sugar dissolves and the colour deepens to a clear amber.",
+        "timerSec": 60,
+        "uses": [
+          "Saffron · 1 pinch",
+          "Sugar · 4 tsp"
+        ]
+      },
+      {
+        "text": "Switch off the heat, add the green tea leaves, cover, and let them steep. Do not leave them longer or boil them, or the kahwa turns bitter.",
+        "timerSec": 120,
+        "uses": [
+          "Kashmiri green tea leaves · 2 tsp"
+        ]
+      },
+      {
+        "text": "Divide the slivered almonds among four cups and strain the hot kahwa over them. Serve at once.",
+        "timerSec": 0,
+        "uses": [
+          "Almonds · 8"
+        ]
+      }
+    ],
+    "tips": [
+      "Any plain, unflavoured green tea works if you cannot find Kashmiri leaves.",
+      "Many families sweeten it with honey instead of sugar, stirred in once the kahwa is in the cup.",
+      "A few dried rose petals added with the tea leaves give a lovely scent."
+    ],
+    "nutrition": {
+      "kcal": 35,
+      "protein": 1,
+      "carbs": 5,
+      "fat": 1
+    },
+    "photoQuery": "Kahwah",
+    "sources": []
+  },
+  {
+    "slug": "haak-saag",
+    "name": "Haak Saag",
+    "altNames": [
+      "Haak",
+      "Haakh",
+      "Hak Saag",
+      "Kashmiri Haak"
+    ],
+    "region": "North",
+    "state": "Jammu and Kashmir",
+    "cuisine": "Kashmiri",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "everyday",
+      "healthy",
+      "vegan",
+      "quick"
+    ],
+    "diet": "veg",
+    "description": "The everyday greens of Kashmir: whole haak (collard) leaves cooked quickly in a thin broth with mustard oil, hing and chillies. It is eaten with plenty of rice and the broth is as important as the greens.",
+    "prepMin": 10,
+    "cookMin": 15,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Haak",
+        "qty": 500,
+        "unit": "g",
+        "note": "collard greens; leaves with tender stems only"
+      },
+      {
+        "name": "Mustard oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Hing",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Dry red chillies",
+        "qty": 3,
+        "unit": ""
+      },
+      {
+        "name": "Green chillies",
+        "qty": 2,
+        "unit": "",
+        "note": "whole"
+      },
+      {
+        "name": "Water",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Deep pot"
+    ],
+    "steps": [
+      {
+        "text": "Wash the haak in several changes of water. Keep the leaves whole with their tender stems and throw away the thick stalks.",
+        "timerSec": 0,
+        "uses": [
+          "Haak · 500 g"
+        ]
+      },
+      {
+        "text": "Heat the mustard oil in a deep pot until it smokes, then lower the heat. Add the hing and dry red chillies and let them sizzle for a few seconds until the chillies darken.",
+        "timerSec": 0,
+        "uses": [
+          "Mustard oil · 3 tbsp",
+          "Hing · ¼ tsp",
+          "Dry red chillies · 3"
+        ]
+      },
+      {
+        "text": "Pour in the water carefully, as it will splutter. Add the salt and green chillies and bring to a rolling boil.",
+        "timerSec": 0,
+        "uses": [
+          "Water · 2 cups",
+          "Green chillies · 2",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Add the leaves and push them under the water with a ladle. Cook uncovered on high heat until the leaves are soft but still bright green.",
+        "timerSec": 660,
+        "uses": []
+      },
+      {
+        "text": "Switch off while there is still plenty of thin, pale green broth. Serve hot, greens and broth together, over plain rice.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Cook it uncovered. A lid turns the greens dull and olive coloured.",
+      "Kohlrabi leaves or tender spring greens can be cooked the same way when haak is not available.",
+      "Do not add turmeric or any powdered spice; the taste should be clean, of mustard oil and greens."
+    ],
+    "nutrition": {
+      "kcal": 130,
+      "protein": 4,
+      "carbs": 7,
+      "fat": 11
+    },
+    "photoQuery": "Haak Kashmiri",
+    "sources": []
+  },
+  {
+    "slug": "modur-pulao",
+    "name": "Modur Pulao",
+    "altNames": [
+      "Modur Pulav",
+      "Modur Polav",
+      "Kashmiri Sweet Pulao",
+      "Kashmiri Meetha Pulao"
+    ],
+    "region": "North",
+    "state": "Jammu and Kashmir",
+    "cuisine": "Kashmiri",
+    "courses": [
+      "dessert",
+      "lunch"
+    ],
+    "tags": [
+      "festival",
+      "sweet",
+      "rice"
+    ],
+    "diet": "veg",
+    "description": "Kashmir's sweet saffron rice, cooked in milk and ghee with cinnamon, cardamom and cloves and loaded with fried nuts, raisins and dried coconut. It is made for festivals and weddings.",
+    "prepMin": 35,
+    "cookMin": 35,
+    "servings": 6,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Basmati rice",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "name": "Milk",
+        "qty": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Saffron",
+        "qty": 1,
+        "unit": "pinch",
+        "note": "a generous one"
+      },
+      {
+        "name": "Ghee",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Almonds",
+        "qty": 12,
+        "unit": "",
+        "note": "halved"
+      },
+      {
+        "name": "Cashews",
+        "qty": 12,
+        "unit": "",
+        "note": "halved"
+      },
+      {
+        "name": "Dried coconut",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "thin slices"
+      },
+      {
+        "name": "Raisins",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Green cardamom",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "name": "Cloves",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "name": "Cinnamon",
+        "qty": 1,
+        "unit": "inch"
+      },
+      {
+        "name": "Bay leaves",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Water",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "name": "Sugar",
+        "qty": 0.75,
+        "unit": "cup"
+      }
+    ],
+    "equipment": [
+      "Heavy pot with tight lid"
+    ],
+    "steps": [
+      {
+        "text": "Wash the rice until the water runs clear, soak it for 30 minutes and drain. Warm 2 tbsp of the milk and soak the saffron in it.",
+        "timerSec": 1800,
+        "uses": [
+          "Basmati rice · 1½ cups",
+          "Milk · 1 cup",
+          "Saffron · 1 pinch"
+        ]
+      },
+      {
+        "text": "Heat the ghee in a heavy pot. Fry the almonds, cashews and coconut slices until light golden, add the raisins and stir until they puff up. Lift everything out and keep aside.",
+        "timerSec": 0,
+        "uses": [
+          "Ghee · 4 tbsp",
+          "Almonds · 12",
+          "Cashews · 12",
+          "Dried coconut · 2 tbsp",
+          "Raisins · 2 tbsp"
+        ]
+      },
+      {
+        "text": "In the same ghee, add the cardamom, cloves, cinnamon and bay leaves. When they smell fragrant, add the drained rice and stir gently until the grains look glossy.",
+        "timerSec": 120,
+        "uses": [
+          "Green cardamom · 4",
+          "Cloves · 4",
+          "Cinnamon · 1 inch",
+          "Bay leaves · 2"
+        ]
+      },
+      {
+        "text": "Add the rest of the milk and the water and bring to a boil. Cover and cook on low heat until the rice is almost done and the liquid is nearly absorbed.",
+        "timerSec": 600,
+        "uses": [
+          "Water · 1½ cups"
+        ]
+      },
+      {
+        "text": "Sprinkle the sugar, the saffron milk and most of the fried nuts over the rice and fold in gently with a fork. The sugar will melt and loosen the rice. Cover tightly and cook on the lowest heat until the syrup is absorbed and the grains are separate and glossy.",
+        "timerSec": 660,
+        "uses": [
+          "Sugar · ¾ cup"
+        ]
+      },
+      {
+        "text": "Rest the pulao, covered, for 5 minutes. Fluff it with a fork and top with the remaining nuts.",
+        "timerSec": 300,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Add the sugar only after the rice is nearly cooked. Sugar added early keeps the grains hard.",
+      "Put a tawa under the pot for the last stage so the sweet rice does not catch at the bottom.",
+      "Reduce the sugar to half a cup if you are serving it alongside a meal rather than as a dessert."
+    ],
+    "nutrition": {
+      "kcal": 470,
+      "protein": 7,
+      "carbs": 75,
+      "fat": 16
+    },
+    "photoQuery": "Kashmiri pulao",
+    "sources": []
+  },
+  {
+    "slug": "galouti-kebab",
+    "name": "Galouti Kebab",
+    "altNames": [
+      "Galawati Kebab",
+      "Galouti Kabab",
+      "Galauti Kebab",
+      "Galawat ke Kebab"
+    ],
+    "region": "North",
+    "state": "Uttar Pradesh",
+    "cuisine": "Awadhi",
+    "courses": [
+      "starter",
+      "snack"
+    ],
+    "tags": [
+      "mutton",
+      "festival"
+    ],
+    "diet": "nonveg",
+    "description": "Lucknow's melt-in-the-mouth kebab: very finely ground mutton tenderised with raw papaya, scented with a delicate spice powder and smoke, and cooked gently in ghee on a tawa.",
+    "prepMin": 150,
+    "cookMin": 20,
+    "servings": 4,
+    "difficulty": "Advanced",
+    "ingredients": [
+      {
+        "name": "Mutton mince",
+        "qty": 500,
+        "unit": "g",
+        "note": "minced twice, very fine"
+      },
+      {
+        "name": "Raw papaya paste",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "ground with the skin"
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Fried onions",
+        "qty": 0.5,
+        "unit": "cup",
+        "note": "golden brown, crushed"
+      },
+      {
+        "name": "Roasted gram flour",
+        "qty": 3,
+        "unit": "tbsp",
+        "note": "powdered roasted chana"
+      },
+      {
+        "name": "Kashmiri red chilli powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Green cardamom",
+        "qty": 6,
+        "unit": ""
+      },
+      {
+        "name": "Cloves",
+        "qty": 6,
+        "unit": "",
+        "note": "4 for the spice powder, 2 for smoking"
+      },
+      {
+        "name": "Black peppercorns",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Cinnamon",
+        "qty": 1,
+        "unit": "inch"
+      },
+      {
+        "name": "Mace",
+        "qty": 1,
+        "unit": "",
+        "note": "one blade"
+      },
+      {
+        "name": "Nutmeg",
+        "qty": 1,
+        "unit": "pinch",
+        "note": "grated"
+      },
+      {
+        "name": "Kewra water",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Ghee",
+        "qty": 5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Charcoal",
+        "qty": 1,
+        "unit": "",
+        "note": "small piece, for smoking"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Spice grinder",
+      "Mixing bowl with lid",
+      "Heavy tawa",
+      "Small steel bowl"
+    ],
+    "steps": [
+      {
+        "text": "Grind the green cardamom, 4 of the cloves, the peppercorns, cinnamon, mace and nutmeg to a fine powder.",
+        "timerSec": 0,
+        "uses": [
+          "Green cardamom · 6",
+          "Cloves · 4",
+          "Black peppercorns · ½ tsp",
+          "Cinnamon · 1 inch",
+          "Mace · 1",
+          "Nutmeg · 1 pinch"
+        ]
+      },
+      {
+        "text": "In a wide bowl, mix the mince with the papaya paste, ginger-garlic paste, crushed fried onions, roasted gram flour, chilli powder, the ground spices, kewra water, salt and 1 tbsp of the ghee. Knead for 5 minutes until it becomes a smooth, sticky paste.",
+        "timerSec": 300,
+        "uses": [
+          "Mutton mince · 500 g",
+          "Raw papaya paste · 2 tbsp",
+          "Ginger-garlic paste · 1 tbsp",
+          "Fried onions · ½ cup",
+          "Roasted gram flour · 3 tbsp",
+          "Kashmiri red chilli powder · 1 tsp",
+          "Kewra water · 1 tsp",
+          "Ghee · 1 tbsp",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Make a well in the mince and set a small steel bowl in it. Heat the charcoal on the flame until red hot, drop it into the bowl with the 2 remaining cloves and 1 tsp of ghee, and cover the big bowl at once to trap the smoke.",
+        "timerSec": 300,
+        "uses": [
+          "Charcoal · 1",
+          "Cloves · 2",
+          "Ghee · 1 tsp"
+        ]
+      },
+      {
+        "text": "Remove the small bowl. Cover the mince and refrigerate it so the papaya can tenderise the meat and the mixture firms up.",
+        "timerSec": 7200,
+        "uses": []
+      },
+      {
+        "text": "Wet your palms and shape the mixture into small flat patties about 5 cm across. They will be very soft, so handle them lightly.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Heat the remaining ghee on a heavy tawa over low to medium heat. Cook the kebabs 3 to 4 minutes on each side, without pressing, until they have a deep brown crust and are cooked through; break one open to check there is no pink in the centre. Serve hot.",
+        "timerSec": 480,
+        "uses": [
+          "Ghee · 3½ tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "Ask the butcher to mince the mutton twice with a little fat, or run it through a mixer until pasty; the fine texture is what makes it melt.",
+      "Turn each kebab only once with a thin flat spatula; they break easily.",
+      "Serve with paratha or roomali roti, onion rings and mint chutney."
+    ],
+    "nutrition": {
+      "kcal": 440,
+      "protein": 24,
+      "carbs": 8,
+      "fat": 35
+    },
+    "photoQuery": "Galouti kebab",
+    "sources": []
+  },
+  {
+    "slug": "lucknowi-chicken-biryani",
+    "name": "Lucknowi Chicken Biryani",
+    "altNames": [
+      "Awadhi Chicken Biryani",
+      "Lucknowi Biriyani",
+      "Lakhnavi Biryani",
+      "Lucknow Chicken Briyani"
+    ],
+    "region": "North",
+    "state": "Uttar Pradesh",
+    "cuisine": "Awadhi",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "chicken",
+      "rice",
+      "festival"
+    ],
+    "diet": "nonveg",
+    "description": "The mild, fragrant biryani of Lucknow, made the pakki way: chicken is cooked first in a light curd and fried-onion gravy, then layered with part-cooked basmati, saffron and kewra and finished on dum.",
+    "prepMin": 40,
+    "cookMin": 75,
+    "servings": 6,
+    "difficulty": "Advanced",
+    "ingredients": [
+      {
+        "name": "Chicken",
+        "qty": 750,
+        "unit": "g",
+        "note": "on the bone, medium pieces"
+      },
+      {
+        "name": "Basmati rice",
+        "qty": 2,
+        "unit": "cups",
+        "note": "aged, long grain"
+      },
+      {
+        "name": "Milk",
+        "qty": 0.25,
+        "unit": "cup",
+        "note": "warm"
+      },
+      {
+        "name": "Saffron",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Oil",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Onions",
+        "qty": 3,
+        "unit": "",
+        "note": "thinly sliced"
+      },
+      {
+        "name": "Ghee",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Shahi jeera",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Bay leaves",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Green cardamom",
+        "qty": 6,
+        "unit": ""
+      },
+      {
+        "name": "Cloves",
+        "qty": 6,
+        "unit": ""
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Curd",
+        "qty": 0.75,
+        "unit": "cup",
+        "note": "whisked"
+      },
+      {
+        "name": "Red chilli powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Mace",
+        "qty": 1,
+        "unit": "",
+        "note": "one blade, crushed"
+      },
+      {
+        "name": "Nutmeg",
+        "qty": 1,
+        "unit": "pinch",
+        "note": "grated"
+      },
+      {
+        "name": "Water",
+        "qty": 2,
+        "unit": "L",
+        "note": "for boiling the rice"
+      },
+      {
+        "name": "Cinnamon",
+        "qty": 1,
+        "unit": "inch"
+      },
+      {
+        "name": "Black cardamom",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "Kewra water",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Heavy pot with tight lid",
+      "Large pot for rice",
+      "Colander",
+      "Tawa"
+    ],
+    "steps": [
+      {
+        "text": "Wash the rice until the water runs clear and soak it for 30 minutes. Soak the saffron in the warm milk.",
+        "timerSec": 1800,
+        "uses": [
+          "Basmati rice · 2 cups",
+          "Milk · ¼ cup",
+          "Saffron · 1 pinch"
+        ]
+      },
+      {
+        "text": "Heat the oil in a heavy pot and fry the sliced onions on medium heat, stirring often, until evenly golden brown and crisp. Lift out half of them and keep aside.",
+        "timerSec": 780,
+        "uses": [
+          "Oil · 4 tbsp",
+          "Onions · 3"
+        ]
+      },
+      {
+        "text": "Add 2 tbsp of the ghee to the onions left in the pot, with the shahi jeera, bay leaves and half the green cardamom and cloves. Add the ginger-garlic paste and fry until the raw smell goes, then add the chicken and fry on high heat until it turns white and lightly browned.",
+        "timerSec": 360,
+        "uses": [
+          "Ghee · 2 tbsp",
+          "Shahi jeera · 1 tsp",
+          "Bay leaves · 2",
+          "Green cardamom · 3",
+          "Cloves · 3",
+          "Ginger-garlic paste · 1½ tbsp",
+          "Chicken · 750 g"
+        ]
+      },
+      {
+        "text": "Lower the heat and stir in the curd, chilli powder, mace, nutmeg and salt. Cover and cook on low heat until the chicken is just cooked and the gravy is thick, with ghee showing on the surface.",
+        "timerSec": 1200,
+        "uses": [
+          "Curd · ¾ cup",
+          "Red chilli powder · 1 tsp",
+          "Mace · 1",
+          "Nutmeg · 1 pinch",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Boil the water with the remaining cardamom and cloves, the cinnamon, black cardamom and enough salt to make it taste like a well-seasoned soup. Add the drained rice and boil until three-quarters cooked: a grain pressed between the fingers should break into 2 or 3 pieces. Drain at once.",
+        "timerSec": 360,
+        "uses": [
+          "Water · 2 L",
+          "Green cardamom · 3",
+          "Cloves · 3",
+          "Cinnamon · 1 inch",
+          "Black cardamom · 1"
+        ]
+      },
+      {
+        "text": "Spread the hot rice over the chicken. Scatter the reserved fried onions on top and sprinkle with the saffron milk, kewra water and the remaining ghee. Seal the pot with a tight lid, set it on a tawa over the lowest heat and cook on dum until steam rushes out when the lid is lifted.",
+        "timerSec": 1200,
+        "uses": [
+          "Kewra water · 1 tsp",
+          "Ghee · 1 tbsp"
+        ]
+      },
+      {
+        "text": "Rest the pot, still covered, for 10 minutes. Open it and check a thick piece of chicken: there should be no pink at the bone and the juices should run clear. Serve by lifting gently from the side so the grains stay whole.",
+        "timerSec": 600,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Keep the chicken gravy fairly thick before layering, or the bottom of the rice turns soggy.",
+      "Lucknowi biryani is meant to be subtle; do not be tempted to add more chilli or garam masala.",
+      "Serve with a plain raita or burani (garlic curd) and sliced onions."
+    ],
+    "nutrition": {
+      "kcal": 580,
+      "protein": 30,
+      "carbs": 58,
+      "fat": 24
+    },
+    "photoQuery": "Lucknowi biryani",
+    "sources": []
+  },
+  {
+    "slug": "tehri",
+    "name": "Tehri",
+    "altNames": [
+      "Tahri",
+      "Tahiri",
+      "Tehari",
+      "Tahari",
+      "Veg Tehri"
+    ],
+    "region": "North",
+    "state": "Uttar Pradesh",
+    "cuisine": "Uttar Pradesh",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "everyday",
+      "one-pot",
+      "rice",
+      "vegan"
+    ],
+    "diet": "veg",
+    "description": "The yellow vegetable rice of Uttar Pradesh homes: basmati cooked in one pot with potatoes, cauliflower and peas, turmeric, whole spices and mustard oil. A winter lunch favourite.",
+    "prepMin": 25,
+    "cookMin": 30,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Basmati rice",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "name": "Mustard oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Bay leaves",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Cloves",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "name": "Black cardamom",
+        "qty": 1,
+        "unit": ""
+      },
+      {
+        "name": "Cinnamon",
+        "qty": 1,
+        "unit": "inch"
+      },
+      {
+        "name": "Onion",
+        "qty": 1,
+        "unit": "",
+        "note": "large, thinly sliced"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "grated"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 2,
+        "unit": "",
+        "note": "slit"
+      },
+      {
+        "name": "Potatoes",
+        "qty": 2,
+        "unit": "",
+        "note": "peeled and cubed"
+      },
+      {
+        "name": "Cauliflower",
+        "qty": 1,
+        "unit": "cup",
+        "note": "small florets"
+      },
+      {
+        "name": "Green peas",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Turmeric",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Red chilli powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Coriander powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Water",
+        "qty": 3,
+        "unit": "cups"
+      },
+      {
+        "name": "Garam masala",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "chopped"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Heavy pot with tight lid"
+    ],
+    "steps": [
+      {
+        "text": "Wash the rice until the water runs clear, soak it for 20 minutes and drain.",
+        "timerSec": 1200,
+        "uses": [
+          "Basmati rice · 1½ cups"
+        ]
+      },
+      {
+        "text": "Heat the mustard oil in a heavy pot until it smokes, then lower the heat. Add the cumin, bay leaves, cloves, black cardamom and cinnamon and let them crackle.",
+        "timerSec": 0,
+        "uses": [
+          "Mustard oil · 3 tbsp",
+          "Cumin seeds · 1 tsp",
+          "Bay leaves · 2",
+          "Cloves · 4",
+          "Black cardamom · 1",
+          "Cinnamon · 1 inch"
+        ]
+      },
+      {
+        "text": "Add the onion, ginger and green chillies and fry until the onion is golden.",
+        "timerSec": 300,
+        "uses": [
+          "Onion · 1",
+          "Ginger · 1 inch",
+          "Green chillies · 2"
+        ]
+      },
+      {
+        "text": "Add the potatoes and cauliflower and fry until their edges are light golden. Add the peas, turmeric, chilli powder, coriander powder and salt and stir for a minute until the spices smell roasted.",
+        "timerSec": 300,
+        "uses": [
+          "Potatoes · 2",
+          "Cauliflower · 1 cup",
+          "Green peas · ½ cup",
+          "Turmeric · 1 tsp",
+          "Red chilli powder · ½ tsp",
+          "Coriander powder · 1 tsp",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Add the rice and stir gently for a minute. Pour in the water, add the garam masala and bring to a boil. Cover tightly and cook on low heat until the water is absorbed and small holes appear on the surface of the rice.",
+        "timerSec": 900,
+        "uses": [
+          "Water · 3 cups",
+          "Garam masala · ½ tsp"
+        ]
+      },
+      {
+        "text": "Leave the pot covered for 10 minutes off the heat. Fluff the rice with a fork, scatter the coriander leaves over it and serve hot.",
+        "timerSec": 600,
+        "uses": [
+          "Coriander leaves · 2 tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "In a pressure cooker, use 2.5 cups of water and cook for 1 whistle, then let the pressure drop on its own.",
+      "Tehri is traditionally eaten with pickle, papad and a bowl of raita on the side.",
+      "Carrots and green beans can go in with the cauliflower in winter."
+    ],
+    "nutrition": {
+      "kcal": 450,
+      "protein": 9,
+      "carbs": 80,
+      "fat": 11
+    },
+    "photoQuery": "Tehri rice",
+    "sources": []
+  },
+  {
+    "slug": "bedmi-puri-with-aloo-sabzi",
+    "name": "Bedmi Puri with Aloo Sabzi",
+    "altNames": [
+      "Bedai",
+      "Bedmi Poori",
+      "Bedvi",
+      "Bedmi Aloo",
+      "Bedai Aloo"
+    ],
+    "region": "North",
+    "state": "Uttar Pradesh",
+    "cuisine": "Uttar Pradesh",
+    "courses": [
+      "breakfast"
+    ],
+    "tags": [
+      "street-food",
+      "fried",
+      "bread",
+      "lentils",
+      "vegan"
+    ],
+    "diet": "veg",
+    "description": "The breakfast of Agra and Mathura: crisp puris made with coarsely ground urad dal and spices in the dough, served with a thin, tangy potato curry cooked without onion or garlic.",
+    "prepMin": 200,
+    "cookMin": 40,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Urad dal",
+        "qty": 0.5,
+        "unit": "cup",
+        "note": "split and skinned, soaked for 3 hours"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 3,
+        "unit": "",
+        "note": "1 for the dal paste, 2 chopped for the sabzi"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "half for the dal paste, half grated for the sabzi"
+      },
+      {
+        "name": "Whole wheat flour",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "Semolina",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Fennel seeds",
+        "qty": 1,
+        "unit": "tsp",
+        "note": "coarsely crushed"
+      },
+      {
+        "name": "Coriander seeds",
+        "qty": 1,
+        "unit": "tsp",
+        "note": "coarsely crushed"
+      },
+      {
+        "name": "Red chilli powder",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Hing",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Tomatoes",
+        "qty": 2,
+        "unit": "",
+        "note": "finely chopped"
+      },
+      {
+        "name": "Turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Coriander powder",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Potatoes",
+        "qty": 4,
+        "unit": "",
+        "note": "boiled, peeled and crumbled by hand"
+      },
+      {
+        "name": "Water",
+        "qty": 2.5,
+        "unit": "cups",
+        "note": "for the sabzi"
+      },
+      {
+        "name": "Amchur",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Kasuri methi",
+        "qty": 1,
+        "unit": "tsp",
+        "note": "crushed"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "chopped"
+      },
+      {
+        "name": "Oil for deep frying",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Mixer grinder",
+      "Kadai",
+      "Rolling pin",
+      "Saucepan"
+    ],
+    "steps": [
+      {
+        "text": "Drain the soaked dal and grind it with 1 green chilli and half the ginger, using only 2 to 3 tbsp of water. Stop while it is still grainy, like rava, not a smooth paste.",
+        "timerSec": 0,
+        "uses": [
+          "Urad dal · ½ cup",
+          "Green chillies · 1",
+          "Ginger · ½ inch"
+        ]
+      },
+      {
+        "text": "Mix the flour, semolina, dal paste, crushed fennel and coriander seeds, ½ tsp chilli powder, ¼ tsp hing, salt and 1 tbsp oil. Knead to a stiff dough, adding water a spoonful at a time. Cover and rest.",
+        "timerSec": 1200,
+        "uses": [
+          "Whole wheat flour · 2 cups",
+          "Semolina · 2 tbsp",
+          "Fennel seeds · 1 tsp",
+          "Coriander seeds · 1 tsp",
+          "Red chilli powder · ½ tsp",
+          "Hing · ¼ tsp",
+          "Oil · 1 tbsp",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "For the sabzi, heat 2 tbsp oil in a saucepan and crackle the cumin with ¼ tsp hing. Add the remaining ginger and green chillies, then the tomatoes, turmeric, 1 tsp chilli powder and coriander powder. Cook until the tomatoes are mushy and oil shows at the edges.",
+        "timerSec": 300,
+        "uses": [
+          "Oil · 2 tbsp",
+          "Cumin seeds · 1 tsp",
+          "Hing · ¼ tsp",
+          "Green chillies · 2",
+          "Ginger · ½ inch",
+          "Tomatoes · 2",
+          "Turmeric · ½ tsp",
+          "Red chilli powder · 1 tsp",
+          "Coriander powder · 1½ tsp"
+        ]
+      },
+      {
+        "text": "Add the crumbled potatoes, salt and water. Boil, then simmer, mashing a few pieces against the side of the pan, until the thin gravy thickens slightly. Stir in the amchur, kasuri methi and coriander leaves.",
+        "timerSec": 600,
+        "uses": [
+          "Potatoes · 4",
+          "Water · 2½ cups",
+          "Amchur · 1 tsp",
+          "Kasuri methi · 1 tsp",
+          "Coriander leaves · 2 tbsp"
+        ]
+      },
+      {
+        "text": "Divide the dough into 12 balls. Roll each one, using a drop of oil instead of dry flour, into a slightly thick puri about 10 cm across.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Heat the frying oil in a kadai until a pinch of dough rises to the top at once. Fry the puris one at a time, pressing gently so they puff, and turn them until golden brown and crisp on both sides. Drain and serve hot with the sabzi.",
+        "timerSec": 0,
+        "uses": [
+          "Oil for deep frying · 2 cups"
+        ]
+      }
+    ],
+    "tips": [
+      "Keep the dough stiff; the dal paste releases moisture as it rests.",
+      "Fry on medium-high heat. Bedmi should be crisper and browner than an ordinary puri.",
+      "The sabzi is meant to be thin and soupy so the puri can be dunked in it."
+    ],
+    "nutrition": {
+      "kcal": 580,
+      "protein": 17,
+      "carbs": 85,
+      "fat": 20
+    },
+    "photoQuery": "Bedmi puri",
+    "sources": []
+  },
+  {
+    "slug": "banarasi-tamatar-chaat",
+    "name": "Banarasi Tamatar Chaat",
+    "altNames": [
+      "Tamatar ki Chaat",
+      "Tamatar Chat",
+      "Banarasi Tomato Chaat",
+      "Varanasi Tamatar Chaat"
+    ],
+    "region": "North",
+    "state": "Uttar Pradesh",
+    "cuisine": "Banarasi",
+    "courses": [
+      "snack"
+    ],
+    "tags": [
+      "street-food"
+    ],
+    "diet": "veg",
+    "description": "A hot chaat from the lanes of Varanasi: tomatoes and boiled potatoes cooked down in ghee with ginger and spices into a soft mash, then topped with a cumin sugar syrup and crisp namak pare.",
+    "prepMin": 15,
+    "cookMin": 25,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Sugar",
+        "qty": 0.25,
+        "unit": "cup"
+      },
+      {
+        "name": "Water",
+        "qty": 0.75,
+        "unit": "cup",
+        "note": "¼ cup for the syrup, ½ cup for the chaat"
+      },
+      {
+        "name": "Roasted cumin powder",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Ghee",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Hing",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "grated"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 2,
+        "unit": "",
+        "note": "finely chopped"
+      },
+      {
+        "name": "Tomatoes",
+        "qty": 500,
+        "unit": "g",
+        "note": "ripe, chopped"
+      },
+      {
+        "name": "Turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Red chilli powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Coriander powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Garam masala",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Potatoes",
+        "qty": 2,
+        "unit": "",
+        "note": "boiled and mashed"
+      },
+      {
+        "name": "Black salt",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Lemon juice",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Namak pare",
+        "qty": 0.5,
+        "unit": "cup",
+        "note": "lightly crushed; thick sev also works"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "chopped"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Kadai",
+      "Small saucepan",
+      "Potato masher"
+    ],
+    "steps": [
+      {
+        "text": "Make the syrup: simmer the sugar with ¼ cup of water and ½ tsp of the roasted cumin powder until it is a thin syrup that feels slightly sticky between the fingers.",
+        "timerSec": 240,
+        "uses": [
+          "Sugar · ¼ cup",
+          "Water · ¼ cup",
+          "Roasted cumin powder · ½ tsp"
+        ]
+      },
+      {
+        "text": "Heat the ghee in a kadai and crackle the cumin seeds with the hing. Add the ginger and green chillies and fry until the raw smell goes.",
+        "timerSec": 0,
+        "uses": [
+          "Ghee · 2 tbsp",
+          "Cumin seeds · 1 tsp",
+          "Hing · 1 pinch",
+          "Ginger · 1 inch",
+          "Green chillies · 2"
+        ]
+      },
+      {
+        "text": "Add the tomatoes and salt. Cook on medium heat, mashing as they soften, until they are pulpy and ghee shows at the edges.",
+        "timerSec": 480,
+        "uses": [
+          "Tomatoes · 500 g",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Stir in the turmeric, chilli powder, coriander powder and garam masala, then the mashed potatoes and ½ cup of water. Cook, mashing and stirring, until it is a thick, loose mash that falls off the spoon in a soft heap.",
+        "timerSec": 360,
+        "uses": [
+          "Turmeric · ¼ tsp",
+          "Red chilli powder · ½ tsp",
+          "Coriander powder · 1 tsp",
+          "Garam masala · ½ tsp",
+          "Potatoes · 2",
+          "Water · ½ cup"
+        ]
+      },
+      {
+        "text": "Take the kadai off the heat and mix in the black salt, the remaining 1 tsp roasted cumin powder and the lemon juice. Taste; it should be tangy, hot and salty.",
+        "timerSec": 0,
+        "uses": [
+          "Black salt · ½ tsp",
+          "Roasted cumin powder · 1 tsp",
+          "Lemon juice · 1 tbsp"
+        ]
+      },
+      {
+        "text": "Spoon the hot chaat into bowls. Drizzle 1 to 2 tbsp of the cumin syrup over each, and top with crushed namak pare and coriander leaves. Serve immediately, while the topping is still crisp.",
+        "timerSec": 0,
+        "uses": [
+          "Namak pare · ½ cup",
+          "Coriander leaves · 2 tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "Use ripe, red, slightly sour tomatoes; pale ones make a flat chaat.",
+      "In Varanasi it is served in a clay kulhad with a little extra ghee on top.",
+      "Add the syrup and namak pare only at the moment of serving."
+    ],
+    "nutrition": {
+      "kcal": 210,
+      "protein": 3,
+      "carbs": 30,
+      "fat": 9
+    },
+    "photoQuery": "Tamatar chaat",
+    "sources": []
+  },
+  {
+    "slug": "mathura-peda",
+    "name": "Mathura Peda",
+    "altNames": [
+      "Mathura ke Pede",
+      "Mathura Pera",
+      "Mathura Pedha",
+      "Brown Peda"
+    ],
+    "region": "North",
+    "state": "Uttar Pradesh",
+    "cuisine": "Braj",
+    "courses": [
+      "dessert"
+    ],
+    "tags": [
+      "sweet",
+      "festival"
+    ],
+    "diet": "veg",
+    "description": "The brown, grainy peda of Mathura, made by slowly roasting khoya until it caramelises and then kneading it with powdered sugar and cardamom. It is the prasad of the Krishna temples of Braj.",
+    "prepMin": 10,
+    "cookMin": 40,
+    "servings": 8,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Khoya",
+        "qty": 500,
+        "unit": "g",
+        "note": "unsweetened, crumbled"
+      },
+      {
+        "name": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Milk",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Powdered sugar",
+        "qty": 1.25,
+        "unit": "cups",
+        "note": "boora or tagar; 1 cup for the mix, the rest for rolling"
+      },
+      {
+        "name": "Green cardamom powder",
+        "qty": 1,
+        "unit": "tsp"
+      }
+    ],
+    "equipment": [
+      "Heavy kadai",
+      "Flat spatula",
+      "Wide plate"
+    ],
+    "steps": [
+      {
+        "text": "Put the crumbled khoya and ghee in a heavy kadai on low heat. Roast, stirring and scraping the bottom all the time, until the khoya loosens, then turns grainy and light brown.",
+        "timerSec": 900,
+        "uses": [
+          "Khoya · 500 g",
+          "Ghee · 1 tbsp"
+        ]
+      },
+      {
+        "text": "Keep roasting on low heat. Whenever the khoya looks dry or starts to stick, sprinkle a tablespoon of milk over it and scrape. Continue until it is a deep caramel brown and smells like toffee.",
+        "timerSec": 1080,
+        "uses": [
+          "Milk · 4 tbsp"
+        ]
+      },
+      {
+        "text": "Spread the roasted khoya on a plate and let it cool until it is just warm to the touch. If sugar is added while it is hot, it melts and the mixture turns runny.",
+        "timerSec": 1200,
+        "uses": []
+      },
+      {
+        "text": "Add 1 cup of the powdered sugar and the cardamom powder. Rub and knead with your hand until evenly mixed and the mixture holds together when pressed.",
+        "timerSec": 0,
+        "uses": [
+          "Powdered sugar · 1 cup",
+          "Green cardamom powder · 1 tsp"
+        ]
+      },
+      {
+        "text": "Shape into 16 balls, flatten each slightly and roll in the remaining powdered sugar. Leave to set until firm, then store in an airtight box.",
+        "timerSec": 1800,
+        "uses": [
+          "Powdered sugar · ¼ cup"
+        ]
+      }
+    ],
+    "tips": [
+      "Patience on low heat is the whole recipe; high heat burns the khoya and makes it bitter.",
+      "If the mixture is too crumbly to shape, sprinkle a teaspoon of milk and knead again.",
+      "The pedas keep for about a week at room temperature in cool weather, longer in the fridge."
+    ],
+    "nutrition": {
+      "kcal": 350,
+      "protein": 10,
+      "carbs": 42,
+      "fat": 16
+    },
+    "photoQuery": "Mathura peda",
+    "sources": []
+  },
+  {
+    "slug": "shahi-tukda",
+    "name": "Shahi Tukda",
+    "altNames": [
+      "Shahi Tukra",
+      "Shahi Tukray",
+      "Shahi Toast",
+      "Shahi Tukde"
+    ],
+    "region": "North",
+    "state": "Uttar Pradesh",
+    "cuisine": "Awadhi",
+    "courses": [
+      "dessert"
+    ],
+    "tags": [
+      "sweet",
+      "festival",
+      "fried",
+      "bread"
+    ],
+    "diet": "veg",
+    "description": "A rich Awadhi dessert of bread fried crisp in ghee, soaked briefly in sugar syrup and covered with thick saffron rabri and nuts. It is made for Eid and other celebrations.",
+    "prepMin": 10,
+    "cookMin": 60,
+    "servings": 6,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Milk",
+        "qty": 1,
+        "unit": "L",
+        "note": "full-fat"
+      },
+      {
+        "name": "Sugar",
+        "qty": 0.75,
+        "unit": "cup",
+        "note": "¼ cup for the rabri, ½ cup for the syrup"
+      },
+      {
+        "name": "Saffron",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Green cardamom powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Water",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Kewra water",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Bread slices",
+        "qty": 6,
+        "unit": "",
+        "note": "white, a day old, crusts removed"
+      },
+      {
+        "name": "Ghee",
+        "qty": 0.5,
+        "unit": "cup",
+        "note": "for shallow frying"
+      },
+      {
+        "name": "Pistachios",
+        "qty": 1,
+        "unit": "tbsp",
+        "note": "slivered"
+      },
+      {
+        "name": "Almonds",
+        "qty": 1,
+        "unit": "tbsp",
+        "note": "slivered"
+      }
+    ],
+    "equipment": [
+      "Wide heavy pan",
+      "Frying pan",
+      "Small saucepan"
+    ],
+    "steps": [
+      {
+        "text": "Bring the milk to a boil in a wide heavy pan. Simmer on medium-low heat, stirring often and scraping the cream from the sides back into the milk, until it has reduced to about one-third and is thick and creamy.",
+        "timerSec": 2400,
+        "uses": [
+          "Milk · 1 L"
+        ]
+      },
+      {
+        "text": "Stir ¼ cup of the sugar, the saffron and the cardamom powder into the rabri. Cook for 3 more minutes and switch off; it thickens further as it cools.",
+        "timerSec": 180,
+        "uses": [
+          "Sugar · ¼ cup",
+          "Saffron · 1 pinch",
+          "Green cardamom powder · ½ tsp"
+        ]
+      },
+      {
+        "text": "Boil the remaining ½ cup sugar with the water until the syrup feels slightly sticky between the fingers, without forming a thread. Add the kewra water and keep the syrup warm.",
+        "timerSec": 300,
+        "uses": [
+          "Sugar · ½ cup",
+          "Water · ½ cup",
+          "Kewra water · ½ tsp"
+        ]
+      },
+      {
+        "text": "Cut each bread slice into two triangles. Heat the ghee in a frying pan on medium heat and fry the bread in batches, turning the pieces, until evenly golden brown and crisp on both sides.",
+        "timerSec": 0,
+        "uses": [
+          "Bread slices · 6",
+          "Ghee · ½ cup"
+        ]
+      },
+      {
+        "text": "Dip each hot piece of fried bread in the warm syrup for 10 to 15 seconds a side, just until coated, and arrange on a serving plate.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Pour the rabri over the bread and scatter the pistachios and almonds on top. Serve warm, or chill for an hour.",
+        "timerSec": 0,
+        "uses": [
+          "Pistachios · 1 tbsp",
+          "Almonds · 1 tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "Day-old bread absorbs less ghee and stays crisp longer than fresh bread.",
+      "Do not leave the bread in the syrup; a quick dip keeps it crisp under the rabri.",
+      "Fry on medium heat so the bread crisps right through instead of browning only on the outside."
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": 8,
+      "carbs": 50,
+      "fat": 17
+    },
+    "photoQuery": "Shahi tukra",
+    "sources": []
+  },
+  {
+    "slug": "siddu",
+    "name": "Siddu",
+    "altNames": [
+      "Sidu",
+      "Siddu Bread",
+      "Himachali Siddu",
+      "Kullu Siddu"
+    ],
+    "region": "North",
+    "state": "Himachal Pradesh",
+    "cuisine": "Himachali",
+    "courses": [
+      "breakfast",
+      "snack"
+    ],
+    "tags": [
+      "steamed",
+      "fermented",
+      "bread",
+      "lentils"
+    ],
+    "diet": "veg",
+    "description": "A steamed, yeast-raised wheat bun from the hills of Kullu, Mandi and Shimla, stuffed here with a spiced urad dal paste and eaten hot with plenty of ghee and green chutney.",
+    "prepMin": 260,
+    "cookMin": 25,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Warm water",
+        "qty": 0.75,
+        "unit": "cup"
+      },
+      {
+        "name": "Sugar",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Dry yeast",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Whole wheat flour",
+        "qty": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "Ghee",
+        "qty": 3,
+        "unit": "tbsp",
+        "note": "2 tsp for the dough, 1 tsp for greasing, 2 tbsp to serve"
+      },
+      {
+        "name": "Urad dal",
+        "qty": 0.5,
+        "unit": "cup",
+        "note": "split and skinned, soaked for 4 hours"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Hing",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Red chilli powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Coriander powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "chopped"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Steamer",
+      "Mixer grinder",
+      "Mixing bowl"
+    ],
+    "steps": [
+      {
+        "text": "Stir the sugar and yeast into the warm water and leave until the surface is frothy.",
+        "timerSec": 600,
+        "uses": [
+          "Warm water · ¾ cup",
+          "Sugar · 1 tsp",
+          "Dry yeast · 1 tsp"
+        ]
+      },
+      {
+        "text": "Mix the flour with a little salt and 2 tsp of the ghee. Add the yeast water and knead to a soft, smooth dough. Cover and leave in a warm place until doubled in size.",
+        "timerSec": 7200,
+        "uses": [
+          "Whole wheat flour · 2 cups",
+          "Ghee · 2 tsp",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Drain the soaked dal and grind it coarsely with the ginger and green chillies, using as little water as possible. Mix in the hing, turmeric, chilli powder, coriander powder, coriander leaves and salt.",
+        "timerSec": 0,
+        "uses": [
+          "Urad dal · ½ cup",
+          "Ginger · 1 inch",
+          "Green chillies · 2",
+          "Hing · 1 pinch",
+          "Turmeric · ¼ tsp",
+          "Red chilli powder · ½ tsp",
+          "Coriander powder · 1 tsp",
+          "Coriander leaves · 2 tbsp"
+        ]
+      },
+      {
+        "text": "Punch down the dough and divide it into 6 balls. Pat each into a thick disc about 12 cm across, thinner at the edges. Put 2 tbsp of filling on one half, fold over into a half-moon and pinch the edge firmly to seal.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Leave the shaped siddu to rest and puff slightly while you bring the water in the steamer to a boil.",
+        "timerSec": 900,
+        "uses": []
+      },
+      {
+        "text": "Grease the steamer plate with 1 tsp ghee and place the siddu on it with gaps between them. Steam over boiling water until they are puffed, the surface is dry and no longer sticky, and a knife pushed in comes out clean.",
+        "timerSec": 1200,
+        "uses": [
+          "Ghee · 1 tsp"
+        ]
+      },
+      {
+        "text": "Cut each siddu open while hot, pour melted ghee over it and serve with green chutney.",
+        "timerSec": 0,
+        "uses": [
+          "Ghee · 2 tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "In cold weather the dough can take 3 to 4 hours to rise; keep it near a warm stove.",
+      "Other traditional fillings are ground poppy seeds, or crushed walnuts with jaggery for a sweet siddu.",
+      "Do not open the steamer in the first 15 minutes or the buns will sink."
+    ],
+    "nutrition": {
+      "kcal": 380,
+      "protein": 14,
+      "carbs": 60,
+      "fat": 10
+    },
+    "photoQuery": "Siddu Himachal",
+    "sources": []
+  },
+  {
+    "slug": "chana-madra",
+    "name": "Chana Madra",
+    "altNames": [
+      "Madra",
+      "Chamba Madra",
+      "Himachali Madra",
+      "Chane ka Madra",
+      "Kabuli Chana Madra"
+    ],
+    "region": "North",
+    "state": "Himachal Pradesh",
+    "cuisine": "Himachali",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "festival",
+      "lentils"
+    ],
+    "diet": "veg",
+    "description": "The centrepiece of the Himachali dham feast, from Chamba and Kangra: white chickpeas slow-cooked in a curd gravy with ghee and whole spices, made without onion, garlic or tomato.",
+    "prepMin": 490,
+    "cookMin": 55,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "White chickpeas",
+        "qty": 1,
+        "unit": "cup",
+        "note": "kabuli chana, soaked overnight"
+      },
+      {
+        "name": "Water",
+        "qty": 3,
+        "unit": "cups"
+      },
+      {
+        "name": "Ghee",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Hing",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Cloves",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "name": "Black cardamom",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Green cardamom",
+        "qty": 3,
+        "unit": ""
+      },
+      {
+        "name": "Cinnamon",
+        "qty": 1,
+        "unit": "inch"
+      },
+      {
+        "name": "Bay leaves",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Coriander powder",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Red chilli powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Curd",
+        "qty": 1.5,
+        "unit": "cups",
+        "note": "whisked smooth, at room temperature"
+      },
+      {
+        "name": "Rice",
+        "qty": 1,
+        "unit": "tbsp",
+        "note": "soaked 30 minutes and ground to a paste with 2 tbsp water"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Pressure cooker",
+      "Heavy kadai",
+      "Whisk"
+    ],
+    "steps": [
+      {
+        "text": "Drain the soaked chickpeas and pressure cook them with the water and a little salt for 5 to 6 whistles, until a chickpea mashes easily between the fingers. Keep the cooking water.",
+        "timerSec": 1200,
+        "uses": [
+          "White chickpeas · 1 cup",
+          "Water · 3 cups"
+        ]
+      },
+      {
+        "text": "Heat the ghee in a heavy kadai on low heat. Add the cumin, hing, cloves, black and green cardamom, cinnamon and bay leaves and let them sizzle until fragrant.",
+        "timerSec": 0,
+        "uses": [
+          "Ghee · 3 tbsp",
+          "Cumin seeds · 1 tsp",
+          "Hing · ¼ tsp",
+          "Cloves · 4",
+          "Black cardamom · 2",
+          "Green cardamom · 3",
+          "Cinnamon · 1 inch",
+          "Bay leaves · 2"
+        ]
+      },
+      {
+        "text": "Add the turmeric, coriander powder and chilli powder and at once pour in the whisked curd. Stir without stopping on low to medium heat until it comes to a boil, turns pale yellow and ghee starts to show at the edges.",
+        "timerSec": 660,
+        "uses": [
+          "Turmeric · ½ tsp",
+          "Coriander powder · 1½ tsp",
+          "Red chilli powder · ½ tsp",
+          "Curd · 1½ cups"
+        ]
+      },
+      {
+        "text": "Add the chickpeas with 1 cup of their cooking water, the rice paste and salt. Simmer on low heat, stirring now and then, until the gravy is thick and creamy, coats the chickpeas and ghee floats on top.",
+        "timerSec": 1080,
+        "uses": [
+          "Rice · 1 tbsp",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Cover and rest for 5 minutes so the flavours settle. Serve hot with plain rice.",
+        "timerSec": 300,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Stir the curd constantly until it boils; this is what keeps the gravy smooth.",
+      "Madra should taste of ghee and curd, so keep the powdered spices light.",
+      "In Kangra a spoonful of raisins is sometimes simmered in the gravy."
+    ],
+    "nutrition": {
+      "kcal": 335,
+      "protein": 14,
+      "carbs": 36,
+      "fat": 15
+    },
+    "photoQuery": "Chana madra",
+    "sources": []
+  },
+  {
+    "slug": "chha-gosht",
+    "name": "Chha Gosht",
+    "altNames": [
+      "Chaa Gosht",
+      "Cha Gosht",
+      "Chha Ghosht",
+      "Chaa Meat"
+    ],
+    "region": "North",
+    "state": "Himachal Pradesh",
+    "cuisine": "Himachali",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "mutton"
+    ],
+    "diet": "nonveg",
+    "description": "A tangy Himachali mutton curry. The meat is browned in mustard oil with whole spices, cooked until tender and finished in a gravy of sour curd (chha) thickened with roasted gram flour.",
+    "prepMin": 75,
+    "cookMin": 95,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Mutton",
+        "qty": 750,
+        "unit": "g",
+        "note": "on the bone, medium pieces"
+      },
+      {
+        "name": "Ginger-garlic paste",
+        "qty": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Gram flour",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Curd",
+        "qty": 1.5,
+        "unit": "cups",
+        "note": "slightly sour"
+      },
+      {
+        "name": "Water",
+        "qty": 3,
+        "unit": "cups",
+        "note": "1 cup for the curd mix, 2 cups for the mutton"
+      },
+      {
+        "name": "Mustard oil",
+        "qty": 4,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Bay leaves",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Black cardamom",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Cloves",
+        "qty": 4,
+        "unit": ""
+      },
+      {
+        "name": "Cinnamon",
+        "qty": 1,
+        "unit": "inch"
+      },
+      {
+        "name": "Hing",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Onions",
+        "qty": 2,
+        "unit": "",
+        "note": "thinly sliced"
+      },
+      {
+        "name": "Coriander powder",
+        "qty": 2,
+        "unit": "tsp"
+      },
+      {
+        "name": "Red chilli powder",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "chopped"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Heavy pot with lid",
+      "Small pan",
+      "Whisk"
+    ],
+    "steps": [
+      {
+        "text": "Rub the mutton with the ginger-garlic paste, turmeric and salt and leave it to marinate for 1 hour.",
+        "timerSec": 3600,
+        "uses": [
+          "Mutton · 750 g",
+          "Ginger-garlic paste · 1½ tbsp",
+          "Turmeric · ½ tsp",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Dry roast the gram flour in a small pan on low heat, stirring, until it smells nutty and turns a shade darker. Cool it, then whisk it into the curd with 1 cup of water until there are no lumps.",
+        "timerSec": 180,
+        "uses": [
+          "Gram flour · 3 tbsp",
+          "Curd · 1½ cups",
+          "Water · 1 cup"
+        ]
+      },
+      {
+        "text": "Heat the mustard oil in a heavy pot until it smokes, then lower the heat. Add the bay leaves, black cardamom, cloves, cinnamon and hing, then the onions, and fry until golden brown.",
+        "timerSec": 480,
+        "uses": [
+          "Mustard oil · 4 tbsp",
+          "Bay leaves · 2",
+          "Black cardamom · 2",
+          "Cloves · 4",
+          "Cinnamon · 1 inch",
+          "Hing · 1 pinch",
+          "Onions · 2"
+        ]
+      },
+      {
+        "text": "Add the mutton and fry on high heat until it is browned and the moisture has dried up. Add the coriander powder and chilli powder and fry for a minute more.",
+        "timerSec": 540,
+        "uses": [
+          "Coriander powder · 2 tsp",
+          "Red chilli powder · 1½ tsp"
+        ]
+      },
+      {
+        "text": "Add 2 cups of water, cover, and simmer on low heat until the mutton is tender and comes away from the bone easily, with no pink left inside.",
+        "timerSec": 3600,
+        "uses": [
+          "Water · 2 cups"
+        ]
+      },
+      {
+        "text": "Turn the heat to its lowest. Pour in the curd and gram flour mixture slowly, stirring all the time, and keep stirring until it comes to a gentle boil so that it does not split.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Simmer uncovered until the gravy is thick, smooth and tangy and oil rises to the top. Scatter the coriander leaves over it and serve with plain rice.",
+        "timerSec": 780,
+        "uses": [
+          "Coriander leaves · 2 tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "In a pressure cooker the mutton takes 5 to 6 whistles; add the curd mixture only after opening the cooker.",
+      "Thin buttermilk can be used in place of the curd and water, which is how the dish gets its name.",
+      "Roast the gram flour properly. Raw gram flour leaves a pasty taste in the gravy."
+    ],
+    "nutrition": {
+      "kcal": 460,
+      "protein": 32,
+      "carbs": 10,
+      "fat": 32
+    },
+    "photoQuery": "Chha gosht",
+    "sources": []
+  },
+  {
+    "slug": "kafuli",
+    "name": "Kafuli",
+    "altNames": [
+      "Kafli",
+      "Kaafuli",
+      "Kapa",
+      "Kaapa",
+      "Pahadi Palak Kafuli"
+    ],
+    "region": "North",
+    "state": "Uttarakhand",
+    "cuisine": "Garhwali",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "everyday",
+      "healthy",
+      "vegan"
+    ],
+    "diet": "veg",
+    "description": "A thick green curry from the hills of Uttarakhand, made by cooking and grinding spinach and fenugreek leaves and thickening them with rice flour in an iron kadai. It is eaten with rice through the winter.",
+    "prepMin": 15,
+    "cookMin": 30,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Spinach",
+        "qty": 500,
+        "unit": "g",
+        "note": "washed well"
+      },
+      {
+        "name": "Fenugreek leaves",
+        "qty": 1,
+        "unit": "bunch",
+        "note": "small, leaves picked"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 3,
+        "unit": ""
+      },
+      {
+        "name": "Water",
+        "qty": 2,
+        "unit": "cups",
+        "note": "½ cup for the greens, 1 cup for the curry, ½ cup for the rice flour"
+      },
+      {
+        "name": "Mustard oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": 1,
+        "unit": "tsp",
+        "note": "or jakhya, if you have it"
+      },
+      {
+        "name": "Hing",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Garlic",
+        "qty": 6,
+        "unit": "cloves",
+        "note": "chopped"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "grated"
+      },
+      {
+        "name": "Turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Coriander powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Rice flour",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Iron kadai",
+      "Mixer grinder",
+      "Pot with lid"
+    ],
+    "steps": [
+      {
+        "text": "Put the spinach, fenugreek leaves and green chillies in a pot with ½ cup of water. Cover and cook until the leaves are wilted and soft but still green.",
+        "timerSec": 360,
+        "uses": [
+          "Spinach · 500 g",
+          "Fenugreek leaves · 1 bunch",
+          "Green chillies · 3",
+          "Water · ½ cup"
+        ]
+      },
+      {
+        "text": "Let the greens cool a little, then grind them with their cooking water to a coarse paste. Do not make it completely smooth.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Heat the mustard oil in an iron kadai until it smokes, then lower the heat. Crackle the cumin or jakhya with the hing, add the garlic and ginger and fry until light golden.",
+        "timerSec": 0,
+        "uses": [
+          "Mustard oil · 2 tbsp",
+          "Cumin seeds · 1 tsp",
+          "Hing · 1 pinch",
+          "Garlic · 6 cloves",
+          "Ginger · 1 inch"
+        ]
+      },
+      {
+        "text": "Add the green paste, turmeric, coriander powder, salt and 1 cup of water. Simmer on low heat, stirring now and then; keep it partly covered, as it splutters.",
+        "timerSec": 480,
+        "uses": [
+          "Turmeric · ½ tsp",
+          "Coriander powder · 1 tsp",
+          "Water · 1 cup",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Stir the rice flour into ½ cup of water until smooth and pour it in, stirring all the time. Cook until the kafuli is thick and glossy and the raw smell of the flour has gone. Serve hot with rice or roti.",
+        "timerSec": 540,
+        "uses": [
+          "Rice flour · 2 tbsp",
+          "Water · ½ cup"
+        ]
+      }
+    ],
+    "tips": [
+      "An iron kadai deepens the colour and is part of the traditional taste; a heavy steel pan also works.",
+      "Besan can be used in place of rice flour, as some hill families do.",
+      "A spoonful of ghee on top is the usual finish if you are not keeping it vegan."
+    ],
+    "nutrition": {
+      "kcal": 120,
+      "protein": 5,
+      "carbs": 11,
+      "fat": 8
+    },
+    "photoQuery": "Kafuli",
+    "sources": []
+  },
+  {
+    "slug": "aloo-ke-gutke",
+    "name": "Aloo ke Gutke",
+    "altNames": [
+      "Aloo Gutke",
+      "Aloo Gutka",
+      "Alu ke Gutke",
+      "Kumaoni Aloo Gutke",
+      "Pahadi Aloo"
+    ],
+    "region": "North",
+    "state": "Uttarakhand",
+    "cuisine": "Kumaoni",
+    "courses": [
+      "snack",
+      "side",
+      "breakfast"
+    ],
+    "tags": [
+      "everyday",
+      "vegan"
+    ],
+    "diet": "veg",
+    "description": "Kumaon's favourite potato snack: chunks of boiled hill potato tossed in mustard oil with a simple spice paste until crusty, and topped with fried whole red chillies and fresh coriander.",
+    "prepMin": 10,
+    "cookMin": 30,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Potatoes",
+        "qty": 500,
+        "unit": "g"
+      },
+      {
+        "name": "Turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Coriander powder",
+        "qty": 1.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Red chilli powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Water",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Mustard oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Dry red chillies",
+        "qty": 3,
+        "unit": ""
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": 1,
+        "unit": "tsp",
+        "note": "or jakhya, if you have it"
+      },
+      {
+        "name": "Hing",
+        "qty": 1,
+        "unit": "pinch"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "chopped"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Iron kadai",
+      "Pot for boiling"
+    ],
+    "steps": [
+      {
+        "text": "Boil the potatoes in their skins until a knife slides in but they are still firm. Cool, peel and cut them into chunky pieces.",
+        "timerSec": 900,
+        "uses": [
+          "Potatoes · 500 g"
+        ]
+      },
+      {
+        "text": "Mix the turmeric, coriander powder and chilli powder with the water to make a loose paste.",
+        "timerSec": 0,
+        "uses": [
+          "Turmeric · ½ tsp",
+          "Coriander powder · 1½ tsp",
+          "Red chilli powder · ½ tsp",
+          "Water · 2 tbsp"
+        ]
+      },
+      {
+        "text": "Heat the mustard oil in an iron kadai until it smokes, then lower the heat. Fry the dry red chillies until dark and crisp and lift them out. Add the cumin or jakhya and hing to the oil and let them crackle.",
+        "timerSec": 0,
+        "uses": [
+          "Mustard oil · 3 tbsp",
+          "Dry red chillies · 3",
+          "Cumin seeds · 1 tsp",
+          "Hing · 1 pinch"
+        ]
+      },
+      {
+        "text": "Add the spice paste and fry for a few seconds until the raw smell goes and the oil separates. Add the potatoes and salt and toss until every piece is coated.",
+        "timerSec": 0,
+        "uses": [
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Cook on medium heat, turning the potatoes now and then, until crisp golden patches form on them. Top with the fried red chillies and coriander leaves and serve hot.",
+        "timerSec": 420,
+        "uses": [
+          "Coriander leaves · 2 tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "Do not overboil the potatoes; soft ones break up into a mash in the kadai.",
+      "In Kumaon gutke are eaten with hot tea, or with puri and a mustard-flavoured cucumber raita.",
+      "Jakhya (wild mustard seed) gives the real crunch and flavour; cumin is the usual substitute."
+    ],
+    "nutrition": {
+      "kcal": 190,
+      "protein": 3,
+      "carbs": 23,
+      "fat": 10
+    },
+    "photoQuery": "Aloo ke gutke",
+    "sources": []
+  },
+  {
+    "slug": "jhangora-ki-kheer",
+    "name": "Jhangora ki Kheer",
+    "altNames": [
+      "Jhangore ki Kheer",
+      "Jhangora Kheer",
+      "Jhingora ki Kheer",
+      "Barnyard Millet Kheer"
+    ],
+    "region": "North",
+    "state": "Uttarakhand",
+    "cuisine": "Garhwali",
+    "courses": [
+      "dessert"
+    ],
+    "tags": [
+      "sweet",
+      "millet",
+      "festival"
+    ],
+    "diet": "veg",
+    "description": "A creamy kheer from Garhwal made with jhangora, the barnyard millet grown on Uttarakhand's hill terraces, simmered in milk with sugar, cardamom and nuts.",
+    "prepMin": 35,
+    "cookMin": 35,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Jhangora",
+        "qty": 0.5,
+        "unit": "cup",
+        "note": "barnyard millet"
+      },
+      {
+        "name": "Milk",
+        "qty": 1,
+        "unit": "L",
+        "note": "full-fat"
+      },
+      {
+        "name": "Sugar",
+        "qty": 6,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Green cardamom powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Cashews",
+        "qty": 10,
+        "unit": "",
+        "note": "chopped"
+      },
+      {
+        "name": "Almonds",
+        "qty": 10,
+        "unit": "",
+        "note": "slivered"
+      },
+      {
+        "name": "Raisins",
+        "qty": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "equipment": [
+      "Heavy saucepan"
+    ],
+    "steps": [
+      {
+        "text": "Wash the jhangora in two or three changes of water, soak it for 30 minutes and drain.",
+        "timerSec": 1800,
+        "uses": [
+          "Jhangora · ½ cup"
+        ]
+      },
+      {
+        "text": "Bring the milk to a boil in a heavy saucepan, then lower the heat and simmer for 5 minutes until it thickens very slightly.",
+        "timerSec": 300,
+        "uses": [
+          "Milk · 1 L"
+        ]
+      },
+      {
+        "text": "Add the drained millet. Cook on low heat, stirring often so it does not catch at the bottom, until the grains are soft and swollen and the kheer coats the back of the spoon.",
+        "timerSec": 1320,
+        "uses": []
+      },
+      {
+        "text": "Add the sugar, cardamom powder, raisins and most of the nuts. Cook for 5 more minutes until the sugar has dissolved and the kheer is creamy.",
+        "timerSec": 300,
+        "uses": [
+          "Sugar · 6 tbsp",
+          "Green cardamom powder · ½ tsp",
+          "Raisins · 1 tbsp",
+          "Cashews · 10",
+          "Almonds · 10"
+        ]
+      },
+      {
+        "text": "Take the pan off the heat while the kheer is still a little loose, as it thickens on cooling. Serve warm or chilled, topped with the remaining nuts.",
+        "timerSec": 0,
+        "uses": []
+      }
+    ],
+    "tips": [
+      "Jhangora cooks faster than rice and keeps absorbing milk; loosen leftover kheer with a little warm milk.",
+      "Add the sugar only after the millet is soft.",
+      "Barnyard millet is also sold as sama or samak rice."
+    ],
+    "nutrition": {
+      "kcal": 345,
+      "protein": 11,
+      "carbs": 52,
+      "fat": 11
+    },
+    "photoQuery": "Jhangora ki kheer",
+    "sources": []
+  },
+  {
+    "slug": "chainsoo",
+    "name": "Chainsoo",
+    "altNames": [
+      "Chainsu",
+      "Chaisu",
+      "Chaisoo",
+      "Chaunsa",
+      "Chainsoo Dal"
+    ],
+    "region": "North",
+    "state": "Uttarakhand",
+    "cuisine": "Garhwali",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "everyday",
+      "lentils",
+      "healthy"
+    ],
+    "diet": "veg",
+    "description": "A thick, earthy Garhwali dal made from whole black urad that is dry roasted, coarsely ground and then slow-cooked in an iron kadai with garlic and mustard oil.",
+    "prepMin": 15,
+    "cookMin": 50,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Black urad dal",
+        "qty": 1,
+        "unit": "cup",
+        "note": "whole, with skin"
+      },
+      {
+        "name": "Mustard oil",
+        "qty": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Cumin seeds",
+        "qty": 1,
+        "unit": "tsp",
+        "note": "or jakhya, if you have it"
+      },
+      {
+        "name": "Hing",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Dry red chillies",
+        "qty": 2,
+        "unit": ""
+      },
+      {
+        "name": "Garlic",
+        "qty": 8,
+        "unit": "cloves",
+        "note": "crushed"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "grated"
+      },
+      {
+        "name": "Turmeric",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Red chilli powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Coriander powder",
+        "qty": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Water",
+        "qty": 4,
+        "unit": "cups",
+        "note": "hot"
+      },
+      {
+        "name": "Ghee",
+        "qty": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "chopped"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Iron kadai with lid",
+      "Mixer grinder"
+    ],
+    "steps": [
+      {
+        "text": "Dry roast the urad dal in a kadai on low to medium heat, stirring all the time, until it smells nutty and a few grains begin to crack. Do not let it burn.",
+        "timerSec": 420,
+        "uses": [
+          "Black urad dal · 1 cup"
+        ]
+      },
+      {
+        "text": "Cool the dal completely, then grind it without water to a coarse powder, like rava.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Heat the mustard oil in an iron kadai until it smokes, then lower the heat. Add the cumin or jakhya, hing and dry red chillies, then the garlic and ginger, and fry until the garlic is golden.",
+        "timerSec": 0,
+        "uses": [
+          "Mustard oil · 3 tbsp",
+          "Cumin seeds · 1 tsp",
+          "Hing · ¼ tsp",
+          "Dry red chillies · 2",
+          "Garlic · 8 cloves",
+          "Ginger · 1 inch"
+        ]
+      },
+      {
+        "text": "Add the ground dal and roast it in the oil for 2 to 3 minutes until it smells toasted. Stir in the turmeric, chilli powder and coriander powder.",
+        "timerSec": 150,
+        "uses": [
+          "Turmeric · ½ tsp",
+          "Red chilli powder · ½ tsp",
+          "Coriander powder · 1 tsp"
+        ]
+      },
+      {
+        "text": "Pour in the hot water a little at a time, stirring hard so that no lumps form. Add salt, cover, and simmer on low heat, stirring every few minutes, until the dal is soft and thick and no longer tastes grainy or raw.",
+        "timerSec": 2100,
+        "uses": [
+          "Water · 4 cups",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Stir in the ghee and scatter the coriander leaves on top. Serve hot with plain rice.",
+        "timerSec": 0,
+        "uses": [
+          "Ghee · 1 tbsp",
+          "Coriander leaves · 2 tbsp"
+        ]
+      }
+    ],
+    "tips": [
+      "The dal sticks easily; keep the heat low and scrape the bottom whenever you stir.",
+      "It thickens a lot as it stands. Loosen it with hot water before serving.",
+      "Roasting is what makes this heavy dal easier to digest, so do not skip or rush it."
+    ],
+    "nutrition": {
+      "kcal": 290,
+      "protein": 13,
+      "carbs": 30,
+      "fat": 13
+    },
+    "photoQuery": "Chainsoo",
+    "sources": []
+  },
+  {
+    "slug": "thukpa",
+    "name": "Thukpa",
+    "altNames": [
+      "Thugpa",
+      "Thupka",
+      "Tukpa",
+      "Ladakhi Thukpa",
+      "Chicken Thukpa"
+    ],
+    "region": "North",
+    "state": "Ladakh",
+    "cuisine": "Ladakhi",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "chicken",
+      "one-pot",
+      "healthy"
+    ],
+    "diet": "nonveg",
+    "description": "The warming noodle soup of Ladakh and the Tibetan plateau: wheat noodles in a clear ginger and garlic chicken broth with vegetables, eaten steaming hot on cold days.",
+    "prepMin": 20,
+    "cookMin": 45,
+    "servings": 4,
+    "difficulty": "Easy",
+    "ingredients": [
+      {
+        "name": "Chicken",
+        "qty": 400,
+        "unit": "g",
+        "note": "on the bone"
+      },
+      {
+        "name": "Water",
+        "qty": 6,
+        "unit": "cups"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "half sliced, half finely chopped"
+      },
+      {
+        "name": "Wheat noodles",
+        "qty": 200,
+        "unit": "g",
+        "note": "flat or round, dried"
+      },
+      {
+        "name": "Oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Garlic",
+        "qty": 6,
+        "unit": "cloves",
+        "note": "finely chopped"
+      },
+      {
+        "name": "Green chillies",
+        "qty": 2,
+        "unit": "",
+        "note": "chopped"
+      },
+      {
+        "name": "Onion",
+        "qty": 1,
+        "unit": "",
+        "note": "sliced"
+      },
+      {
+        "name": "Tomato",
+        "qty": 1,
+        "unit": "",
+        "note": "chopped"
+      },
+      {
+        "name": "Carrot",
+        "qty": 1,
+        "unit": "",
+        "note": "cut in thin strips"
+      },
+      {
+        "name": "Cabbage",
+        "qty": 1,
+        "unit": "cup",
+        "note": "shredded"
+      },
+      {
+        "name": "Black pepper powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Spring onions",
+        "qty": 2,
+        "unit": "",
+        "note": "chopped"
+      },
+      {
+        "name": "Coriander leaves",
+        "qty": 2,
+        "unit": "tbsp",
+        "note": "chopped"
+      },
+      {
+        "name": "Lemon",
+        "qty": 1,
+        "unit": "",
+        "note": "cut in wedges"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Large pot with lid",
+      "Saucepan",
+      "Colander"
+    ],
+    "steps": [
+      {
+        "text": "Simmer the chicken in the water with the sliced ginger and a little salt, covered, skimming off any scum. It is done when the flesh is white right to the bone, pulls away easily and the juices run clear.",
+        "timerSec": 1500,
+        "uses": [
+          "Chicken · 400 g",
+          "Water · 6 cups",
+          "Ginger · ½ inch",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Lift out the chicken, shred the meat and throw away the bones. Strain the stock and keep it hot.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Boil the noodles in a separate pan of water until just tender. Drain, rinse under cold water and toss with a few drops of oil so they do not stick.",
+        "timerSec": 300,
+        "uses": [
+          "Wheat noodles · 200 g"
+        ]
+      },
+      {
+        "text": "Heat the oil in the large pot. Fry the garlic, chopped ginger and green chillies until fragrant, add the onion and cook until soft, then add the tomato and cook until pulpy.",
+        "timerSec": 300,
+        "uses": [
+          "Oil · 2 tbsp",
+          "Garlic · 6 cloves",
+          "Ginger · ½ inch",
+          "Green chillies · 2",
+          "Onion · 1",
+          "Tomato · 1"
+        ]
+      },
+      {
+        "text": "Add the carrot and cabbage and toss for a minute. Pour in the hot stock and simmer until the vegetables are tender but still have some bite. Add the shredded chicken, pepper and salt and boil for 2 minutes.",
+        "timerSec": 420,
+        "uses": [
+          "Carrot · 1",
+          "Cabbage · 1 cup",
+          "Black pepper powder · ½ tsp"
+        ]
+      },
+      {
+        "text": "Divide the noodles among four deep bowls and ladle the boiling soup over them. Top with spring onions and coriander leaves and serve with lemon wedges.",
+        "timerSec": 0,
+        "uses": [
+          "Spring onions · 2",
+          "Coriander leaves · 2 tbsp",
+          "Lemon · 1"
+        ]
+      }
+    ],
+    "tips": [
+      "Cook the noodles separately so the broth stays clear.",
+      "For a vegetarian thukpa, leave out the chicken and use a vegetable stock with extra greens, radish and peas.",
+      "Serve a fiery red chilli and garlic chutney on the side for those who want more heat."
+    ],
+    "nutrition": {
+      "kcal": 390,
+      "protein": 24,
+      "carbs": 42,
+      "fat": 13
+    },
+    "photoQuery": "Thukpa",
+    "sources": []
+  },
+  {
+    "slug": "skyu",
+    "name": "Skyu",
+    "altNames": [
+      "Skiu",
+      "Sku",
+      "Ladakhi Skyu"
+    ],
+    "region": "North",
+    "state": "Ladakh",
+    "cuisine": "Ladakhi",
+    "courses": [
+      "lunch",
+      "dinner"
+    ],
+    "tags": [
+      "one-pot",
+      "everyday",
+      "healthy",
+      "vegan"
+    ],
+    "diet": "veg",
+    "description": "A thick Ladakhi winter stew of small thumb-pressed wheat dough pieces simmered slowly with potatoes, carrots, turnip and other vegetables until the broth turns starchy and filling.",
+    "prepMin": 35,
+    "cookMin": 40,
+    "servings": 4,
+    "difficulty": "Medium",
+    "ingredients": [
+      {
+        "name": "Whole wheat flour",
+        "qty": 1.5,
+        "unit": "cups"
+      },
+      {
+        "name": "Water",
+        "qty": 6,
+        "unit": "cups",
+        "note": "about ½ cup for the dough, the rest for the stew"
+      },
+      {
+        "name": "Oil",
+        "qty": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Onion",
+        "qty": 1,
+        "unit": "",
+        "note": "chopped"
+      },
+      {
+        "name": "Garlic",
+        "qty": 4,
+        "unit": "cloves",
+        "note": "chopped"
+      },
+      {
+        "name": "Ginger",
+        "qty": 1,
+        "unit": "inch",
+        "note": "chopped"
+      },
+      {
+        "name": "Potatoes",
+        "qty": 2,
+        "unit": "",
+        "note": "peeled and cubed"
+      },
+      {
+        "name": "Carrots",
+        "qty": 2,
+        "unit": "",
+        "note": "cubed"
+      },
+      {
+        "name": "Turnip",
+        "qty": 1,
+        "unit": "",
+        "note": "peeled and cubed"
+      },
+      {
+        "name": "Turmeric",
+        "qty": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Green peas",
+        "qty": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Spinach",
+        "qty": 1,
+        "unit": "cup",
+        "note": "chopped"
+      },
+      {
+        "name": "Black pepper powder",
+        "qty": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Salt",
+        "qty": null,
+        "unit": ""
+      }
+    ],
+    "equipment": [
+      "Heavy pot with lid",
+      "Mixing bowl"
+    ],
+    "steps": [
+      {
+        "text": "Knead the flour with a pinch of salt and about ½ cup of water into a firm, smooth dough. Cover and rest it.",
+        "timerSec": 900,
+        "uses": [
+          "Whole wheat flour · 1½ cups",
+          "Water · ½ cup"
+        ]
+      },
+      {
+        "text": "Roll the dough into ropes as thick as a finger. Pinch off small pieces and press each one with your thumb against your palm to make a little cup shape. Dust with flour and spread them on a plate so they do not stick.",
+        "timerSec": 0,
+        "uses": []
+      },
+      {
+        "text": "Heat the oil in a heavy pot and fry the onion, garlic and ginger until the onion is soft and light golden.",
+        "timerSec": 240,
+        "uses": [
+          "Oil · 2 tbsp",
+          "Onion · 1",
+          "Garlic · 4 cloves",
+          "Ginger · 1 inch"
+        ]
+      },
+      {
+        "text": "Add the potatoes, carrots, turnip and turmeric and stir for 2 minutes. Pour in the remaining 5½ cups of water, add salt and bring to a boil. Cover and cook until the vegetables are half done.",
+        "timerSec": 600,
+        "uses": [
+          "Potatoes · 2",
+          "Carrots · 2",
+          "Turnip · 1",
+          "Turmeric · ¼ tsp",
+          "Water · 5½ cups",
+          "Salt · to taste"
+        ]
+      },
+      {
+        "text": "Drop in the dough pieces and the peas and stir. Simmer on low heat, partly covered, stirring now and then, until the dough pieces are cooked through with no raw flour in the centre and the broth has thickened.",
+        "timerSec": 1080,
+        "uses": [
+          "Green peas · ½ cup"
+        ]
+      },
+      {
+        "text": "Add the spinach and pepper and cook until the leaves wilt. The skyu should be a thick stew; loosen it with a little hot water if needed and serve very hot.",
+        "timerSec": 120,
+        "uses": [
+          "Spinach · 1 cup",
+          "Black pepper powder · ½ tsp"
+        ]
+      }
+    ],
+    "tips": [
+      "Keep the dough pieces small and thin in the middle so they cook evenly.",
+      "For oma skyu, replace about 2 cups of the water with milk towards the end of cooking.",
+      "Ladakhi homes often add pieces of mutton on the bone, cooked in the pot before the vegetables."
+    ],
+    "nutrition": {
+      "kcal": 285,
+      "protein": 8,
+      "carbs": 48,
+      "fat": 8
+    },
+    "photoQuery": "Skyu Ladakh",
+    "sources": []
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "name": "shazia-kitchen-friend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "icons": "node scripts/make-icons.mjs",
+    "library:check": "node scripts/validate-library.mjs",
+    "library:build": "tsx scripts/build-library.ts",
+    "library:seed": "tsx --env-file=.env.local scripts/build-library.ts --push",
+    "library:photos": "tsx --env-file-if-exists=.env.local scripts/fetch-photos.ts",
+    "test": "tsx --test tests/match.test.ts tests/photos.test.ts",
+    "test:matrix": "tsx --test --test-concurrency=1 tests/matrix.test.ts"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
