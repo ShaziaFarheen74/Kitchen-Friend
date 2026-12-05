@@ -56,7 +56,11 @@ export const POST = aiRoute({
       `Quantities for ${household} people.`,
     ];
     const out = await structured({ schema: IdeasOut, system: SYSTEM.ideas, user: lines.filter(Boolean).join("\n"), maxTokens: 1800, temperature: i.mode === "surprise" ? 0.9 : 0.5 });
-    const ideas = out.ideas.filter((o) => o.name.trim() && o.ingredients.length).slice(0, 3);
-    return { ideas: await preferLibrary(ideas.map((o) => toIdea(o, household))), from: "ai" };
+    const ideas = await preferLibrary(out.ideas.filter((o) => o.name.trim() && o.ingredients.length).slice(0, 3).map((o) => toIdea(o, household)));
+    if (ideas.length >= 3) return { ideas, from: "ai" };
+    // The model gave fewer than three usable dishes: make up the rest from the library, never an empty answer.
+    const seen = new Set(ideas.map((x) => x.recipe.name.toLowerCase()));
+    const extra = (await fromLibrary(i)).ideas.filter((x) => !seen.has(x.recipe.name.toLowerCase()));
+    return { ideas: [...ideas, ...extra].slice(0, 3), from: ideas.length ? "ai" : "library" };
   },
 });

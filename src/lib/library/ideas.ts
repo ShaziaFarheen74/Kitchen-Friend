@@ -131,7 +131,9 @@ export async function libraryIdeas(input: IdeasInput): Promise<{ ideas: Idea[]; 
   // Good enough to answer without AI: at least two ideas use the person's main items (or, with
   // nothing but onion and tomato in the kitchen, at least two need little shopping), and all fit the time.
   const fits = (x: Scored) => x.mains >= 2 && x.missing.length <= 2 && x.have >= 2 && (!heroes.length || x.uses > 0);
-  const close = picked.length === 3 && picked.filter(fits).length >= 2 && (!input.timeMin || picked.every((x) => x.minutes <= input.timeMin! * 1.5));
+  // A dish that uses what they have and needs at most one more thing is answer enough on its own.
+  const strongTop = !!picked[0] && picked[0].uses > 0 && picked[0].missing.length <= 1;
+  const close = picked.length === 3 && (picked.filter(fits).length >= 2 || strongTop) && (!input.timeMin || picked.every((x) => x.minutes <= input.timeMin! * 1.5));
   return { ideas, close };
 }
 
