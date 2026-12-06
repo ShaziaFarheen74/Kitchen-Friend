@@ -7,9 +7,9 @@ const serif = DM_Serif_Display({ weight: "400", style: ["normal", "italic"], sub
 const sans = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
 
 export const metadata: Metadata = {
-  title: "Shazia's Kitchen Friend",
+  title: "Shazia AI Kitchen Friend",
   description: "Confused about what to cook? Tell Shazia what you have and get three dishes you can make right now.",
-  applicationName: "Shazia's Kitchen Friend",
+  applicationName: "Shazia AI Kitchen Friend",
   appleWebApp: { capable: true, title: "Shazia", statusBarStyle: "default" },
   formatDetection: { telephone: false },
 };

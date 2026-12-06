@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Shazia's Kitchen Friend",
+    name: "Shazia AI Kitchen Friend",
     short_name: "Shazia",
     description: "Tell Shazia what you have. Get three dishes you can cook right now.",
     start_url: "/",

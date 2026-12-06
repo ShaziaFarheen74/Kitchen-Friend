@@ -3,11 +3,11 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Ms } from "@/components/ui";
 
-const ITEMS: [string, string, string][] = [
-  ["/", "home", "Kitchen"],
-  ["/explore", "explore", "Explore"],
-  ["/cookbook", "menu_book", "Cookbook"],
-  ["/profile", "person", "Profile"],
+/** Three tabs, one job each. */
+export const NAV_ITEMS: [string, string, string][] = [
+  ["/", "auto_awesome", "Ask Shazia"],
+  ["/explore", "restaurant_menu", "Recipes"],
+  ["/plan", "calendar_month", "Meal Plan"],
 ];
 
 export function BottomNav() {
@@ -15,7 +15,7 @@ export function BottomNav() {
   return (
     <div className="nav-wrap">
       <nav className="nav" aria-label="Main">
-        {ITEMS.map(([href, icon, label]) => (
+        {NAV_ITEMS.map(([href, icon, label]) => (
           <Link key={href} href={href} aria-current={path === href ? "page" : undefined} replace>
             <Ms n={icon} />
             {label}

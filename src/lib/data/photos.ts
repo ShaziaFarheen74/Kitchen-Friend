@@ -147,11 +147,11 @@ export const PHOTO_KEYS = Object.keys(PHOTOS) as PhotoKey[];
 export interface PhotoRef { src: string; credit: string; href: string }
 
 /**
- * Stock pictures that show no particular dish (a market, a stove, fresh greens). Only these are
+ * Stock pictures that show no particular dish (a market, fresh greens). Only these are
  * ever shown by key: a dish shows its own photograph or a plain placeholder, never a stock
  * picture of some other dish.
  */
-export const SCENE_PHOTOS = new Set(["market", "stove", "spinach", "greens"]);
+export const SCENE_PHOTOS = new Set(["market", "spinach", "greens"]);
 
 export function photo(key: string | null | undefined, w = 800): PhotoRef | null {
   if (!key || !(key in PHOTOS) || !SCENE_PHOTOS.has(key)) return null;

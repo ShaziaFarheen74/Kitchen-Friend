@@ -26,7 +26,6 @@ export default function Profile() {
   const save = () => { savePrefs(prefs, { name: name.trim() }); say("Preferences saved"); };
   const guest = account?.kind !== "user";
   const initial = (name || (guest ? "G" : "S")).charAt(0).toUpperCase();
-  const pending = data.shopping.filter((s) => !s.done).length;
 
   return (
     <main className="page page-pad stack gap20" style={{ paddingTop: "calc(var(--safe-top) + 24px)", gap: 20 }}>
@@ -45,7 +44,7 @@ export default function Profile() {
         <div className="card stack gap10" style={{ padding: 16, background: "var(--brandTint)", borderColor: "transparent" }}>
           <span style={{ fontSize: 15, fontWeight: 800 }}>Keep your kitchen safe</span>
           <span className="muted" style={{ fontSize: 13, lineHeight: 1.5 }}>
-            Create an account with your mobile number and a PIN{backend ? " to use Shazia on any phone" : ""}. Your pantry and favourites come with you.
+            Create an account with your mobile number and a PIN{backend ? " to use Shazia on any phone" : ""}. Your settings come with you.
           </span>
           <div className="row gap8">
             <Link href="/signin?mode=create" className="btn btn-primary grow" style={{ height: 46, fontSize: 14 }}>Create Account</Link>
@@ -63,10 +62,8 @@ export default function Profile() {
       <PrefsForm value={prefs} onChange={setPrefs} />
 
       <div className="list">
-        <Link href="/cookbook#shopping" className="link-row"><Ms n="shopping_cart" />Shopping list<span className="grow" /><span className="faint" style={{ fontSize: 13 }}>{pending ? `${pending} to buy` : "Empty"}</span></Link>
         {admin ? <Link href="/studio" className="link-row"><Ms n="edit_note" />Recipe Studio<span className="grow" /><span className="faint" style={{ fontSize: 13 }}>Admin</span></Link> : null}
-        <Link href="/pantry" className="link-row"><Ms n="kitchen" />My kitchen<span className="grow" /><span className="faint" style={{ fontSize: 13 }}>{Object.keys(data.pantry).length} items</span></Link>
-        <button className="link-row" onClick={async () => { if (guest && !confirm("Leave guest mode? Your guest kitchen stays on this device.")) return; await signOut(); router.replace("/welcome"); }}>
+        <button className="link-row" onClick={async () => { if (guest && !confirm("Leave guest mode? Your settings stay on this device.")) return; await signOut(); router.replace("/welcome"); }}>
           <Ms n="logout" />{guest ? "Leave guest mode" : "Sign out"}
         </button>
       </div>

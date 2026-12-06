@@ -142,6 +142,51 @@ export async function mealDishes(meal: Meal, opts: { vegOnly?: boolean; noMeat?:
   return { items: sorted.slice(0, opts.limit ?? 12).map(toCard), total: all.length };
 }
 
+export const PLAN_MEALS = ["breakfast", "lunch", "dinner", "snacks"] as const;
+export type PlanMeal = (typeof PLAN_MEALS)[number];
+
+/**
+ * A week (or fewer days) of meals from the library, no AI. No dish twice in the plan, everyday
+ * dishes with a photo first, quick breakfasts, and lunch and dinner from different parts of India
+ * on the same day. `seed` gives a different plan each time it changes; `spares` are extra dishes
+ * per meal so one slot can be swapped on the device.
+ */
+export async function mealPlan(opts: { days: number; meals: PlanMeal[]; vegOnly?: boolean; noMeat?: boolean; seed: number }) {
+  const all = (await publishedRecipes()).filter(
+    (r) => r.status === "published" && (!opts.vegOnly || r.diet === "veg") && (!opts.noMeat || r.diet !== "nonveg"),
+  );
+  // A small seeded random number generator, so the same seed gives the same plan.
+  let x = (opts.seed >>> 0) || 1;
+  const rnd = () => ((x = (x * 1664525 + 1013904223) >>> 0) / 4294967296);
+  const used = new Set<string>();
+  const pools = new Map<PlanMeal, LibraryRecipe[]>();
+  for (const meal of opts.meals) {
+    const courses: readonly string[] = MEALS[meal];
+    const fit = all.filter((r) => r.courses.some((c) => courses.includes(c)) && (meal !== "breakfast" || r.prepMin + r.cookMin <= 60));
+    const score = (r: LibraryRecipe) => (r.image ? 0 : 1.2) + (r.tags.includes("everyday") ? 0 : 0.6) + rnd() * 1.5;
+    const scored = fit.map((r) => [score(r), r] as const).sort((a, b) => a[0] - b[0]).map(([, r]) => r);
+    pools.set(meal, scored);
+  }
+  const days: { day: number; meals: Partial<Record<PlanMeal, LibraryCard>> }[] = [];
+  for (let d = 0; d < opts.days; d++) {
+    const today: Partial<Record<PlanMeal, LibraryCard>> = {};
+    const regions = new Set<string>();
+    for (const meal of opts.meals) {
+      const pool = pools.get(meal) ?? [];
+      const pick = pool.find((r) => !used.has(r.id) && (meal === "breakfast" || meal === "snacks" || !regions.has(r.region)))
+        ?? pool.find((r) => !used.has(r.id));
+      if (!pick) continue;
+      used.add(pick.id);
+      regions.add(pick.region);
+      today[meal] = toCard(pick);
+    }
+    days.push({ day: d, meals: today });
+  }
+  const spares: Partial<Record<PlanMeal, LibraryCard[]>> = {};
+  for (const meal of opts.meals) spares[meal] = (pools.get(meal) ?? []).filter((r) => !used.has(r.id)).slice(0, 8).map(toCard);
+  return { days, spares };
+}
+
 export async function listPublic(filter: LibraryFilter): Promise<{ items: LibraryCard[]; total: number }> {
   const { items, total } = await library().list({ ...filter, text: undefined, publicOnly: true, status: filter.status === "pending_review" ? "pending_review" : undefined });
   return { items: items.map(toCard), total };

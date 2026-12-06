@@ -3,18 +3,17 @@ import { usePathname, useRouter } from "next/navigation";
 import { useEffect } from "react";
 import { useApp } from "@/lib/store";
 import { Ms, Shazia, navHistory } from "@/components/ui";
-import { BottomNav } from "@/components/BottomNav";
+import { BottomNav, NAV_ITEMS } from "@/components/BottomNav";
 
 /** Screens you can see without an account or guest session. */
 const PUBLIC = ["/welcome", "/signin", "/offline"];
-const NAV = ["/", "/explore", "/cookbook", "/profile"];
+const NAV = NAV_ITEMS.map(([href]) => href);
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const path = usePathname();
   const router = useRouter();
   const status = useApp((s) => s.status);
   const account = useApp((s) => s.account);
-  const onboarded = useApp((s) => s.data.onboarded);
   const toast = useApp((s) => s.toast);
   const boot = useApp((s) => s.boot);
 
@@ -36,10 +35,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     if (status === "welcome" && !PUBLIC.includes(path)) router.replace("/welcome");
     if (status === "ready") {
-      if (account?.kind === "user" && (path === "/welcome" || path === "/signin")) router.replace(onboarded ? "/" : "/onboarding");
+      if (account?.kind === "user" && (path === "/welcome" || path === "/signin")) router.replace("/");
       else if (account?.kind === "guest" && path === "/welcome") router.replace("/");
     }
-  }, [status, account, onboarded, path, router]);
+  }, [status, account, path, router]);
 
   const gated = status === "booting" || (status === "welcome" && !PUBLIC.includes(path));
 

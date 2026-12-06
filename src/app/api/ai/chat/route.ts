@@ -5,15 +5,18 @@ import { SYSTEM, kitchenContext, userInput } from "@/lib/ai/prompts";
 import { toIdea } from "@/lib/ai/map";
 import { demoChat } from "@/lib/ai/demo";
 import { preferLibrary } from "@/lib/library/ideas";
+import { libraryAnswer } from "@/lib/library/ask";
 import { DEFAULT_PREFS } from "@/lib/kitchen";
 import type { ChatAction } from "@/lib/types";
 
 export const maxDuration = 120;
 
-// "Ask Shazia": multi-turn chat that can answer, suggest dishes, or route to a tool screen.
+// "Ask Shazia": the recipe library answers first ("I have carrots and milk", "how do I make poha",
+// "quick dinner"); the model is asked only for what the library cannot answer.
 export const POST = aiRoute({
   feature: "chat",
   input: ChatIn,
+  local: async (i) => (i.image ? null : libraryAnswer(i.messages[i.messages.length - 1].text, i.prefs)),
   demo: (i) => {
     const last = i.messages[i.messages.length - 1].text;
     if (i.image)

@@ -7,6 +7,13 @@ const nextConfig: NextConfig = {
     // Fridge photos are resized on the device, but allow some headroom.
     serverActions: { bodySizeLimit: "6mb" },
   },
+  // Screens from the older, bigger app now live inside Ask Shazia.
+  async redirects() {
+    return ["ideas", "pantry", "leftover", "missing", "fix", "snap", "cookbook", "onboarding", "chat", "review"]
+      .flatMap((p) => [`/${p}`, `/${p}/:rest*`])
+      .concat("/cook/:rest*")
+      .map((source) => ({ source, destination: "/", permanent: false }));
+  },
   async headers() {
     return [
       {

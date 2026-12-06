@@ -161,7 +161,7 @@ export default function Explore() {
   return (
     <main className="page page-pad stack gap18" style={{ paddingTop: "calc(var(--safe-top) + 24px)" }}>
       <div className="stack gap4">
-        <h1 className="serif" style={{ margin: 0, fontSize: 32 }}>Explore</h1>
+        <h1 className="serif" style={{ margin: 0, fontSize: 30, lineHeight: 1.1 }}>Recipes from across India</h1>
         <span className="muted" style={{ fontSize: 14 }}>{facets ? `${facets.total} recipes from every part of India.` : "Recipes from every part of India."}</span>
       </div>
       <form onSubmit={(e) => { e.preventDefault(); void submit(); }} role="search">

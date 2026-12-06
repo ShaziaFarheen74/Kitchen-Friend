@@ -1,285 +1,183 @@
 "use client";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
-import { QuickSheet } from "@/components/QuickSheet";
-import { VoiceSheet } from "@/components/VoiceSheet";
-import { DietMark, Ms, Photo, Shazia } from "@/components/ui";
-import { ApiError, get } from "@/lib/api";
-import { RECENT_ITEMS } from "@/lib/data/content";
-import { greeting, titleCase } from "@/lib/kitchen";
-import type { LibraryCard } from "@/lib/library/types";
+import { useEffect, useRef, useState } from "react";
+import { DietMark, Dots, Ms, Photo, Shazia } from "@/components/ui";
+import { fileToDataUrl } from "@/lib/api";
+import { totalMin } from "@/lib/kitchen";
+import { useSpeech } from "@/lib/speech";
 import { useApp } from "@/lib/store";
-import type { IdeasMode } from "@/lib/types";
 
 /*
- * Home, in three plain steps:
- *   1. Pick a meal (breakfast, lunch, dinner, snacks, desserts) and see dishes for it.
- *   2. Or pick what is going on in the kitchen (leftovers, a missing item, no time...).
- *   3. Or, if you are stuck, tell Shazia what is left in the kitchen and get dishes you can make.
- * No quantities and no time limit asked first.
+ * Ask Shazia: one box. Say what you have, name a dish, ask for a meal, or attach a fridge photo.
+ * The recipe library answers first; the AI helps only when the library cannot.
  */
 
-type Meal = "breakfast" | "lunch" | "dinner" | "snacks" | "desserts";
-const MEALS: [Meal, string, string][] = [
-  ["breakfast", "Breakfast", "free_breakfast"],
-  ["lunch", "Lunch", "lunch_dining"],
-  ["dinner", "Dinner", "dinner_dining"],
-  ["snacks", "Snacks", "tapas"],
-  ["desserts", "Desserts", "icecream"],
+const STARTERS = [
+  "I have carrots, milk and ghee. What can I make?",
+  "A quick dinner I can make in 30 minutes",
+  "How do I make poha?",
+  "My dal is too salty. How do I fix it?",
 ];
-const EXPLORE_COURSE: Record<Meal, string> = { breakfast: "breakfast", lunch: "lunch", dinner: "dinner", snacks: "snack", desserts: "dessert" };
+/** Small icon buttons that sit inside the message box. */
+const mini: React.CSSProperties = { width: 36, height: 36, flexShrink: 0, borderRadius: 10, border: "none", background: "transparent", color: "var(--ink2)", display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer" };
+const FOLLOWUPS = ["Give me another option", "Something quicker", "Make it vegetarian", "Something sweet"];
 
-/** The meal that fits the time of day. */
-function mealNow(): Meal {
-  const h = new Date().getHours();
-  return h < 11 ? "breakfast" : h < 15 ? "lunch" : h < 18 ? "snacks" : "dinner";
-}
-
-// Kept between visits to the home screen so the tabs do not reload every time.
-const mealCache: Partial<Record<string, LibraryCard[]>> = {};
-
-/** Everyday things people usually have, offered as one-tap adds. */
-const QUICK_ADD = [...new Set([...RECENT_ITEMS, "Rice", "Eggs", "Paneer", "Milk", "Carrots", "Curd", "Bread", "Chicken", "Dal"])];
-
-export default function Home() {
+export default function AskShazia() {
   const router = useRouter();
+  const chat = useApp((s) => s.chat);
   const data = useApp((s) => s.data);
   const account = useApp((s) => s.account);
   const setTheme = useApp((s) => s.setTheme);
-  const runIdeas = useApp((s) => s.runIdeas);
-  const recipe = useApp((s) => s.recipe);
-  const say = useApp((s) => s.say);
-  const [quick, setQuick] = useState(false);
+  const { sendChat, resetChat, say } = useApp.getState();
+  const [input, setInput] = useState("");
+  const end = useRef<HTMLDivElement>(null);
+  const file = useRef<HTMLInputElement>(null);
+  const sp = useSpeech((t) => setInput(t));
 
-  const items = Object.values(data.pantry);
-  const soon = items.filter((i) => i.soon || i.cat === "left");
-  const cookR = data.cook ? recipe(data.cook.recipeId) : null;
+  useEffect(() => {
+    if (chat.turns.length) end.current?.scrollIntoView({ behavior: "smooth", block: "end" });
+  }, [chat.turns.length, chat.typing]);
+  useEffect(() => { if (sp.listening) setInput(sp.text); }, [sp.text, sp.listening]);
+  useEffect(() => {
+    if (sp.error === "unsupported") say("Voice isn't supported in this browser. Please type instead.", true);
+    else if (sp.error) say(sp.error, true);
+  }, [sp.error, say]);
 
-  const ideas = (mode: IdeasMode) => {
-    if (items.length === 0) {
-      say("Tell Shazia what's in your kitchen first", true);
-      document.getElementById("friend")?.scrollIntoView({ behavior: "smooth", block: "center" });
-      return;
-    }
-    runIdeas({ mode, timeMin: null }, { fresh: true });
-    router.push("/ideas");
+  const send = (t: string) => {
+    if (!t.trim() || chat.typing) return;
+    setInput("");
+    sendChat(t);
   };
-
-  const situations: [string, string, string, string, () => void][] = [
-    ["Leftover rescue", "Reuse cooked food safely", "recycling", "plum", () => router.push("/leftover")],
-    ["Missing an ingredient", "Find a smart swap", "swap_horiz", "brand", () => router.push("/missing")],
-    ["Quick meal", "Short on time?", "timer", "saffron", () => setQuick(true)],
-    ["Use before it spoils", soon[0] ? `Your ${soon[0].name.toLowerCase()} needs using` : "Cook what won't last", "eco", "fresh", () => (soon.length ? ideas("expiring") : router.push("/pantry"))],
-    ["Surprise me", "Something new tonight", "casino", "heat", () => ideas("surprise")],
-    ["Fix my dish", "Too salty, spicy, watery…", "healing", "danger", () => router.push("/fix")],
-  ];
-  const initial = (data.name || (account?.kind === "guest" ? "G" : "S")).charAt(0).toUpperCase();
+  const attach = async (f?: File) => {
+    if (!f) return;
+    try {
+      sendChat(input || "What can I cook with what's in this photo?", await fileToDataUrl(f, 1024));
+      setInput("");
+    } catch {
+      say("Couldn't read that photo", true);
+    }
+  };
+  const initial = (data.name || (account?.kind === "user" ? "S" : "")).charAt(0).toUpperCase();
+  const empty = chat.turns.length === 0;
 
   return (
     <main className="page">
       <div className="page-pad row" style={{ justifyContent: "space-between", paddingTop: 8 }}>
-        <div className="stack" style={{ gap: 2 }}>
-          <span style={{ fontSize: 13, fontWeight: 500, color: "var(--ink3)" }}>{greeting(data.name)}</span>
-          <span className="serif" style={{ fontSize: 22, lineHeight: 1.1 }}>
-            Shazia&apos;s <em>Kitchen Friend</em>
+        <div className="row gap8">
+          <Shazia size={36} />
+          <span className="serif" style={{ fontSize: 19, lineHeight: 1.05 }}>
+            Shazia AI<br /><em style={{ color: "var(--brandInk)" }}>Kitchen Friend</em>
           </span>
         </div>
         <div className="row gap8">
           <button className="icon-btn theme-btn" onClick={() => setTheme(data.theme === "light" ? "dark" : "light")} aria-label="Switch light or dark mode">
             <Ms n={data.theme === "light" ? "dark_mode" : "light_mode"} />
           </button>
-          <Link href="/profile" aria-label="Your profile" className="icon-btn" style={{ border: "none", background: "linear-gradient(135deg,#D91E63,#FFB627)", color: "#FFFFFF", fontSize: 16, fontWeight: 800 }}>
-            {initial}
+          <Link href="/profile" aria-label="Your profile and settings" className="icon-btn" style={{ border: "none", background: "linear-gradient(135deg,#D91E63,#FFB627)", color: "#FFFFFF", fontSize: 16, fontWeight: 800 }}>
+            {initial || <Ms n="person" />}
           </Link>
         </div>
       </div>
 
-      <div className="page-pad" style={{ paddingTop: 20 }}>
-        <h1 className="h-display" style={{ margin: 0 }}>
-          What shall we <em className="brand">cook</em> today?
-        </h1>
+      <div className="page-pad stack gap6" style={{ paddingTop: 18 }}>
+        <h1 className="h-display" style={{ margin: 0 }}>Less food waste. More <em className="brand">wow!</em></h1>
+        <p className="muted" style={{ margin: 0, fontSize: 15, lineHeight: 1.5 }}>
+          Tell Shazia what&apos;s in your kitchen, name a dish, or snap your fridge.
+        </p>
       </div>
 
-      <MealTabs diet={data.prefs.diet} />
-
-      {data.cook && cookR ? (
-        <div className="page-pad" style={{ paddingTop: 18 }}>
-          <div className="row gap12" style={{ padding: 10, background: "var(--surface)", border: "1.5px solid var(--brand)", borderRadius: 20 }}>
-            <div style={{ width: 52, height: 52, flexShrink: 0 }}><Photo k={cookR.photoKey} img={cookR.image} w={300} radius={14} credit={false} /></div>
-            <div className="grow stack" style={{ gap: 5 }}>
-              <span className="overline" style={{ color: "var(--brandInk)" }}>Pick up where you left off</span>
-              <span style={{ fontSize: 14, fontWeight: 700 }}>{cookR.name} · Step {data.cook.step + 1} of {cookR.steps.length || "?"}</span>
-              <div style={{ height: 5, borderRadius: 3, background: "var(--surface3)" }}>
-                <div style={{ width: `${cookR.steps.length ? Math.round(((data.cook.step + 1) / cookR.steps.length) * 100) : 0}%`, height: 5, borderRadius: 3, background: "var(--brand)" }} />
+      <div className="page-pad" style={{ paddingTop: 16 }}>
+        <div className="card stack" style={{ borderRadius: 26, padding: 16, gap: 14 }} aria-live="polite">
+          {empty ? (
+            <div className="stack gap12" style={{ alignItems: "center", textAlign: "center", padding: "6px 4px 0" }}>
+              <span className="serif" style={{ fontSize: 24, lineHeight: 1.15 }}>Hi{data.name ? ` ${data.name}` : ""}! 👋 What shall we cook today?</span>
+              <span className="muted" style={{ fontSize: 13 }}>Type, tap the 🎤 to speak, or 📎 to add a photo of your fridge.</span>
+              <div className="stack gap8" style={{ width: "100%" }}>
+                {STARTERS.map((t) => (
+                  <button key={t} onClick={() => send(t)} style={{ textAlign: "left", padding: "12px 14px", borderRadius: 16, border: "1px solid var(--saffronTint)", background: "var(--saffronTint)", color: "var(--ink)", fontSize: 14, fontWeight: 600, lineHeight: 1.4, cursor: "pointer" }}>
+                    {t}
+                  </button>
+                ))}
               </div>
             </div>
-            <Link href={`/cook/${encodeURIComponent(cookR.id)}`} aria-label="Resume cooking" className="icon-btn" style={{ width: 46, height: 46, border: "none", background: "var(--brand)", color: "#FFFFFF" }}>
-              <Ms n="play_arrow" fill size={26} />
-            </Link>
-          </div>
-        </div>
-      ) : null}
-
-      <div className="page-pad stack gap12" style={{ paddingTop: 28 }}>
-        <span className="h-section">What&apos;s happening in your kitchen?</span>
-        <div className="grid2">
-          {situations.map(([t, d, icon, tone, go]) => (
-            <button key={t} className="sit" onClick={go}>
-              <span className="ico" style={{ background: `var(--${tone}Tint)`, color: tone === "fresh" || tone === "heat" || tone === "danger" ? `var(--${tone})` : `var(--${tone}Ink)` }}>
-                <Ms n={icon} fill size={22} />
-              </span>
-              <span className="stack" style={{ gap: 2 }}>
-                <span style={{ fontSize: 14, fontWeight: 700 }}>{t}</span>
-                <span style={{ fontSize: 12, lineHeight: 1.35, color: "var(--ink3)" }}>{d}</span>
-              </span>
-            </button>
-          ))}
-        </div>
-      </div>
-
-      <Friend onGo={() => ideas("pantry")} />
-
-      {quick ? <QuickSheet onClose={() => setQuick(false)} /> : null}
-    </main>
-  );
-}
-
-/* ------------------------------------------------------------------ 1. meal tabs */
-
-function MealTabs({ diet }: { diet: string }) {
-  const [meal, setMeal] = useState<Meal>(mealNow);
-  const key = `${meal}|${diet}`;
-  const [state, setState] = useState<{ key: string; items: LibraryCard[] | null; error: string | null }>({ key, items: mealCache[key] ?? null, error: null });
-  const shown = state.key === key ? state : { key, items: mealCache[key] ?? null, error: null };
-
-  useEffect(() => {
-    if (mealCache[key]) return;
-    let live = true;
-    get<{ items: LibraryCard[] }>(`/api/recipes/meal?meal=${meal}&diet=${encodeURIComponent(diet)}&limit=12`)
-      .then((res) => {
-        mealCache[key] = res.items;
-        if (live) setState({ key, items: res.items, error: null });
-      })
-      .catch((e) => live && setState({ key, items: null, error: e instanceof ApiError ? e.message : "Couldn't load dishes." }));
-    return () => {
-      live = false;
-    };
-  }, [key, meal, diet]);
-
-  const label = MEALS.find(([m]) => m === meal)![1];
-  return (
-    <div className="stack gap12" style={{ paddingTop: 18 }}>
-      <div className="row wrap" role="tablist" aria-label="Meal" style={{ gap: 8, padding: "0 20px" }}>
-        {MEALS.map(([m, text, icon]) => (
-          <button key={m} role="tab" aria-selected={meal === m} className="tabpill" aria-pressed={meal === m} onClick={() => setMeal(m)} style={{ height: 40, display: "flex", alignItems: "center", gap: 6 }}>
-            <Ms n={icon} size={18} />{text}
-          </button>
-        ))}
-      </div>
-      {shown.error ? (
-        <div className="page-pad"><div className="note" style={{ background: "var(--surface2)", color: "var(--ink2)" }}><Ms n="cloud_off" />{shown.error}</div></div>
-      ) : (
-        <div className="hscroll" style={{ gap: 12, padding: "0 20px 4px" }} role="tabpanel" aria-label={`${label} dishes`} aria-busy={!shown.items}>
-          {shown.items
-            ? shown.items.map((c) => (
-                <Link key={c.id} href={`/recipe/${encodeURIComponent(c.id)}`} className="stack gap6" style={{ width: 150, flexShrink: 0, color: "var(--ink)" }}>
-                  <div style={{ height: 120 }}><Photo k={c.photoKey} img={c.image} w={400} radius={18} alt={c.name} credit={false} /></div>
-                  <span className="row gap6" style={{ alignItems: "flex-start" }}>
-                    <DietMark diet={c.diet} style={{ marginTop: 4, flexShrink: 0 }} />
-                    <span className="serif" style={{ fontSize: 16, lineHeight: 1.15 }}>{c.name}</span>
-                  </span>
-                  <span style={{ fontSize: 12, fontWeight: 600, color: "var(--ink3)" }}>{c.totalMin} min · {c.state || c.region}</span>
-                </Link>
-              ))
-            : [0, 1, 2].map((i) => <div key={i} className="skel" style={{ width: 150, height: 170, flexShrink: 0, borderRadius: 18 }} />)}
-          {shown.items ? (
-            <Link href={`/explore?course=${EXPLORE_COURSE[meal]}`} className="stack" style={{ width: 120, height: 120, flexShrink: 0, borderRadius: 18, background: "var(--surface2)", color: "var(--brandInk)", alignItems: "center", justifyContent: "center", gap: 6, fontSize: 13, fontWeight: 800, textAlign: "center" }}>
-              <Ms n="arrow_forward" size={24} />
-              All {label.toLowerCase()}
-            </Link>
-          ) : null}
-        </div>
-      )}
-    </div>
-  );
-}
-
-/* ------------------------------------------------------------------ 3. "your friend" */
-
-function Friend({ onGo }: { onGo: () => void }) {
-  const pantry = useApp((s) => s.data.pantry);
-  const addPantry = useApp((s) => s.addPantry);
-  const removePantry = useApp((s) => s.removePantry);
-  const [text, setText] = useState("");
-  const [voice, setVoice] = useState(false);
-  const names = Object.keys(pantry);
-  const has = (n: string) => names.some((x) => x.toLowerCase() === n.toLowerCase());
-
-  const add = () => {
-    // "potatoes, rice and curd" → three items
-    const list = text.split(/,|\band\b|\n/i).map((s) => titleCase(s.trim())).filter((s) => s.length > 1);
-    if (list.length) addPantry(list);
-    setText("");
-  };
-
-  return (
-    <div className="page-pad" style={{ paddingTop: 28, paddingBottom: 8 }} id="friend">
-      <div className="card stack gap14" style={{ padding: 18, borderRadius: 26, background: "var(--plumTint)", border: "none" }}>
-        <div className="row gap12">
-          <Shazia size={48} />
-          <div className="stack" style={{ gap: 2 }}>
-            <span className="serif" style={{ fontSize: 22, lineHeight: 1.1 }}>Confused what to cook?</span>
-            <span style={{ fontSize: 14, color: "var(--ink2)" }}>I&apos;m your friend. Tell me what&apos;s left in your kitchen.</span>
-          </div>
-        </div>
-
-        <form className="row gap8" onSubmit={(e) => { e.preventDefault(); add(); }}>
-          <div className="input grow" style={{ padding: "0 12px", background: "var(--surface)" }}>
-            <Ms n="kitchen" />
-            <input value={text} onChange={(e) => setText(e.target.value)} placeholder="e.g. carrots, milk, rice" aria-label="What's in your kitchen" enterKeyHint="done" />
-          </div>
-          <button type="submit" className="btn btn-primary" style={{ width: "auto", padding: "0 18px", height: 52 }} disabled={!text.trim()}>Add</button>
-        </form>
-
-        {names.length ? (
-          <div className="stack gap8">
-            <span className="overline">In your kitchen</span>
-            <div className="row wrap gap6">
-              {names.map((n) => (
-                <button key={n} className="pill" onClick={() => removePantry(n)} aria-label={`Remove ${n}`} style={{ display: "flex", alignItems: "center", gap: 4, border: "none", cursor: "pointer", background: "var(--surface)", color: "var(--ink)", fontWeight: 700 }}>
-                  {n}<Ms n="close" size={15} style={{ color: "var(--ink3)" }} />
+          ) : (
+            <>
+              <div className="row" style={{ justifyContent: "flex-end" }}>
+                <button onClick={resetChat} className="row gap6" style={{ border: "none", background: "none", color: "var(--ink3)", fontSize: 12, fontWeight: 700, cursor: "pointer" }}>
+                  <Ms n="edit_square" size={16} />New chat
                 </button>
-              ))}
-            </div>
-          </div>
-        ) : null}
+              </div>
+              {chat.turns.map((m, i) =>
+                m.role === "user" ? (
+                  <div key={i} className="stack gap6" style={{ alignSelf: "flex-end", maxWidth: "85%", alignItems: "flex-end", animation: "skIn 200ms" }}>
+                    {m.photo ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={m.photo} alt="Your photo" style={{ width: 180, height: 130, objectFit: "cover", borderRadius: 16 }} />
+                    ) : null}
+                    <div className="bubble-me">{m.text}</div>
+                  </div>
+                ) : (
+                  <div key={i} className="stack gap10" style={{ animation: "skIn 240ms" }}>
+                    <div className="row gap8" style={{ alignItems: "flex-start" }}>
+                      <Shazia size={28} />
+                      <div className="bubble-bot" style={{ maxWidth: "88%", whiteSpace: "pre-line" }}>{m.text}</div>
+                    </div>
+                    {m.ideas?.length ? (
+                      <div className="stack gap8">
+                        {m.ideas.map((c) => (
+                          <button key={c.recipe.id} onClick={() => router.push(`/recipe/${encodeURIComponent(c.recipe.id)}`)} className="row gap12" style={{ padding: 8, borderRadius: 18, border: "1px solid var(--line)", background: "var(--surface)", color: "var(--ink)", textAlign: "left", cursor: "pointer" }}>
+                            <div style={{ width: 84, height: 84, flexShrink: 0 }}><Photo k={c.recipe.photoKey} img={c.recipe.image} w={300} radius={14} credit={false} alt={c.recipe.name} /></div>
+                            <span className="grow stack" style={{ gap: 4, minWidth: 0 }}>
+                              <span className="row gap6"><DietMark diet={c.recipe.diet} /><span className="serif" style={{ fontSize: 17, lineHeight: 1.15 }}>{c.recipe.name}</span></span>
+                              <span style={{ fontSize: 12, fontWeight: 600, color: "var(--ink3)" }}>{totalMin(c.recipe)} min · {c.recipe.difficulty}{c.recipe.cuisine ? ` · ${c.recipe.cuisine}` : ""}</span>
+                              {c.why ? <span style={{ fontSize: 12, lineHeight: 1.4, color: "var(--ink2)", display: "-webkit-box", WebkitLineClamp: 2, WebkitBoxOrient: "vertical", overflow: "hidden" }}>{c.why}</span> : null}
+                            </span>
+                            <Ms n="chevron_right" size={22} style={{ color: "var(--ink3)" }} />
+                          </button>
+                        ))}
+                      </div>
+                    ) : null}
+                  </div>
+                ),
+              )}
+              {chat.typing ? (
+                <div className="row gap8">
+                  <Shazia size={28} />
+                  <span className="row gap8" style={{ padding: "10px 14px", borderRadius: 18, background: "var(--surface2)", fontSize: 13, fontWeight: 600, color: "var(--ink3)" }}>
+                    <Dots />Shazia is thinking…
+                  </span>
+                </div>
+              ) : null}
+              {!chat.typing ? (
+                <div className="row wrap gap6">
+                  {FOLLOWUPS.map((t) => (
+                    <button key={t} onClick={() => send(t)} className="pill" style={{ border: "1px solid var(--line2)", background: "transparent", cursor: "pointer", color: "var(--ink2)" }}>{t}</button>
+                  ))}
+                </div>
+              ) : null}
+              <div ref={end} />
+            </>
+          )}
 
-        <div className="stack gap8">
-          <span className="overline">Tap to add</span>
-          <div className="row wrap gap6">
-            {QUICK_ADD.filter((n) => !has(n)).slice(0, 10).map((n) => (
-              <button key={n} className="pill" onClick={() => addPantry([n])} style={{ display: "flex", alignItems: "center", gap: 4, border: "1px dashed var(--line2)", cursor: "pointer", background: "transparent", color: "var(--ink2)" }}>
-                <Ms n="add" size={15} />{n}
+          <form className="row gap8" onSubmit={(e) => { e.preventDefault(); send(input); }}>
+            <input ref={file} type="file" accept="image/*" hidden onChange={(e) => { void attach(e.target.files?.[0]); e.target.value = ""; }} />
+            <div className="row grow" style={{ height: 48, padding: "0 4px 0 12px", gap: 2, borderRadius: 14, background: "var(--bg)", border: `1.5px solid ${sp.listening ? "var(--plum)" : "var(--line2)"}`, minWidth: 0 }}>
+              <input value={input} onChange={(e) => setInput(e.target.value)} placeholder={sp.listening ? "Listening…" : "Ask Shazia…"} aria-label="Message Shazia" maxLength={2000}
+                style={{ flex: 1, minWidth: 0, border: "none", outline: "none", background: "transparent", color: "var(--ink)", fontSize: 15 }} />
+              <button type="button" onClick={() => file.current?.click()} aria-label="Add a photo of your fridge or food" style={mini}><Ms n="attach_file" size={21} /></button>
+              <button type="button" onClick={() => (sp.listening ? sp.stop() : sp.start())} aria-label={sp.listening ? "Stop listening" : "Speak"} style={sp.listening ? { ...mini, background: "var(--plum)", color: "#FFF" } : mini}>
+                <Ms n="mic" size={21} fill={sp.listening} />
               </button>
-            ))}
-          </div>
+            </div>
+            <button type="submit" className="btn btn-primary" disabled={!input.trim() || chat.typing} style={{ width: "auto", height: 48, padding: "0 16px", borderRadius: 14, fontSize: 14 }}>Send</button>
+          </form>
         </div>
-
-        <div className="row gap8">
-          <Link href="/snap" className="btn btn-tint grow" style={{ background: "var(--surface)", color: "var(--brandInk)" }}><Ms n="photo_camera" />Snap fridge</Link>
-          <button className="btn btn-tint grow" onClick={() => setVoice(true)} style={{ background: "var(--surface)", color: "var(--plumInk)" }}><Ms n="mic" />Speak</button>
-        </div>
-
-        <button className="btn btn-primary" onClick={onGo} disabled={!names.length} style={{ fontSize: 15 }}>
-          <Ms n="auto_awesome" fill />
-          {names.length ? `Show Me Dishes · ${names.length} item${names.length > 1 ? "s" : ""}` : "Add what you have to see dishes"}
-        </button>
-        <Link href="/chat" className="row gap6" style={{ justifyContent: "center", fontSize: 13, fontWeight: 700, color: "var(--plumInk)" }}>
-          <Ms n="forum" size={18} />Or just chat with Shazia
-        </Link>
       </div>
-      {voice ? <VoiceSheet onClose={() => setVoice(false)} /> : null}
-    </div>
+
+      <div className="page-pad row gap6" style={{ paddingTop: 14, justifyContent: "center", fontSize: 12, color: "var(--ink3)", textAlign: "center" }}>
+        <Ms n="menu_book" size={16} />Answers come from Shazia&apos;s recipe library first. AI helps when it doesn&apos;t have one.
+      </div>
+    </main>
   );
 }

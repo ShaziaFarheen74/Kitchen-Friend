@@ -62,7 +62,7 @@ function SignIn() {
           const n = useApp.getState().data.name;
           say(n ? `Welcome back, ${n}` : "Welcome back");
         }
-        router.replace(useApp.getState().data.onboarded ? "/" : "/onboarding");
+        router.replace("/");
       } else {
         if (backend) {
           const r = await post<{ user: { id: string; phone: string; name: string } }>("/api/auth/register", { phone: p, pin: finalPin, name: name.trim() });
@@ -73,7 +73,7 @@ function SignIn() {
           await signedIn({ id: p, phone: p, name: name.trim() }, { device: true, isNew: true });
         }
         say("Account created");
-        router.replace("/onboarding");
+        router.replace("/");
       }
     } catch (e) {
       if (e instanceof ApiError && e.code === "exists") { setMode("signin"); reset("pin"); say(e.message, true); }
